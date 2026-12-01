@@ -1,0 +1,94 @@
+/* Une surface commune, des onglets, puis les contrôles personnels. */
+:root{--cw-bar:#191d21;--cw-ink:#fff7ea;--cl-world-bar:64px}
+body #site-nav.cw-header{position:fixed;inset:0 0 auto;z-index:800;width:100%;height:var(--cl-world-bar);min-height:var(--cl-world-bar);padding:0 20px 0 10px;gap:22px;background:var(--cw-bar);color:var(--cw-ink);border:0;border-bottom:1px solid color-mix(in srgb,var(--cw-ink) 15%,transparent);box-shadow:none;display:flex;align-items:center;justify-content:flex-start;flex-wrap:nowrap}
+body #site-nav.cw-header .logo{width:44px;min-width:44px;height:44px;overflow:hidden;border-radius:8px;background:transparent;margin:0;display:flex;align-items:center;justify-content:center;order:0}
+body #site-nav.cw-header .logo img{width:44px;max-width:100%;height:44px;object-fit:contain;display:block;flex:none}
+body #site-nav.cw-header .cl-world-space,body #site-nav.cw-header .cl-world-actions,body #site-nav.cw-header .nav-links{display:none!important}
+.cw-tabs{--cw-tab-gap:0px;display:flex;align-self:stretch;gap:var(--cw-tab-gap);align-items:stretch;flex:1;min-width:0;order:1}
+.cw-tabs button{flex:1;position:relative;display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;padding:0 1px;border:0;background:none;color:inherit;font:800 13px 'Nunito',sans-serif;opacity:.75}
+.cw-tabs button>span:first-child{font:24px/1 sans-serif;opacity:.85}
+.cw-tabs button:hover,.cw-tabs button[aria-current]{opacity:1}
+.cw-tabs button[aria-current]:after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;background:currentColor}
+.cw-tabs button:focus-visible,.cw-personal button:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
+.cw-personal{order:2;display:flex;align-items:center;gap:15px;margin-left:auto;flex-shrink:0;color:inherit}
+body #site-nav.cw-header #ng-counter,body #site-nav.cw-header #msg-fab,body #site-nav.cw-header #ps-fab{position:relative!important;inset:auto!important;transform:none!important;opacity:1!important;visibility:visible!important;margin:0;box-shadow:none;background:none;border:0;color:var(--cw-ink);flex-shrink:0}
+body #site-nav.cw-header #ng-counter{width:auto;max-width:142px;padding:0 16px 0 0;gap:9px;height:46px;border-right:1px solid color-mix(in srgb,var(--cw-ink) 20%,transparent);border-radius:0}
+body #site-nav.cw-header #ng-counter-value{font-size:19px;color:inherit}
+body #site-nav.cw-header .ng-counter-label{color:inherit;opacity:.65;font-size:8px;letter-spacing:1.4px}
+body #site-nav.cw-header #msg-fab,body #site-nav.cw-header #ps-fab{width:42px;height:42px;min-width:42px;padding:0;display:flex;align-items:center;justify-content:center}
+body #site-nav.cw-header #ps-fab{border:2px solid color-mix(in srgb,var(--cw-ink) 75%,transparent);border-radius:50%}
+.cw-avatar{display:inline-block;width:40px;height:40px;flex:none;border-radius:50%;background-repeat:no-repeat;background-color:#f6e7d0;vertical-align:middle}
+#ps-fab .cw-avatar{width:100%;height:100%}
+.ps-panel .cw-avatar-editor,.ps-panel .cw-settings{margin:14px 0 22px;padding-bottom:20px;border-bottom:1px solid #e7dccc}
+.ps-panel h3{font:800 20px 'Nunito',sans-serif;margin:0 0 8px;color:#332b24}
+.ps-panel .cw-avatar-editor p,.cw-about p{font-size:13px;line-height:1.6;color:#6c6054}
+.cw-avatar-preview{display:block;width:74px;height:74px;margin:15px auto}
+.cw-avatar-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:15px 0}
+.cw-avatar-grid button{width:100%;height:auto;aspect-ratio:1;border:3px solid transparent;padding:0;border-radius:16px;box-sizing:border-box;background-origin:border-box}
+.cw-avatar-grid button[aria-pressed=true]{border-color:#a44425;box-shadow:0 0 0 2px #fff}
+.cw-avatar-grid button:focus-visible{outline:3px solid #1c5d88;outline-offset:2px}
+.cw-upload{display:block;border:1px solid #c8b6a2;border-radius:9px;padding:11px;text-align:center;font-weight:800;font-size:13px;cursor:pointer}
+.cw-upload input{display:block;width:100%;margin-top:9px;font-size:11px}
+.cw-help{font-size:11px!important;color:#786d62!important;line-height:1.5}
+.cw-note{font-size:12px;font-weight:700;line-height:1.5;color:#425638;min-height:18px}
+.cw-swatches{display:flex;gap:10px;margin:16px 0}
+.cw-swatches button{width:32px;height:32px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #cbbdab}
+.cw-color-label,.cw-check{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;margin:15px 0}
+.cw-check{justify-content:flex-start}.cw-color-label input{width:44px;height:34px;border:0;padding:0;background:none}
+.cw-about h4{margin:22px 0 10px}.cw-about-links,.cw-info-links{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0 22px}
+.cw-about button{padding:10px 8px;border:1px solid #e4d7c8;border-radius:8px;background:#fbf7f1;text-align:left;font:700 12px 'Nunito',sans-serif;color:#4c3e30}
+.cw-about small{font-size:11px;color:#76695c}
+#cw-welcome{position:fixed;top:calc(var(--cl-world-bar) + 18px);left:24px;z-index:75;max-width:calc(100vw - 130px);padding:14px 42px 14px 18px;border-radius:10px;background:#171d21e8;color:#fff8ec;box-shadow:0 8px 30px #0002;pointer-events:auto}
+#cw-welcome strong{font-size:16px}#cw-welcome p{font-size:12px;margin:5px 0 0;opacity:.8}#cw-welcome button{position:absolute;right:10px;top:10px;border:0;color:inherit;background:none;font-size:21px}
+body:not(.cl-world-home) #cw-welcome{display:none}
+.cw-player-label{display:flex;align-items:center;gap:8px;font:800 13px 'Nunito',sans-serif;margin:10px auto;color:#5c493b}
+.cw-player-label .cw-avatar{width:32px;height:32px}
+
+@media(max-width:1150px){body #site-nav.cw-header{gap:18px;padding:0 16px}.cw-tabs{--cw-tab-gap:0px}.cw-tabs button{font-size:12px}.cw-tabs button>span:first-child{display:none}.cw-personal{gap:10px}}
+@media(max-width:900px) and (min-width:701px){.cw-tabs{--cw-tab-gap:0px}.cw-tabs button{font-size:11px}body #site-nav.cw-header #ng-counter{padding-right:10px;max-width:115px}.cw-personal{gap:6px}}
+@media(max-width:700px){:root{--cl-world-bar:104px}body #site-nav.cw-header{height:var(--cl-world-bar);min-height:var(--cl-world-bar);padding:7px 12px 45px 8px;gap:12px;align-items:center}.cw-tabs{position:absolute;bottom:0;left:12px;right:12px;height:42px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));--cw-tab-gap:0px;gap:var(--cw-tab-gap)}.cw-tabs button{font-size:10px;white-space:normal;line-height:1.2}.cw-tabs button>span:first-child{display:none}.cw-personal{gap:7px}body #site-nav.cw-header #ng-counter{padding-right:9px;max-width:120px;gap:5px}body #site-nav.cw-header #ng-counter-value{font-size:16px}body #site-nav.cw-header #msg-fab,body #site-nav.cw-header #ps-fab{width:36px;height:36px;min-width:36px}#cw-welcome{left:12px;top:calc(var(--cl-world-bar) + 10px);max-width:calc(100vw - 90px)}#cw-welcome strong{font-size:14px}#cw-welcome p{font-size:11px}}
+
+body #site-nav.cw-header .site-home-button{display:none}
+body #site-nav.cw-header #msg-fab,body #site-nav.cw-header #ps-fab{pointer-events:auto!important}
+.cw-tabs button>span:first-child{display:flex;align-items:center}
+.cw-tabs svg{width:20px;height:20px}
+
+@media(max-width:1150px){.cw-tabs button>span:first-child{display:none}}
+@media(min-width:1151px){.cw-tabs{--cw-tab-gap:0px}.cw-tabs button{font-size:14px}}
+
+
+#cw-welcome{transition:opacity .4s ease,transform .4s ease}#cw-welcome.cw-leaving{opacity:0;transform:translateY(-6px);pointer-events:none}
+@media(max-width:360px){body #site-nav.cw-header #ng-counter{max-width:92px}.cw-personal{gap:5px}}
+
+/* La navigation garde sa place quand les pages défilent. */
+body.cw-shell:not(.cl-world-home){padding-top:var(--cl-world-bar)}
+html{scroll-padding-top:calc(var(--cl-world-bar) + 16px)}
+.cw-tabs button + button:before{content:'';position:absolute;left:calc(var(--cw-tab-gap) / -2);top:50%;transform:translateY(-50%);width:1px;height:32px;background:currentColor;opacity:.22;pointer-events:none}
+body #site-nav.cw-header .logo:focus-visible{outline:2px solid var(--cw-ink);outline-offset:3px}
+
+/* Des sections équilibrées sur toute la largeur, puis l’heure locale. */
+.cw-clock{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;min-width:106px;padding-left:18px;line-height:1.25;color:inherit;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cw-clock:before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:1px;height:32px;background:currentColor;opacity:.22}
+.cw-clock-hour{font:800 22px/1.15 'Nunito',sans-serif;letter-spacing:.4px}
+.cw-clock-date{font:700 10px/1.4 'Nunito',sans-serif;opacity:.65;margin-top:3px}
+body #site-nav.cw-header #ng-counter{height:32px}
+@media(max-width:1150px){body #site-nav.cw-header{gap:12px}.cw-clock{min-width:92px;padding-left:12px}.cw-clock-hour{font-size:20px}}
+@media(min-width:701px) and (max-width:900px){body #site-nav.cw-header{padding:0 10px;gap:8px}.cw-tabs button{font-size:10px}.cw-clock{min-width:83px;padding-left:10px}.cw-personal{gap:7px}}
+@media(max-width:700px){.cw-clock{min-width:82px;padding-left:8px}.cw-clock-hour{font-size:19px}.cw-clock-date{font-size:9px}.cw-tabs button + button:before{height:28px}.cw-personal{gap:7px}body #site-nav.cw-header{gap:8px}}
+@media(max-width:360px){.cw-clock{min-width:72px;padding-left:6px}.cw-clock-hour{font-size:18px}.cw-clock-date{font-size:8px}.cw-personal{gap:5px}body #site-nav.cw-header #ng-counter{max-width:82px;padding-right:6px}}
+
+/* Hors de la carte, seuls les repères et contrôles essentiels restent visibles. */
+.cw-home-label,.cw-page-label{display:none}
+body.cw-shell:not(.cl-world-home){--cl-world-bar:54px}
+body.cw-shell:not(.cl-world-home) #site-nav.cw-header{height:54px;min-height:54px;padding:0 20px 0 16px;gap:16px}
+body.cw-shell:not(.cl-world-home) .cw-tabs,body.cw-shell:not(.cl-world-home) .cw-clock{display:none}
+body.cw-shell:not(.cl-world-home) #site-nav.cw-header .logo{width:auto;min-width:0;height:40px;gap:10px;overflow:visible;color:var(--cw-ink)}
+body.cw-shell:not(.cl-world-home) #site-nav.cw-header .logo img{width:32px;height:32px}
+body.cw-shell:not(.cl-world-home) .cw-home-label{display:flex;align-items:center;gap:7px;font:700 12px 'Nunito',sans-serif}
+body.cw-shell:not(.cl-world-home) .cw-home-label>span{font-size:16px;opacity:.7}
+body.cw-shell:not(.cl-world-home) .cw-page-label{display:block;position:absolute;left:50%;transform:translateX(-50%);max-width:calc(100% - 540px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:700 12px 'Nunito',sans-serif;letter-spacing:.3px;opacity:.65;pointer-events:none}
+body.cw-shell:not(.cl-world-home) #site-nav.cw-header #ps-fab,body.cw-shell:not(.cl-world-home) #site-nav.cw-header #msg-fab{width:34px;height:34px;min-width:34px}
+body.cw-shell:not(.cl-world-home) #site-nav.cw-header #ps-fab{border-width:1px}
+body.cw-shell:not(.cl-world-home) #site-nav.cw-header #ng-counter-value{font-size:17px}
+body.cw-shell:not(.cl-world-home) .cw-personal{gap:12px}
+@media(max-width:700px){body.cw-shell:not(.cl-world-home) #site-nav.cw-header{padding:0 12px;gap:8px}body.cw-shell:not(.cl-world-home) .cw-page-label{display:none}body.cw-shell:not(.cl-world-home) .cw-personal{gap:8px}body.cw-shell:not(.cl-world-home) #site-nav.cw-header .logo{gap:6px}}

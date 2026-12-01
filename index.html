@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr" class="cl-loading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Cannelle World</title>
+  <link rel="icon" type="image/png" href="images/app/cannelle-land-icone-512.png">
+  <link rel="preload" as="image" href="images/app/cannelle-land-logo.webp">
+  <!-- ÉCRAN DE CHARGEMENT : styles en ligne pour qu'il s'affiche avant tout le reste. -->
+  <style>
+    html.cl-loading, html.cl-loading body { overflow: hidden; }
+    /* Tant que l'écran de chargement est là, rien du site ne se montre à moitié chargé derrière lui. */
+    html.cl-loading body > :not(#cl-loader):not(script) { visibility: hidden !important; }
+    #cl-loader { position: fixed; inset: 0; z-index: 2147483000; display: flex; align-items: center; justify-content: center; padding: 24px;
+      background-color: #FBF6EF; background-image: radial-gradient(circle at 50% 45%, rgba(251,246,239,.92), rgba(251,246,239,.55) 55%, rgba(251,246,239,.35)), url('images/fond-motif.webp');
+      background-size: 100% 100%, 460px auto; transition: opacity .55s ease, visibility .55s ease; font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif; color: #3A2A1E; }
+    #cl-loader.cl-done { opacity: 0; visibility: hidden; pointer-events: none; }
+    .cl-load-card { width: min(380px, 100%); background: #FFFDF9; border-radius: 30px; padding: 38px 34px 30px; text-align: center;
+      box-shadow: 0 30px 70px rgba(70,45,20,.18), 0 0 0 8px rgba(255,255,255,.6); }
+    .cl-load-logo { width: 132px; height: 132px; margin: 0 auto 14px; position: relative; }
+    .cl-load-logo::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: -6px; height: 12px; border-radius: 50%; background: rgba(58,42,30,.14); animation: clShadow 1.6s ease-in-out infinite; }
+    .cl-load-logo img { width: 100%; height: 100%; display: block; object-fit: contain; animation: clHop 1.6s ease-in-out infinite; transform-origin: 50% 90%; }
+    .cl-load-title { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 1.85rem; margin: 6px 0 4px; color: #3A2A1E; letter-spacing: .01em; }
+    .cl-load-title span { color: #C97B3D; }
+    .cl-load-tip { min-height: 3em; line-height: 1.5; margin: 0 0 22px; font-weight: 700; font-size: .92rem; color: #8a7261; transition: opacity .3s ease; }
+    .cl-load-bar { position: relative; height: 14px; border-radius: 999px; background: #F3E7D6; box-shadow: inset 0 2px 4px rgba(139,90,43,.18); overflow: visible; }
+    .cl-load-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0%; border-radius: 999px; background: linear-gradient(90deg, #E8B84B, #C97B3D); transition: width .35s ease; }
+    .cl-load-nugget { position: absolute; top: 50%; left: 0%; width: 28px; height: 28px; margin-left: -14px; transform: translateY(-50%); transition: left .35s ease; filter: drop-shadow(0 2px 3px rgba(0,0,0,.2)); }
+    .cl-load-nugget svg { width: 100%; height: 100%; display: block; animation: clSpin 2.4s linear infinite; }
+    .cl-load-pct { margin-top: 12px; font-weight: 800; font-size: .8rem; letter-spacing: .06em; color: #a08769; }
+    @keyframes clHop { 0%, 100% { transform: translateY(0) rotate(0deg); } 30% { transform: translateY(-14px) rotate(-4deg); } 60% { transform: translateY(0) rotate(3deg); } }
+    @keyframes clShadow { 0%, 100% { transform: scaleX(1); opacity: 1; } 30% { transform: scaleX(.7); opacity: .6; } 60% { transform: scaleX(1); opacity: 1; } }
+    @keyframes clSpin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .cl-load-logo img, .cl-load-logo::after, .cl-load-nugget svg { animation: none; } }
+  </style>
+  <link href="polices/polices.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="land.css?v=corrections-20261114">
+  <link rel="stylesheet" href="site-shell.css?v=barre-2">
+  <link rel="stylesheet" href="world-identity.css?v=inner-header-v5">
+</head>
+<body>
+  <!-- ÉCRAN DE CHARGEMENT : reste affiché jusqu'à ce que la carte de l'accueil soit entièrement prête. -->
+  <div id="cl-loader" role="status" aria-live="polite" aria-label="Chargement de Cannelle World">
+    <div class="cl-load-card">
+      <div class="cl-load-logo"><img src="images/app/cannelle-land-logo.webp" alt=""></div>
+      <div class="cl-load-title">Cannelle <span>World</span></div>
+      <p class="cl-load-tip" id="cl-load-tip">Bienvenue à Cannelle World…</p>
+      <div class="cl-load-bar"><div class="cl-load-fill" id="cl-load-fill"></div><div class="cl-load-nugget" id="cl-load-nugget"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M20,55 Q10,30 35,20 Q55,5 75,20 Q95,30 85,55 Q95,75 70,85 Q45,98 25,80 Q5,75 20,55 Z" fill="#E8B84B" stroke="#B8791F" stroke-width="5"/></svg></div></div>
+      <div class="cl-load-pct" id="cl-load-pct">0 %</div>
+    </div>
+  </div>
+  <script>
+  /* Écran de chargement. Il se ferme quand land.js annonce que la carte est prête
+     (événement « cannelle-land-ready »), ou à la fin du chargement si l'accueil
+     n'est pas la page ouverte. Sécurité : fermeture forcée au bout de 20 s. */
+  (function () {
+    var root = document.documentElement, loader = document.getElementById('cl-loader');
+    var fill = document.getElementById('cl-load-fill'), nugget = document.getElementById('cl-load-nugget');
+    var pctEl = document.getElementById('cl-load-pct'), tipEl = document.getElementById('cl-load-tip');
+    var clock = function () { return (window.performance && performance.now) ? performance.now() : 0; };
+    var start = clock(), shown = 0, target = 8, closed = false, pageLoaded = false, mapPct = 0;
+    function updateWeatherGreeting() {
+      if(closed)return;
+      var r=window.CannelleLand && window.CannelleLand.getRenderer(), scene=r?r.getScene():window.CANNELLE_LAND_SCENE;
+      var hour=new Date().getHours(), mode='';
+      if(scene){
+        if(scene.time.mode!=='real')hour=scene.time.hour;
+        if(r&&Number.isFinite(r.previewHour))hour=r.previewHour;
+        if(window.CannelleLife)mode=window.CannelleLife.weatherAt(scene,r?r.clock:0).mode;
+      }
+      var night=hour<6||hour>=21, evening=hour>=17;
+      var greeting=night?'Bonsoir, bienvenue à Cannelle World':evening?'Bonsoir, bienvenue à Cannelle World':'Bonjour, bienvenue à Cannelle World';
+      var messages={clear:night?'La nuit est claire, les lumières de la ville vous attendent.':evening?'Les dernières lueurs éclairent la ville.':'Le ciel est dégagé : une belle balade attend Cannelle.',cloudy:night?'Les nuages traversent doucement le ciel nocturne.':'Un ciel nuageux enveloppe la ville aujourd’hui.',rain:'La pluie fait danser des petits ronds sur l’eau.',storm:'Le ciel gronde : Cannelle vous attend à l’abri.',fog:'La brume enveloppe doucement les chemins.',snow:'Les flocons tombent doucement sur Cannelle World.'};
+      tipEl.textContent=greeting+(messages[mode]?' — '+messages[mode]:'. Cannelle vous attend…');
+    }
+    updateWeatherGreeting();
+    var tipTimer=setInterval(updateWeatherGreeting,2200);
+    document.addEventListener('DOMContentLoaded',updateWeatherGreeting,{once:true});
+    window.addEventListener('cannelle-land-progress',updateWeatherGreeting);
+    function paint() {
+      shown += (target - shown) * 0.12;
+      if (target - shown < 0.3) shown = target;
+      var v = Math.max(0, Math.min(100, shown));
+      fill.style.width = v + '%'; nugget.style.left = v + '%'; pctEl.textContent = Math.round(v) + ' %';
+      if (!closed || shown < 100) requestAnimationFrame(paint);
+    }
+    requestAnimationFrame(paint);
+    // Progression : 0 → 35 % pendant le chargement des fichiers du site, 35 → 100 % avec les images de la carte.
+    var crawl = setInterval(function () { if (!pageLoaded && target < 33) target += 1.5; }, 120);
+    window.addEventListener('cannelle-land-progress', function (e) {
+      var d = e.detail || {}; if (!d.total) return;
+      mapPct = Math.max(mapPct, d.loaded / d.total);
+      target = Math.max(target, 35 + mapPct * 60);
+    });
+    function finish() {
+      if (closed) return; closed = true; target = 100;
+      var wait = Math.max(0, 900 - (clock() - start)); // jamais un simple flash
+      setTimeout(function () {
+        clearInterval(tipTimer); clearInterval(crawl);
+        loader.classList.add('cl-done'); root.classList.remove('cl-loading');
+        setTimeout(function () { if (loader.parentNode) loader.parentNode.removeChild(loader); }, 700);
+        try { window.dispatchEvent(new Event('cannelle-loader-done')); } catch (e) {}
+      }, wait + 350);
+    }
+    window.cannelleLoaderFinish = finish;
+    window.addEventListener('cannelle-land-ready', finish);
+    window.addEventListener('load', function () {
+      pageLoaded = true; target = Math.max(target, 35);
+      // Si une autre page que l'accueil est ouverte, la carte ne se dessine pas : on ferme.
+      setTimeout(function () {
+        var acc = document.getElementById('accueil');
+        if (!acc || !acc.classList.contains('active') || !window.CANNELLE_LAND_ENABLED) finish();
+      }, 300);
+    });
+    // Sécurité : on ne ferme pas l'écran tant que la carte charge encore (PC lent, onglet rechargé
+    // par le navigateur après une longue absence…). Fermeture forcée seulement si plus rien
+    // n'avance pendant 8 s, et au plus tard au bout de 60 s.
+    var lastPct = -1, lastMove = clock();
+    var watchdog = setInterval(function () {
+      if (closed) { clearInterval(watchdog); return; }
+      if (mapPct !== lastPct || document.readyState !== 'complete') { lastPct = mapPct; lastMove = clock(); }
+      var age = clock() - start;
+      if ((age > 20000 && clock() - lastMove > 8000) || age > 60000) { clearInterval(watchdog); finish(); }
+    }, 1000);
+  })();
+  </script>
+  <a class="skip-link" href="#main-content">Aller au contenu</a>
+
+  <nav>
+    <div class="logo" data-target="accueil">🐕 Cannelle World</div>
+    <button class="site-home-button" data-target="accueil" hidden>Accueil</button>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <!-- ACCUEIL -->
+    <section id="accueil" class="page active">
+      <!-- L'accueil est construit entièrement par accueil.js -->
+    </section>
+
+    <!-- JEUX -->
+    <section id="jeux" class="page">
+
+      <div class="jeux-header">
+        <span class="jeux-header-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="7" width="20" height="12" rx="5"/><path d="M7 11v4M5 13h4"/><circle cx="16" cy="11.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="18.5" cy="14" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <h1>Mini-jeux</h1>
+      </div>
+
+      <div class="game-switch">
+        <button class="game-switch-btn" data-game="morpion">
+          <span class="game-switch-icon">
+            <img src="images/jeux/morpion.webp" alt="Morpion nuggets" onerror="window.gameIconFallback?.(this)">
+          </span>
+          <span class="game-switch-rule">Aligne 4 nuggets avant Cannelle.</span>
+        </button>
+        <button class="game-switch-btn" data-game="blast">
+          <span class="game-switch-icon">
+            <img src="images/jeux/blast.webp" alt="Nuggets Blast" onerror="window.gameIconFallback?.(this)">
+          </span>
+          <span class="game-switch-rule">Place des blocs de nuggets pour vider la grille.</span>
+        </button>
+        <button class="game-switch-btn" data-game="triomino">
+          <span class="game-switch-icon">
+            <img src="images/jeux/triomino.webp" alt="Triomino" onerror="window.gameIconFallback?.(this)">
+          </span>
+          <span class="game-switch-rule">Pose tes tuiles pour vider ton chevalet avant Cannelle.</span>
+        </button>
+      </div>
+      <button class="games-back-btn" id="games-back-btn" style="display:none">
+        <span class="games-back-btn-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M15 5 6 14l9 9"/></svg>
+        </span>
+        <span>Choisir un autre jeu</span>
+      </button>
+
+      <div class="game-card" id="game-card" style="display:none">
+
+        <!-- Le panneau Morpion est injecté entièrement par morpion.js -->
+
+        <!-- Le panneau Nuggets Blast est injecté entièrement par blast.js -->
+
+        <!-- Le panneau Triomino est injecté entièrement par triomino.js -->
+
+      </div>
+    </section>
+
+    <!-- BOUTIQUE -->
+    <section id="boutique" class="page">
+      <h1>La boutique</h1>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="page">
+      <h1>L'actualité</h1>
+    </section>
+
+    <!-- ALBUM PHOTO -->
+    <section id="album" class="page">
+      <h1>Album</h1>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" class="page">
+      <h1>Quiz</h1>
+    </section>
+
+    <!-- UNIVERS DE CANNELLE — la scène est construite par fiche.js -->
+    <section id="fiche" class="page">
+      <div id="univers-cannelle-app"></div>
+    </section>
+
+    <!-- PÉTITION -->
+    <section id="petition" class="page">
+      <h1>Pétitions</h1>
+    </section>
+
+    <!-- VIDÉO / PHOTO PERSONNALISÉE -->
+    <section id="commande" class="page">
+      <h1>Personnalisation</h1>
+    </section>
+
+    <!-- TIRAGE -->
+    <section id="tirage" class="page">
+      <h1>Tirage</h1>
+    </section>
+
+    <!-- RÉSEAU SOCIAL -->
+    <section id="reseau" class="page">
+      <h1>Réseau</h1>
+    </section>
+
+    <!-- DÉFIS -->
+    <section id="defis" class="page">
+      <h1>Défis</h1>
+    </section>
+  </main>
+
+  <footer>
+  </footer>
+
+  <!-- MODAL DE FIN DE PARTIE (partagé par Morpion et Nuggets Blast) -->
+  <div class="overlay" id="resultOverlay">
+    <div class="modal result-modal" id="result-modal-box">
+      <div class="result-photo">
+        <img id="result-photo-img" src="images/reseau/avatar-cannelle-01.webp" alt="Cannelle">
+      </div>
+      <h2 id="result-title">Tu as gagné !</h2>
+      <p id="result-sub"></p>
+      <button class="btn-primary" id="replay-btn">Rejouer</button>
+    </div>
+  </div>
+
+  <!-- Les popups du Triomino (qui commence, règles, fin de partie) sont injectées par triomino.js -->
+
+  <!-- Les popups de Nuggets Blast (défi et récompense) sont injectées par blast.js -->
+
+  <script defer src="emojis.js?v=1"></script>
+  <script defer src="time-travel.js?v=corrections-20261114"></script>
+  <script defer src="absence.js?v=1"></script>
+  <script defer src="site-shell.js?v=cadrage-1"></script>
+  <script defer src="photos.js?v=1"></script>
+  <script defer src="souvenirs-photos.js?v=sans-saucisse"></script>
+  <script defer src="world-identity.js?v=sans-saucisse"></script>
+  <script defer src="site-backup.js?v=coupure-1"></script>
+  <script defer src="common.js?v=corrections-20261114"></script>
+  <script defer src="account.js?v=corrections-20261114"></script>
+  <script src="barre.js?v=1"></script>
+  <script defer src="profile.js?v=aide-1"></script>
+  <script defer src="aide-faq.js?v=3"></script>
+  <script defer src="footer.js?v=removed-v1"></script>
+  <script>window.CANNELLE_LAND_ENABLED = true;</script>
+  <!-- La scène est chargée tôt : l'accueil s'en sert pour afficher la carte dès l'arrivée. -->
+  <script defer src="land-scene.js?v=tailles-1911"></script>
+  <script defer src="accueil.js?v=lot1-20261114"></script>
+  <script defer src="ticker.js?v=corrections-20261114"></script>
+  <script defer src="carousel.js?v=corrections-20261114"></script>
+  <script defer src="talk.js"></script>
+  <script defer src="nuggets.js?v=corrections-20261114"></script>
+  <script defer src="bonus-quotidien.js?v=quiz-apres-tuto"></script>
+  <script defer src="royaume-enigmes.js?v=echap-1"></script>
+  <script defer src="course-cannelle.js?v=4"></script>
+  <script defer src="coup-de-coeur-clairval.js?v=echap-1"></script>
+  <script defer src="jeux-payants.js?v=echap-1"></script>
+  <script defer src="jeux.js?v=logos-2"></script>
+  <script defer src="boutique.js?v=audit-1420"></script>
+  <script defer src="album.js?v=eco-2"></script>
+  <script defer src="draw.js?v=eco-4"></script>
+  <script defer src="quiz.js?v=bouton-jour-3"></script>
+  <script defer src="petition.js?v=reglages-credibles-2"></script>
+  <script defer src="reseau.js?v=credible-4"></script>
+  <script defer src="defis.js?v=grands-jeux-1"></script>
+  <script defer src="fiche.js?v=voisins-1"></script>
+  <script defer src="blog.js?v=irregulier-1"></script>
+  <script defer src="social.js?v=corrections-20261114"></script>
+  <script defer src="commande.js?v=contact-2350"></script>
+  <script defer src="cannelle-talk-chat.js?v=corrections-20261114"></script>
+  <script defer src="messages.js?v=absence-1"></script>
+  <script defer src="alerte.js?v=tenerife-photo"></script>
+  <script defer src="pubs.js?v=corrections-20261114"></script>
+  <script defer src="land-core.js?v=rebonds-1520"></script>
+  <script defer src="land-life.js?v=activites"></script><script defer src="land-care.js?v=besoins-1"></script><script defer src="land-economy.js?v=bords-0016"></script><script defer src="land-workshop.js?v=fumee-20261115"></script><script defer src="land-care-ui.js?v=bon-1615"></script><script defer src="land-economy-ui.js?v=sans-saucisse"></script>
+  <script defer src="canvas-filtre.js?v=1"></script>
+  <script defer src="land-renderer.js?v=meteo-claire"></script>
+  <script defer src="land-water.js?v=corrections-20261114"></script>
+  <script defer src="land-night-glow.js?v=nuit-0650"></script>
+  <script defer src="land-notifications.js?v=panne-0010"></script>
+  <!-- Modules chargés d'avance (avant : chargés un par un par land.js, ce qui retardait la carte). -->
+  <script defer src="land-weather-detail.js?v=meteo-claire"></script>
+  <script defer src="land-progression.js?v=sans-saucisse"></script>
+  <script defer src="land-progression-ui.js?v=lot-1615"></script>
+  <script defer src="land-laboratory.js"></script>
+  <script defer src="land-laboratory-ui.js"></script>
+  <script defer src="land-decorations.js?v=six-semaines"></script>
+  <script defer src="espace-libre.js?v=1"></script>
+  <script defer src="land-approved-buildings.js?v=niveaux-alignes"></script>
+  <script defer src="land.js?v=icones-2"></script>
+  <script defer src="land-map-creator.js?v=quiz-direct"></script>
+  <!-- version finale : mode créateur retiré (creator.js n'est plus chargé) -->
+  <script defer src="noel.js?v=deco-20261115"></script>
+  <script defer src="bulles.js?v=sans-saucisse-1"></script>
+  <script defer src="cadeaux.js?v=cadeaux-louis"></script>
+  <script defer src="entrees.js?v=lot-1615"></script>
+  <script defer src="petits-plaisirs.js?v=calendrier-3"></script>
+  <script defer src="oiseaux.js?v=1"></script>
+  <script defer src="dauphins.js?v=calendrier-3"></script>
+  <script defer src="poisson.js?v=calendrier-3"></script>
+  <script defer src="jeux-carte.js?v=assis-1530"></script>
+  <script defer src="affaires.js?v=5"></script>
+  <script defer src="service.js?v=sans-saucisse"></script>
+  <script defer src="coin-cannelle.js?v=2"></script>
+  <script defer src="volumes.js?v=3"></script>
+  <script defer src="balle.js?v=jouets-4"></script>
+  <script defer src="corps3d.js?v=1"></script>
+  <script defer src="couverture.js?v=42"></script>
+  <script defer src="humeur.js?v=2"></script>
+  <script defer src="vie-en-fond.js?v=1"></script>
+  <script defer src="panier-basket.js?v=15"></script>
+  <script defer src="clic-sol.js?v=9"></script>
+  <script defer src="attention.js?v=1"></script>
+  <script defer src="panne.js?v=calendrier-3"></script>
+  <script defer src="petits-evenements.js?v=calendrier-3"></script>
+  <script defer src="bouteille-reponse.js?v=2"></script>
+  <script defer src="montgolfiere.js?v=calendrier-3"></script>
+  <script defer src="peche.js?v=calendrier-3"></script>
+  <script defer src="pie-voleuse.js?v=trois-essais"></script>
+  <script defer src="petites-histoires.js?v=histoires-1"></script>
+  <script defer src="mobile.js?v=tel-2"></script>
+  <script defer src="death-note.js?v=vrai-4a"></script>
+  <!-- version finale : mode créateur retiré (createur-tests.js n'est plus chargé) -->
+  <script defer src="tutoriel.js?v=centre-2"></script>
+  <!-- Journal d'activité privé (observateur passif, invisible pour la joueuse) -->
+  <script defer src="suivi-config.js?v=1"></script>
+  <script defer src="suivi.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+(function(root){
+'use strict';
+const Lab=root.CannelleLaboratory,PUI=root.CannelleProgressionUI,C=root.CannelleLandCore;if(!Lab||root.CannelleLaboratoryUI)return;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>n.toLocaleString('fr-FR')+' Nuggets';let current=null;
+const exclusive=fn=>root.navigator?.locks?root.navigator.locks.request('cannelle-land-wallet',fn):Promise.resolve().then(fn);
+function open({scene,town,wallet,renderer,onChange=()=>{},onPlace=()=>{}}){
+ if(!scene.laboratory?.enabled||!scene.catalog.some(c=>c.id==='laboratoire'))return null;
+ const store=Lab.forTown(town);store.reload();const d=document.createElement('dialog');d.className='ld-care-dialog ld-progress-dialog';d.innerHTML='<div class="ld-care-head"><div><small>LABORATOIRE DE CANNELLE</small><h2>Un compagnon pour Cannelle</h2></div><button data-close aria-label="Fermer">×</button></div><img class="ld-lab-picture" src="'+esc(scene.catalog.find(c=>c.id==='laboratoire').levels[0])+'" alt="Laboratoire"><div data-content></div><p role="status" aria-live="polite"></p>';
+ document.body.append(d);d.querySelector('[data-close]').onclick=()=>d.close();d.addEventListener('close',()=>d.remove(),{once:true});
+ const content=d.querySelector('[data-content]'),status=d.querySelector('[role=status]');
+ function draw(){store.reload();const clone=store.data.clone,lab=Lab.builtLab(scene,town);
+ if(!scene.laboratory.enabled){content.innerHTML='<p>Le laboratoire est désactivé dans les réglages.</p>';return;}
+ if(!lab){content.innerHTML='<p>Construis le laboratoire pour accueillir un compagnon. Il coûte '+money(scene.laboratory.buildingCost)+'. Le clonage coûte ensuite '+money(scene.laboratory.cloneCost)+'.</p><button class="ld-primary" data-build>Construire le laboratoire</button>';content.querySelector('[data-build]').onclick=()=>{d.close();onPlace('laboratoire');};return;}
+ if(!clone){content.innerHTML='<p>Ton compagnon utilisera les mêmes poses, la même taille et le même pelage que Cannelle. Il aura ses propres besoins et ses petits moments avec lui.</p><label class="ld-field">Son prénom<input data-name maxlength="30" value="Cannellou" autocomplete="off"></label><p>Un clone maximum pour cette première version. Le laboratoire reste disponible après le clonage.</p><button data-create class="ld-primary">Créer le compagnon · '+money(scene.laboratory.cloneCost)+'</button>';
+ content.querySelector('[data-create]').onclick=async e=>{e.target.disabled=true;const name=content.querySelector('[data-name]').value;try{const result=await exclusive(()=>Lab.create(scene,town,wallet,name));status.textContent=result.message;if(result.ok){onChange();draw();}else e.target.disabled=false;}catch{status.textContent='Le clonage est indisponible. Réessaie.';e.target.disabled=false;}};return;}
+ content.innerHTML='<p><b>'+esc(clone.name)+'</b> est ton compagnon. Il se promène de son côté et partage parfois une course, un petit bonjour ou une sieste avec Cannelle.</p><label class="ld-field">Son prénom<input data-name maxlength="30" value="'+esc(clone.name)+'"></label><div class="ld-care-actions"><button data-rename>Enregistrer le prénom</button><button data-find>Voir mon compagnon</button></div><p>Tu peux aussi leur proposer un moment ensemble lorsqu’ils sont disponibles.</p><div class="ld-care-actions"><button data-social="follow">Promenade à deux</button><button data-social="bark">Petit bonjour</button><button data-social="nap">Sieste à deux</button></div><p>La taille et la couleur personnalisées viendront dans une prochaine étape.</p>';
+ content.querySelector('[data-rename]').onclick=()=>{if(!store.rename(content.querySelector('[data-name]').value)){status.textContent='Prénom invalide ou sauvegarde indisponible.';return;}town.revision++;const a=renderer?.life?.actors.get(Lab.ID);if(a)a.name=store.data.clone.name;onChange();status.textContent='Prénom enregistré.';draw();};
+ content.querySelector('[data-find]').onclick=()=>{const visible=town.scene(scene);if(renderer&&root.CannelleCareUI.focus(renderer,visible,Lab.ID))d.close();else status.textContent='Le compagnon apparaîtra sur la carte dès qu’un emplacement sera disponible.';};
+ for(const button of content.querySelectorAll('[data-social]'))button.onclick=()=>{if(!renderer?.life){status.textContent='Ouvre la carte pour les retrouver.';return;}const r=Lab.request(renderer.life,town.scene(scene),button.dataset.social);status.textContent=r.message;if(r.ok)d.close();};
+ }
+ draw();d.showModal();return d;
+}
+const attach=PUI.attach;PUI.attach=function(home,renderer,getScene,onChange,onPlace,options={}){
+ const detach=attach.apply(this,arguments),town=options.town||root.CannelleTownUI.town,wallet=options.wallet||root.CannelleTownUI.wallet;
+ current={renderer,town,wallet,getScene,onChange,onPlace};
+ const checkpoint=()=>Lab.checkpoint(renderer.life);root.addEventListener('pagehide',checkpoint);const changed=e=>{if(e.key===Lab.KEY){Lab.forTown(town).reload();town.revision++;}};root.addEventListener('storage',changed);
+ return ()=>{detach();root.removeEventListener('pagehide',checkpoint);root.removeEventListener('storage',changed);if(current?.renderer===renderer)current=null;};
+};
+const editor=PUI.editorPanel;PUI.editorPanel=function(o){const {scene,field}=o;if(!scene.catalog.some(c=>c.id==='laboratoire'))return editor(o);return editor(o)+'<hr><h3>Laboratoire et compagnon</h3><label class="ld-field"><input type="checkbox" data-field="laboratory.enabled" '+(scene.laboratory.enabled?'checked':'')+'>Activer le laboratoire</label>'+field('Prix du bâtiment','laboratory.buildingCost','number',0,100000)+field('Prix du clonage','laboratory.cloneCost','number',0,100000)+'<label class="ld-field"><input type="checkbox" data-field="laboratory.social" '+(scene.laboratory.social?'checked':'')+'>Moments partagés entre les chiens</label>'+field('Délai minimal entre propositions (s)','laboratory.intervalMin','number',10,600)+field('Délai maximal (s)','laboratory.intervalMax','number',10,600)+'<p>Un compagnon maximum, de la taille et de la couleur de Cannelle. Son prénom, ses besoins et sa présence sont sauvegardés dans le navigateur du joueur. Son image de laboratoire se remplace dans Bâtiments & décors.</p>';};
+const shop=root.CannelleTownUI.open;root.CannelleTownUI.open=function(scene,onChange,navigate,id,options){if(current&&id){const item=current.town.scene(scene).items.find(i=>i.id===id);if(item?.type==='laboratoire')return open({...current,scene,onChange});}return shop.apply(this,arguments);};
+for(const key of ['focus','open']){const old=root.CannelleCareUI[key];if(old)root.CannelleCareUI[key]=function(r,scene,id='cannelle'){const a=r.life?.actors.get(id);Lab.interrupt(r.life,a);return old.apply(this,arguments);};}
+root.CannelleLaboratoryUI={open};
+})(window);

@@ -1,0 +1,902 @@
+[
+  {
+    "number": 1,
+    "question": "Quel monument parisien devait à l'origine être démonté au bout de 20 ans ?",
+    "answer": "La tour Eiffel",
+    "context": "Construite pour l’Exposition universelle de 1889, la tour devait initialement être démontée après vingt ans.",
+    "image": "images/quiz/lecons/histoire/q1.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 2,
+    "question": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+    "answer": "La France",
+    "context": "La statue de la Liberté a été offerte par la France aux États-Unis.",
+    "image": "images/quiz/lecons/histoire/q2.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 3,
+    "question": "Quel roi a fait venir en France Léonard de Vinci, qui a apporté La Joconde avec lui ?",
+    "answer": "François Ier",
+    "context": "François Ier a accueilli Léonard de Vinci en France à la fin de sa vie.",
+    "image": "images/quiz/lecons/histoire/q3.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 4,
+    "question": "Quelle région le roi de France a-t-il cédée à des envahisseurs scandinaves en 911 ?",
+    "answer": "La Normandie",
+    "context": "En 911, le roi de France a accordé un territoire aux Scandinaves installés dans la région.",
+    "image": "images/quiz/lecons/histoire/q4.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 5,
+    "question": "Qu'était le Louvre à l'origine, avant de devenir un musée ?",
+    "answer": "Une forteresse",
+    "context": "Le Louvre a commencé son histoire comme une forteresse médiévale.",
+    "image": "images/quiz/lecons/histoire/q5.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 6,
+    "question": "Quel instrument a été inventé par un Belge dans les années 1840 ?",
+    "answer": "Le saxophone",
+    "context": "Le Belge Adolphe Sax a inventé le saxophone dans les années 1840.",
+    "image": "images/quiz/lecons/histoire/q6.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 7,
+    "question": "Quel roi des Belges a possédé le Congo comme une propriété personnelle ?",
+    "answer": "Léopold II",
+    "context": "Le Congo a été placé sous l’autorité personnelle de Léopold II avant de devenir une colonie belge.",
+    "image": "images/quiz/lecons/histoire/q7.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 8,
+    "question": "Quel monument bruxellois a été construit pour l'Exposition universelle de 1958 ?",
+    "answer": "L’Atomium",
+    "context": "L’Atomium a été construit à Bruxelles pour l’Exposition universelle de 1958.",
+    "image": "images/quiz/lecons/histoire/q8.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 9,
+    "question": "De quel pays le Maroc retrouve-t-il principalement son indépendance en 1956 ?",
+    "answer": "La France",
+    "context": "Le Maroc a retrouvé son indépendance vis-à-vis de la France en 1956.",
+    "image": "images/quiz/lecons/histoire/q9.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 10,
+    "question": "Quelle ville marocaine a accueilli Churchill et Roosevelt en pleine guerre, en 1943 ?",
+    "answer": "Casablanca",
+    "context": "Churchill et Roosevelt se sont réunis à Casablanca en janvier 1943.",
+    "image": "images/quiz/lecons/histoire/q10.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 11,
+    "question": "Quel peuple du Kenya et de Tanzanie est célèbre pour ses vêtements rouges et ses danses sautées ?",
+    "answer": "Les Massaï",
+    "context": "Les danses sautées et les vêtements rouges sont associés aux Massaï du Kenya et de Tanzanie.",
+    "image": "images/quiz/lecons/histoire/q11.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 12,
+    "question": "Quel dirigeant sud-africain a passé 27 ans en prison avant de devenir président ?",
+    "answer": "Nelson Mandela",
+    "context": "Mandela a passé vingt-sept ans en prison avant de devenir président de l’Afrique du Sud.",
+    "image": "images/quiz/lecons/histoire/q12.webp",
+    "type": "Illustration précédente conservée",
+    "note": ""
+  },
+  {
+    "number": 13,
+    "question": "Quels animaux Hannibal, général de Carthage, a-t-il fait traverser les Alpes ?",
+    "answer": "Des éléphants",
+    "context": "Hannibal a fait traverser les Alpes à son armée accompagnée d’éléphants.",
+    "image": "images/quiz/lecons/histoire/q13.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 14,
+    "question": "Quelle armée a été enterrée près du premier empereur de Chine ?",
+    "answer": "Une armée de terre cuite",
+    "context": "Des milliers de soldats en terre cuite gardent symboliquement le tombeau du premier empereur de Chine.",
+    "image": "images/quiz/lecons/histoire/q14.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 15,
+    "question": "Contre qui la Grande Muraille devait-elle surtout protéger la Chine ?",
+    "answer": "Les peuples nomades du Nord",
+    "context": "La Grande Muraille devait notamment protéger la Chine des incursions venues du Nord.",
+    "image": "images/quiz/lecons/histoire/q15.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 16,
+    "question": "Quelle boisson serait née, selon la légende, d'une feuille tombée dans l'eau d'un empereur chinois ?",
+    "answer": "Le thé",
+    "context": "La légende raconte qu’une feuille serait tombée dans l’eau d’un empereur chinois.",
+    "image": "images/quiz/lecons/histoire/q16.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Représentation tardive d’une figure légendaire."
+  },
+  {
+    "number": 17,
+    "question": "Quels guerriers sont associés à l'idéal d'honneur du bushido ?",
+    "answer": "Les samouraïs",
+    "context": "Le bushido est associé à l’idéal d’honneur des samouraïs.",
+    "image": "images/quiz/lecons/histoire/q17.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 18,
+    "question": "Quelles villes japonaises ont subi une bombe atomique en 1945 ?",
+    "answer": "Hiroshima et Nagasaki",
+    "context": "Les deux villes japonaises ont été frappées par des bombes atomiques en août 1945.",
+    "image": "images/quiz/lecons/histoire/q18.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 19,
+    "question": "Quel peuple a atteint l'Amérique environ 500 ans avant Christophe Colomb ?",
+    "answer": "Les Vikings",
+    "context": "Des Scandinaves ont atteint l’Amérique du Nord environ cinq siècles avant Colomb.",
+    "image": "images/quiz/lecons/histoire/q19.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 20,
+    "question": "Où Christophe Colomb pensait-il être arrivé en 1492 ?",
+    "answer": "Aux Indes, c’est-à-dire en Asie",
+    "context": "Colomb pensait avoir atteint l’Asie lorsqu’il est arrivé dans les Caraïbes en 1492.",
+    "image": "images/quiz/lecons/histoire/q20.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 21,
+    "question": "Combien de temps a réellement duré la guerre de Cent Ans ?",
+    "answer": "116 ans",
+    "context": "La guerre dite de Cent Ans s’est étendue de 1337 à 1453.",
+    "image": "images/quiz/lecons/histoire/q21.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 22,
+    "question": "Quels véhicules civils ont transporté des soldats vers le front de la Marne en 1914 ?",
+    "answer": "Les taxis parisiens",
+    "context": "En septembre 1914, des taxis ont transporté des soldats vers le front de la Marne.",
+    "image": "images/quiz/lecons/histoire/q22.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 23,
+    "question": "Contrairement à l'idée reçue, quelle était la taille approximative de Napoléon ?",
+    "answer": "Environ 1,68 m",
+    "context": "La taille de Napoléon est souvent sous-estimée dans les représentations populaires.",
+    "image": "images/quiz/lecons/histoire/q23.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 24,
+    "question": "Qu'a fait Napoléon au moment de recevoir sa couronne en 1804 ?",
+    "answer": "Il se l’est posée lui-même",
+    "context": "Napoléon s’est couronné lors de la cérémonie de 1804.",
+    "image": "images/quiz/lecons/histoire/q24.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 25,
+    "question": "Quelle phrase attribuée à Marie-Antoinette n'a sans doute jamais été prononcée par elle ?",
+    "answer": "« Qu’ils mangent de la brioche »",
+    "context": "L’attribution de cette phrase à Marie-Antoinette est très probablement erronée.",
+    "image": "images/quiz/lecons/histoire/q25.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 26,
+    "question": "En quelle année les Françaises ont-elles obtenu le droit de vote ?",
+    "answer": "1944",
+    "context": "Le droit de vote a été accordé aux Françaises en 1944, avant leur première participation électorale en 1945.",
+    "image": "images/quiz/lecons/histoire/q26.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Carte électorale de 1945 : document de contexte, pas une photo du premier scrutin."
+  },
+  {
+    "number": 27,
+    "question": "Selon Jules César, quel peuple était le plus brave de toute la Gaule ?",
+    "answer": "Les Belges",
+    "context": "Dans son récit de la guerre des Gaules, César qualifie les Belges de plus braves.",
+    "image": "images/quiz/lecons/histoire/q27.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 28,
+    "question": "Quel empereur régnant sur un empire « où le soleil ne se couche jamais » est né à Gand en 1500 ?",
+    "answer": "Charles Quint",
+    "context": "Charles Quint est né à Gand en 1500 et a régné sur un immense ensemble de territoires.",
+    "image": "images/quiz/lecons/histoire/q28.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 29,
+    "question": "Quelle fleur des champs de Flandre est devenue un symbole des morts de la Grande Guerre ?",
+    "answer": "Le coquelicot",
+    "context": "Le coquelicot des champs de Flandre est devenu un symbole du souvenir de la Grande Guerre.",
+    "image": "images/quiz/lecons/histoire/q29.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Photographie contemporaine du coquelicot, symbole du souvenir."
+  },
+  {
+    "number": 30,
+    "question": "Quelle ville marocaine a donné son nom au pays dans la plupart des langues ?",
+    "answer": "Marrakech",
+    "context": "Le nom du Maroc dans plusieurs langues dérive de celui de Marrakech.",
+    "image": "images/quiz/lecons/histoire/q30.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 31,
+    "question": "Qu'a fait Churchill à Marrakech juste après la conférence de 1943 ?",
+    "answer": "Il a peint un tableau offert à Roosevelt",
+    "context": "Churchill a peint une vue de Marrakech après la conférence de Casablanca de 1943.",
+    "image": "images/quiz/lecons/histoire/q31.webp",
+    "type": "Reconstitution générée",
+    "note": "Scène générée à Marrakech : ne reproduit pas un tableau authentique de Churchill."
+  },
+  {
+    "number": 32,
+    "question": "Quel souverain du Mali a tant dépensé d'or au Caire en 1324 que son cours aurait chuté ?",
+    "answer": "Mansa Moussa",
+    "context": "Son passage au Caire en 1324 est resté célèbre pour l’ampleur de ses dépenses d’or.",
+    "image": "images/quiz/lecons/histoire/q32.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 33,
+    "question": "Quelle marchandise du Sahara s'échangeait contre l'or à Tombouctou au Moyen Âge ?",
+    "answer": "Le sel",
+    "context": "Le commerce transsaharien reliait notamment les ressources en sel du Sahara aux régions productrices d’or.",
+    "image": "images/quiz/lecons/histoire/q33.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 34,
+    "question": "Dans quelle ville les grandes puissances ont-elles fixé, en 1884-1885, les règles du partage de l'Afrique ?",
+    "answer": "Berlin",
+    "context": "La conférence de Berlin de 1884-1885 a fixé des règles de la colonisation européenne en Afrique.",
+    "image": "images/quiz/lecons/histoire/q34.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 35,
+    "question": "Que cherchaient les alchimistes chinois lorsqu'ils ont découvert la poudre noire ?",
+    "answer": "Un élixir d’immortalité",
+    "context": "La recherche alchimique chinoise a contribué à la découverte de la poudre noire.",
+    "image": "images/quiz/lecons/histoire/q35.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 36,
+    "question": "Quel secret de fabrication la Chine a-t-elle gardé pendant des siècles ?",
+    "answer": "Celui de la soie",
+    "context": "La Chine a longtemps préservé les techniques de production de la soie.",
+    "image": "images/quiz/lecons/histoire/q36.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 37,
+    "question": "Pendant environ combien de temps le Japon s'est-il presque fermé au monde ?",
+    "answer": "Plus de 200 ans",
+    "context": "Les relations du Japon avec l’extérieur ont été fortement contrôlées pendant plus de deux siècles.",
+    "image": "images/quiz/lecons/histoire/q37.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Carte historique de Dejima, illustration du comptoir néerlandais."
+  },
+  {
+    "number": 38,
+    "question": "Que désignait à l'origine le mot « kamikaze » ?",
+    "answer": "Le vent divin qui aurait repoussé les flottes mongoles",
+    "context": "Le mot kamikaze renvoie d’abord aux tempêtes associées à l’échec des invasions mongoles.",
+    "image": "images/quiz/lecons/histoire/q38.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 39,
+    "question": "Quelle pratique de beauté a longtemps été à la mode chez les femmes mariées japonaises ?",
+    "answer": "Se noircir les dents",
+    "context": "L’ohaguro consistait à noircir les dents et a notamment été pratiqué par des femmes mariées.",
+    "image": "images/quiz/lecons/histoire/q39.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 40,
+    "question": "Quel conquérant a fondé le plus grand empire d'un seul tenant de l'histoire ?",
+    "answer": "Gengis Khan",
+    "context": "Les conquêtes mongoles ont constitué le plus vaste empire d’un seul tenant de l’histoire.",
+    "image": "images/quiz/lecons/histoire/q40.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 41,
+    "question": "Combien de prisonniers se trouvaient à la Bastille le 14 juillet 1789 ?",
+    "answer": "7",
+    "context": "La Bastille ne contenait que sept prisonniers le 14 juillet 1789.",
+    "image": "images/quiz/lecons/histoire/q41.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 42,
+    "question": "Combien de jours comptait la « semaine » du calendrier républicain ?",
+    "answer": "10",
+    "context": "Le calendrier républicain regroupait les jours en décades de dix jours.",
+    "image": "images/quiz/lecons/histoire/q42.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 43,
+    "question": "Quel accessoire rouge Louis XIV réservait-il aux privilégiés de sa cour ?",
+    "answer": "Les chaussures à talons",
+    "context": "Les talons rouges sont devenus un signe de prestige à la cour de Louis XIV.",
+    "image": "images/quiz/lecons/histoire/q43.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 44,
+    "question": "Quels animaux de zoo les Parisiens assiégés ont-ils mangés fin 1870 ?",
+    "answer": "Des éléphants",
+    "context": "Pendant le siège de Paris de 1870, des animaux du zoo ont été abattus pour être consommés.",
+    "image": "images/quiz/lecons/histoire/q44.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Gravure de 1871 représentant l’abattage d’un éléphant pendant le siège de Paris."
+  },
+  {
+    "number": 45,
+    "question": "Quel immense territoire Napoléon a-t-il vendu aux États-Unis en 1803 ?",
+    "answer": "La Louisiane",
+    "context": "Napoléon a vendu la Louisiane aux États-Unis en 1803.",
+    "image": "images/quiz/lecons/histoire/q45.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 46,
+    "question": "Après les élections de 2010, combien de jours la Belgique a-t-elle attendu son nouveau gouvernement ?",
+    "answer": "541 jours",
+    "context": "La formation d’un nouveau gouvernement belge après les élections de 2010 a pris 541 jours.",
+    "image": "images/quiz/lecons/histoire/q46.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Portrait documentaire d’Elio Di Rupo, pas une photographie de la formation de son gouvernement."
+  },
+  {
+    "number": 47,
+    "question": "Qu'a inventé le Belge Leo Baekeland en 1907 ?",
+    "answer": "Le premier plastique entièrement synthétique",
+    "context": "Leo Baekeland a mis au point la bakélite en 1907.",
+    "image": "images/quiz/lecons/histoire/q47.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 48,
+    "question": "Pourquoi Bruges, immensément riche au Moyen Âge, a-t-elle perdu sa puissance ?",
+    "answer": "Son accès à la mer s’est ensablé",
+    "context": "L’ensablement des voies d’accès maritimes a contribué au déclin commercial de Bruges.",
+    "image": "images/quiz/lecons/histoire/q48.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 49,
+    "question": "Quel pays a ouvert en 1835 la première ligne de train à vapeur pour voyageurs du continent européen ?",
+    "answer": "La Belgique",
+    "context": "La ligne de Bruxelles à Malines a ouvert aux voyageurs en 1835.",
+    "image": "images/quiz/lecons/histoire/q49.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 50,
+    "question": "Quel pays est souvent présenté comme le premier à avoir reconnu les États-Unis, en 1777 ?",
+    "answer": "Le Maroc",
+    "context": "La reconnaissance marocaine des États-Unis est traditionnellement rattachée à 1777.",
+    "image": "images/quiz/lecons/histoire/q50.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Le traité présenté date de 1786 ; la reconnaissance marocaine est traditionnellement datée de 1777."
+  },
+  {
+    "number": 51,
+    "question": "Quel chef a proclamé une république dans le Rif et tenu tête à l'Espagne et à la France ?",
+    "answer": "Abd el-Krim",
+    "context": "Abd el-Krim a dirigé la résistance du Rif et y a proclamé une république.",
+    "image": "images/quiz/lecons/histoire/q51.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 52,
+    "question": "Quelle ville marocaine a eu un statut de zone internationale jusqu'en 1956 ?",
+    "answer": "Tanger",
+    "context": "Tanger a bénéficié d’un statut international avant son rattachement au Maroc indépendant.",
+    "image": "images/quiz/lecons/histoire/q52.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Vue contemporaine de Tanger, et non photographie de la période internationale."
+  },
+  {
+    "number": 53,
+    "question": "Quelle armée africaine a écrasé une colonne britannique à Isandlwana en 1879 ?",
+    "answer": "Les Zoulous",
+    "context": "L’armée zouloue a remporté la bataille d’Isandlwana contre une colonne britannique en 1879.",
+    "image": "images/quiz/lecons/histoire/q53.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 54,
+    "question": "Que signifie à peu près le nom « Burkina Faso », choisi en 1984 ?",
+    "answer": "Le pays des hommes intègres",
+    "context": "Le nom Burkina Faso a été adopté en 1984.",
+    "image": "images/quiz/lecons/histoire/q54.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Photographie d’une œuvre murale représentant Thomas Sankara."
+  },
+  {
+    "number": 55,
+    "question": "Quel objet, trouvé par des soldats de Napoléon en Égypte, a permis de déchiffrer les hiéroglyphes ?",
+    "answer": "La pierre de Rosette",
+    "context": "La comparaison de ses écritures a joué un rôle décisif dans le déchiffrement des hiéroglyphes.",
+    "image": "images/quiz/lecons/histoire/q55.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 56,
+    "question": "Qui est la seule femme à avoir régné sur la Chine avec le titre d'empereur ?",
+    "answer": "Wu Zetian",
+    "context": "Wu Zetian a régné avec le titre d’empereur de Chine.",
+    "image": "images/quiz/lecons/histoire/q56.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 57,
+    "question": "Quel animal Mao a-t-il fait massacrer en 1958, avec des conséquences désastreuses pour les récoltes ?",
+    "answer": "Le moineau",
+    "context": "La campagne chinoise contre les moineaux de 1958 a eu des conséquences écologiques désastreuses.",
+    "image": "images/quiz/lecons/histoire/q57.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 58,
+    "question": "Quelle ville a été retirée des cibles atomiques, notamment parce qu'un ministre américain la connaissait ?",
+    "answer": "Kyoto",
+    "context": "Kyoto a été écartée des cibles envisagées pour les bombardements atomiques.",
+    "image": "images/quiz/lecons/histoire/q58.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Vue contemporaine de Kyoto, ville épargnée par le bombardement atomique."
+  },
+  {
+    "number": 59,
+    "question": "Quels Européens étaient seuls autorisés à commercer avec le Japon fermé ?",
+    "answer": "Les Néerlandais",
+    "context": "Les marchands néerlandais ont conservé un accès commercial contrôlé au Japon, notamment à Dejima.",
+    "image": "images/quiz/lecons/histoire/q59.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 60,
+    "question": "Quelle affirmation sur Cléopâtre est vraie ?",
+    "answer": "Elle a vécu plus près des premiers pas sur la Lune que de la Grande Pyramide",
+    "context": "La Grande Pyramide précédait Cléopâtre de plus de deux millénaires.",
+    "image": "images/quiz/lecons/histoire/q60.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 61,
+    "question": "Quel roi n'aurait régné qu'une vingtaine de minutes en 1830 ?",
+    "answer": "Louis XIX",
+    "context": "La très brève succession attribuée à Louis XIX en 1830 tient à l’enchaînement des abdications.",
+    "image": "images/quiz/lecons/histoire/q61.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 62,
+    "question": "Quel animal a été jugé puis exécuté à Falaise en 1386 ?",
+    "answer": "Une truie",
+    "context": "Des procès intentés à des animaux sont documentés au Moyen Âge, notamment à Falaise en 1386.",
+    "image": "images/quiz/lecons/histoire/q62.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Cette gravure représente un autre procès animalier, à Lavegny : elle évoque le thème sans représenter Falaise en 1386."
+  },
+  {
+    "number": 63,
+    "question": "Quel nom a-t-on donné au conflit franco-mexicain de 1838, lié à la plainte d'un commerçant français ?",
+    "answer": "La guerre des Pâtisseries",
+    "context": "La plainte d’un commerçant français figure parmi les origines du conflit franco-mexicain de 1838.",
+    "image": "images/quiz/lecons/histoire/q63.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 64,
+    "question": "Qui a volé La Joconde au Louvre en 1911 ?",
+    "answer": "Un ouvrier italien qui avait posé les vitrines du musée",
+    "context": "Vincenzo Peruggia a volé La Joconde au Louvre en 1911.",
+    "image": "images/quiz/lecons/histoire/q64.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 65,
+    "question": "Quel événement a directement lancé la révolution belge de 1830 ?",
+    "answer": "Une représentation d’opéra",
+    "context": "Une représentation de La Muette de Portici a précédé les événements révolutionnaires belges de 1830.",
+    "image": "images/quiz/lecons/histoire/q65.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 66,
+    "question": "Quel chef-d'œuvre conservé à Gand est souvent présenté comme le tableau le plus volé de l'histoire ?",
+    "answer": "L’Agneau mystique",
+    "context": "Le retable conservé à Gand a connu une histoire mouvementée de vols et de déplacements.",
+    "image": "images/quiz/lecons/histoire/q66.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 67,
+    "question": "Quel lieu belge a été détruit par le feu lors des deux guerres mondiales ?",
+    "answer": "La bibliothèque de l’université de Louvain",
+    "context": "La bibliothèque a été détruite par le feu pendant les deux guerres mondiales.",
+    "image": "images/quiz/lecons/histoire/q67.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Photographie de la visite de Hirohito dans les ruines de la bibliothèque universitaire de Louvain en 1921."
+  },
+  {
+    "number": 68,
+    "question": "Quel objet la Belgique a-t-elle rendu à la famille de Patrice Lumumba en 2022 ?",
+    "answer": "Une dent",
+    "context": "La Belgique a remis à la famille de Patrice Lumumba une dent conservée après son assassinat.",
+    "image": "images/quiz/lecons/histoire/q68.webp",
+    "type": "Reconstitution générée",
+    "note": "Mise en scène symbolique générée : il ne s’agit pas d’une photographie de la relique restituée."
+  },
+  {
+    "number": 69,
+    "question": "Qu'ont fait les Portugais en abandonnant Mazagan, l'actuelle El Jadida, en 1769 ?",
+    "answer": "Ils ont transféré ses habitants vers l’Amazonie",
+    "context": "Le départ portugais de Mazagan en 1769 a entraîné le déplacement de ses habitants vers le Brésil.",
+    "image": "images/quiz/lecons/histoire/q69.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Fête contemporaine de Mazagão au Brésil, en lien avec la mémoire de ses habitants : pas une image du départ de 1769."
+  },
+  {
+    "number": 70,
+    "question": "Quel voyageur né à Tanger a parcouru le monde musulman et l'Asie au 14e siècle ?",
+    "answer": "Ibn Battuta",
+    "context": "Né à Tanger, Ibn Battuta a parcouru une grande partie du monde connu au XIVe siècle.",
+    "image": "images/quiz/lecons/histoire/q70.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Représentation artistique tardive d’Ibn Battuta, pas un portrait réalisé de son vivant."
+  },
+  {
+    "number": 71,
+    "question": "Quel royaume possédait une redoutable unité d'élite féminine, les Agojié ?",
+    "answer": "Le Dahomey",
+    "context": "Les Agojié formaient une unité féminine de l’armée du royaume du Dahomey.",
+    "image": "images/quiz/lecons/histoire/q71.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 72,
+    "question": "De quelle région du monde sont venus les premiers grands peuplements de Madagascar ?",
+    "answer": "D’Asie du Sud-Est",
+    "context": "Le peuplement de Madagascar comporte un important héritage venu d’Asie du Sud-Est.",
+    "image": "images/quiz/lecons/histoire/q72.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 73,
+    "question": "De qui Bokassa s'est-il inspiré pour se faire sacrer empereur en Centrafrique en 1977 ?",
+    "answer": "De Napoléon",
+    "context": "Bokassa s’est inspiré du sacre napoléonien pour sa cérémonie impériale de 1977.",
+    "image": "images/quiz/lecons/histoire/q73.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Comparaison entre un portrait de Bokassa et le tableau du sacre de Napoléon : ce montage ne montre pas le sacre de Bokassa."
+  },
+  {
+    "number": 74,
+    "question": "Quel animal offert à l'empereur en 1414 a été pris pour une créature mythique ?",
+    "answer": "Une girafe",
+    "context": "Une girafe offerte à la cour chinoise en 1414 a été rapprochée du qilin mythique.",
+    "image": "images/quiz/lecons/histoire/q74.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 75,
+    "question": "Avec quel argent l'impératrice Cixi aurait-elle reconstruit le Palais d'Été et restauré son bateau de marbre ?",
+    "answer": "Le budget de la marine",
+    "context": "Le financement des travaux de Cixi par des fonds destinés à la marine est une attribution historique discutée.",
+    "image": "images/quiz/lecons/histoire/q75.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Photographie du bateau de marbre ; elle ne prouve pas à elle seule les récits sur son financement."
+  },
+  {
+    "number": 76,
+    "question": "Dans quel pays le jeune Deng Xiaoping a-t-il travaillé en usine dans les années 1920 ?",
+    "answer": "La France",
+    "context": "Deng Xiaoping a vécu et travaillé en France dans sa jeunesse.",
+    "image": "images/quiz/lecons/histoire/q76.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Deng Xiaoping photographié aux États-Unis en 1979, et non durant son séjour de jeunesse en France."
+  },
+  {
+    "number": 77,
+    "question": "Qui était Yasuke, arrivé au Japon au 16e siècle ?",
+    "answer": "Un homme d’origine africaine devenu samouraï de Nobunaga",
+    "context": "Yasuke a servi Oda Nobunaga dans le Japon du XVIe siècle.",
+    "image": "images/quiz/lecons/histoire/q77.webp",
+    "type": "Reconstitution générée",
+    "note": "Reconstitution de Yasuke ; aucun portrait authentifié ne sert de modèle à son visage."
+  },
+  {
+    "number": 78,
+    "question": "Pourquoi des habitants de Coria del Río, en Espagne, portent-ils le nom « Japón » ?",
+    "answer": "Ils descendraient d’une ambassade de samouraïs",
+    "context": "Le nom Japón à Coria del Río est associé au souvenir d’une ambassade japonaise.",
+    "image": "images/quiz/lecons/histoire/q78.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 79,
+    "question": "Quel aliment a été largement proscrit au Japon pendant plus de mille ans ?",
+    "answer": "La viande",
+    "context": "La consommation de viande a fait l’objet de restrictions durables au Japon, avec des exceptions et des variations.",
+    "image": "images/quiz/lecons/histoire/q79.webp",
+    "type": "Reconstitution générée",
+    "note": "Évocation générée d’un repas japonais ; pas une reconstitution exhaustive des interdictions alimentaires."
+  },
+  {
+    "number": 80,
+    "question": "Qu'a subi le pape Formose neuf mois après sa mort, en 897 ?",
+    "answer": "Son cadavre a été déterré et jugé",
+    "context": "Le procès posthume du pape Formose est connu sous le nom de concile cadavérique.",
+    "image": "images/quiz/lecons/histoire/q80.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 81,
+    "question": "En quelle année la guillotine a-t-elle servi pour la dernière fois en France ?",
+    "answer": "1977",
+    "context": "La dernière exécution par guillotine en France a eu lieu en 1977.",
+    "image": "images/quiz/lecons/histoire/q81.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Guillotine française conservée au musée de Hỏa Lò à Hanoï : objet de contexte, pas le lieu de la dernière exécution française."
+  },
+  {
+    "number": 82,
+    "question": "Par quels animaux Napoléon aurait-il été mis en déroute lors d'une partie de chasse ?",
+    "answer": "Des lapins",
+    "context": "Une anecdote raconte que des lapins domestiques ont envahi une chasse organisée pour Napoléon.",
+    "image": "images/quiz/lecons/histoire/q82.webp",
+    "type": "Reconstitution générée",
+    "note": "Illustration générée d’une anecdote sur Napoléon et les lapins, pas une archive."
+  },
+  {
+    "number": 83,
+    "question": "Quelle étrange épidémie a frappé Strasbourg en 1518 ?",
+    "answer": "Une épidémie de danse",
+    "context": "Strasbourg a connu en 1518 un épisode de danse collective dont les causes restent discutées.",
+    "image": "images/quiz/lecons/histoire/q83.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Peinture de danseurs à Molenbeek : évocation du phénomène, et non représentation de Strasbourg en 1518."
+  },
+  {
+    "number": 84,
+    "question": "Quel espion de Louis XV a vécu une partie de sa vie habillé en femme ?",
+    "answer": "Le chevalier d’Éon",
+    "context": "Diplomate et espion, le chevalier d’Éon a vécu une partie de sa vie en vêtements féminins.",
+    "image": "images/quiz/lecons/histoire/q84.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 85,
+    "question": "Qu'a accompli l'expédition du Belge Adrien de Gerlache en 1898-1899 ?",
+    "answer": "Le premier hivernage en Antarctique",
+    "context": "L’expédition de la Belgica, dirigée par Adrien de Gerlache, a hiverné en Antarctique en 1898-1899.",
+    "image": "images/quiz/lecons/histoire/q85.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 86,
+    "question": "Quels animaux tiraient certaines mitrailleuses de l'armée belge en 1914 ?",
+    "answer": "Des chiens",
+    "context": "L’armée belge employait des chiens pour tirer des attelages de mitrailleuses en 1914.",
+    "image": "images/quiz/lecons/histoire/q86.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 87,
+    "question": "D'où viendrait le mot « Bourse », au sens financier ?",
+    "answer": "Une famille de Bruges, les Van der Beurse",
+    "context": "Le nom des Van der Beurse est associé à l’histoire des premières réunions de marchands à Bruges.",
+    "image": "images/quiz/lecons/histoire/q87.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 88,
+    "question": "Quel sultan aurait eu plus de 800 enfants ?",
+    "answer": "Moulay Ismaïl",
+    "context": "Les récits attribuent au sultan Moulay Ismaïl une descendance exceptionnellement nombreuse.",
+    "image": "images/quiz/lecons/histoire/q88.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 89,
+    "question": "Quelle ville marocaine a abrité une véritable république de corsaires au 17e siècle ?",
+    "answer": "Salé",
+    "context": "Salé a abrité au XVIIe siècle une république de corsaires.",
+    "image": "images/quiz/lecons/histoire/q89.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Autochrome de Salé réalisé en 1926, pas une photographie du XVIIe siècle."
+  },
+  {
+    "number": 90,
+    "question": "Quelle femme a gouverné Tétouan et dirigé des corsaires au 16e siècle ?",
+    "answer": "Sayyida al-Hurra",
+    "context": "Sayyida al-Hurra a gouverné Tétouan et dirigé des activités corsaires au XVIe siècle.",
+    "image": "images/quiz/lecons/histoire/q90.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Vue contemporaine de Tétouan, pas un portrait de Sayyida al-Hurra."
+  },
+  {
+    "number": 91,
+    "question": "Quelle exigence britannique a déclenché la révolte ashanti de 1900 ?",
+    "answer": "S’asseoir sur le Tabouret d’or sacré",
+    "context": "L’exigence britannique portant sur le Tabouret d’or a déclenché la révolte ashanti de 1900.",
+    "image": "images/quiz/lecons/histoire/q91.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Représentation historique du Tabouret d’or, pas une photographie de la révolte."
+  },
+  {
+    "number": 92,
+    "question": "Combien de temps a duré la guerre anglo-zanzibarienne de 1896 ?",
+    "answer": "Environ 38 minutes",
+    "context": "La guerre anglo-zanzibarienne de 1896 est célèbre pour son extrême brièveté.",
+    "image": "images/quiz/lecons/histoire/q92.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 93,
+    "question": "Selon un récit rapporté au Caire, qu'aurait tenté le prédécesseur de Mansa Moussa ?",
+    "answer": "Traverser l’Atlantique en pirogues",
+    "context": "Un récit rapporte l’ambition maritime du prédécesseur de Mansa Moussa, sans prouver une arrivée en Amérique.",
+    "image": "images/quiz/lecons/histoire/q93.webp",
+    "type": "Reconstitution générée",
+    "note": "Évocation imaginaire d’une expédition rapportée dans un récit ; aucune arrivée en Amérique n’est démontrée."
+  },
+  {
+    "number": 94,
+    "question": "Quel métier Puyi, dernier empereur de Chine, a-t-il exercé après sa libération ?",
+    "answer": "Jardinier",
+    "context": "Après sa libération, Puyi, ancien empereur de Chine, a notamment travaillé comme jardinier.",
+    "image": "images/quiz/lecons/histoire/q94.webp",
+    "type": "Reconstitution générée",
+    "note": "Évocation générée du métier de jardinier ; le personnage n’est pas présenté comme un portrait authentique de Puyi."
+  },
+  {
+    "number": 95,
+    "question": "Pour qui se prenait le chef de la révolte des Taiping, qui a fait des millions de morts ?",
+    "answer": "Le frère cadet de Jésus",
+    "context": "Hong Xiuquan, chef des Taiping, se présentait comme le frère de Jésus.",
+    "image": "images/quiz/lecons/histoire/q95.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 96,
+    "question": "Quel cadeau pillé au palais d'Été en 1860 a été offert à la reine Victoria ?",
+    "answer": "Un petit chien pékinois",
+    "context": "Le chien Looty, pris lors du pillage du palais d’Été, a été offert à la reine Victoria.",
+    "image": "images/quiz/lecons/histoire/q96.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 97,
+    "question": "Quel officier français a combattu aux côtés des derniers partisans du shogun ?",
+    "answer": "Jules Brunet",
+    "context": "L’officier français Jules Brunet a combattu aux côtés de partisans du shogun.",
+    "image": "images/quiz/lecons/histoire/q97.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 98,
+    "question": "Qu'a d'unique Tsutomu Yamaguchi dans l'histoire du Japon ?",
+    "answer": "Il a été officiellement reconnu survivant des deux bombes atomiques",
+    "context": "Tsutomu Yamaguchi a survécu aux bombardements d’Hiroshima et de Nagasaki.",
+    "image": "images/quiz/lecons/histoire/q98.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": "Vue aérienne de Hiroshima après le bombardement ; ce n’est pas un portrait de Tsutomu Yamaguchi."
+  },
+  {
+    "number": 99,
+    "question": "Quel surnom a reçu le shogun Tsunayoshi, qui protégeait certains animaux par la loi ?",
+    "answer": "Le shogun des chiens",
+    "context": "Tsunayoshi est associé à des mesures de protection des animaux, notamment des chiens.",
+    "image": "images/quiz/lecons/histoire/q99.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  },
+  {
+    "number": 100,
+    "question": "Quels oiseaux ont tenu tête à l'armée australienne en 1932 ?",
+    "answer": "Des émeus",
+    "context": "En 1932, une opération militaire australienne contre des émeus a rencontré de grandes difficultés.",
+    "image": "images/quiz/lecons/histoire/q100.webp",
+    "type": "Archive ou photographie réelle avec chibi ajouté",
+    "note": ""
+  }
+]
