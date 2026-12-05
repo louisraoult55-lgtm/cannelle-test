@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bord</title>
+<style>
+  :root{
+    --cafe:#3A2A1E; --cafe-doux:#6B5142; --creme:#FBF4E9; --creme-2:#F3E7D5;
+    --carte:#FFFFFF; --or:#C97B3D; --or-clair:#E8A23A; --vert:#5B9A5B; --gris:#B9A892;
+    --ombre:0 10px 30px rgba(120,80,40,.12); --rond:18px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:
+      radial-gradient(1200px 500px at 80% -10%, #fff6e8 0, transparent 60%),
+      var(--creme);
+    color:var(--cafe);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;padding:22px 16px 60px}
+  .wrap{max-width:1000px;margin:0 auto}
+  header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+  header.top h1{font-size:1.5rem;margin:0;font-weight:800;letter-spacing:-.3px}
+  header.top .sub{color:var(--cafe-doux);font-size:.9rem}
+  .mode{margin-left:auto;display:flex;gap:8px;align-items:center}
+  .pill{font-size:.78rem;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--creme-2);color:var(--cafe-doux)}
+  .pill.live{background:#e9f5e9;color:#2f6b2f}
+  button.maj{border:0;background:var(--or);color:#fff;font-weight:700;padding:8px 14px;border-radius:999px;cursor:pointer;font-size:.85rem}
+  button.maj:active{transform:translateY(1px)}
+  .carte{background:var(--carte);border-radius:var(--rond);box-shadow:var(--ombre);padding:18px 20px;margin-bottom:16px;border:1px solid #f0e4d2}
+  .carte h2{font-size:1.02rem;margin:0 0 14px;font-weight:800;display:flex;align-items:center;gap:8px}
+  .carte h2 .ico{width:9px;height:9px;border-radius:50%;background:var(--or-clair)}
+  .statut{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .point{width:14px;height:14px;border-radius:50%;background:var(--gris);box-shadow:0 0 0 4px rgba(0,0,0,.04)}
+  .point.on{background:var(--vert);box-shadow:0 0 0 4px rgba(91,154,91,.18);animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 2px rgba(91,154,91,.3)}70%{box-shadow:0 0 0 10px rgba(91,154,91,0)}100%{box-shadow:0 0 0 2px rgba(91,154,91,0)}}
+  .statut .gros{font-size:1.15rem;font-weight:800}
+  .statut .quoi{font-size:1.25rem;font-weight:800;color:var(--or)}
+  .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+  .tuile{background:var(--creme);border-radius:14px;padding:13px 14px;border:1px solid #f0e4d2}
+  .tuile .lab{font-size:.74rem;color:var(--cafe-doux);font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+  .tuile .val{font-size:1.5rem;font-weight:800;margin-top:3px}
+  .tuile .val small{font-size:.85rem;color:var(--gris);font-weight:700}
+  .tuile .barre{height:6px;border-radius:999px;background:#eadbc6;margin-top:8px;overflow:hidden}
+  .tuile .barre i{display:block;height:100%;background:linear-gradient(90deg,var(--or-clair),var(--or));border-radius:999px}
+  .rows{display:flex;flex-direction:column;gap:9px}
+  .row{display:grid;grid-template-columns:150px 1fr auto;align-items:center;gap:12px}
+  .row .nom{font-weight:700;font-size:.9rem}
+  .row .track{height:12px;border-radius:999px;background:#eadbc6;overflow:hidden}
+  .row .track i{display:block;height:100%;background:linear-gradient(90deg,#e8c48a,var(--or))}
+  .row .tps{font-variant-numeric:tabular-nums;font-weight:700;font-size:.88rem;color:var(--cafe-doux);min-width:66px;text-align:right}
+  table{width:100%;border-collapse:collapse;font-size:.9rem}
+  th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #f0e4d2}
+  th{font-size:.72rem;text-transform:uppercase;letter-spacing:.4px;color:var(--cafe-doux)}
+  td.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+  .cal{display:flex;gap:5px;flex-wrap:wrap}
+  .cal .j{width:34px;text-align:center}
+  .cal .j .d{font-size:.65rem;color:var(--gris)}
+  .cal .j .b{height:30px;border-radius:7px;background:#eadbc6;margin-top:3px;display:flex;align-items:flex-end;justify-content:center;color:#fff;font-size:.62rem;font-weight:800;padding-bottom:2px}
+  .cal .j .b.vu{background:linear-gradient(180deg,var(--or-clair),var(--or))}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{background:#fbeede;color:var(--or);border:1px solid #f0d8bb;border-radius:999px;padding:6px 12px;font-size:.84rem;font-weight:700}
+  .vide{color:var(--gris);font-style:italic}
+  .tl{list-style:none;margin:0;padding:0}
+  .tl li{display:flex;gap:12px;padding:8px 0;border-bottom:1px dashed #efe2cf;font-size:.9rem}
+  .tl li .q{color:var(--cafe-doux);min-width:92px;font-size:.8rem;text-align:right;font-variant-numeric:tabular-nums}
+  .tl li b{font-weight:700}
+  footer{color:var(--gris);font-size:.78rem;text-align:center;margin-top:24px;line-height:1.6}
+  .cad-presets{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+  .cad-presets button{border:1.5px solid #f0d8bb;background:#fbeede;color:var(--or);font-weight:800;font-size:.95rem;padding:9px 14px;border-radius:999px;cursor:pointer;min-height:42px}
+  .cad-presets button.on{background:var(--or);color:#fff;border-color:var(--or)}
+  .cad-ligne{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .cad-ligne input{font-weight:700;font-size:1rem;font-family:inherit;width:130px;padding:10px 12px;border-radius:12px;border:1.5px solid #e6d3bb;background:var(--creme);color:var(--cafe);min-height:44px}
+  .cad-ligne .unite{font-weight:700;color:var(--cafe-doux)}
+  .cad-envoyer{border:0;background:linear-gradient(135deg,#e39a4f,#c46f2c);color:#fff;font-weight:800;font-size:1rem;padding:11px 20px;border-radius:999px;cursor:pointer;min-height:44px}
+  .cad-envoyer:disabled{opacity:.5;cursor:default}
+  .cad-msg{margin-top:10px;font-weight:700;font-size:.9rem;min-height:1.3em}
+  .cad-msg.ok{color:#2f6b2f}.cad-msg.err{color:#b2412c}
+  .cad-liste{list-style:none;margin:12px 0 0;padding:0}
+  .cad-liste li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px dashed #efe2cf;font-size:.9rem;flex-wrap:wrap}
+  .cad-liste .m{font-weight:800;min-width:96px}
+  .cad-liste .st{flex:1 1 220px;color:var(--cafe-doux)}
+  .cad-liste .st.ouv{color:#2f6b2f;font-weight:700}
+  .cad-liste button{border:1px solid #e6d3bb;background:#fff;color:#b2412c;font-weight:700;border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.8rem}
+  .bt-elle{background:#fbf3df;border:1px solid #ecdcb5;border-radius:14px;padding:12px 16px;margin:0 0 14px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.95rem;line-height:1.5}
+  .bt-elle small{display:block;color:var(--cafe-doux);font-weight:700;font-size:.78rem;margin-bottom:4px;white-space:normal}
+  #bt-texte{width:100%;min-height:130px;padding:12px 14px;border-radius:14px;border:1.5px solid #e6d3bb;background:var(--creme);color:var(--cafe);font-size:16px;line-height:1.5;font-family:inherit;resize:vertical}
+  #bt-texte:focus,.cad-ligne input:focus{outline:3px solid rgba(201,123,61,.3);border-color:var(--or)}
+  .bt-bas{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;flex-wrap:wrap}
+  .bt-bas .cpt{font-size:.8rem;color:var(--gris);font-weight:700}
+  @media(max-width:560px){ .row{grid-template-columns:110px 1fr auto} header.top h1{font-size:1.25rem} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>🐾 Tableau de bord — Cannelle World</h1>
+      <div class="sub">L'activité de Kira sur le site</div>
+    </div>
+    <div class="mode">
+      <span class="pill" id="mode-pill">…</span>
+      <button class="maj" id="btn-maj">Actualiser</button>
+    </div>
+  </header>
+  <div class="carte" id="cad-carte">
+    <h2><span class="ico"></span>🎁 Faire offrir un cadeau par Cannelle</h2>
+    <p class="sub" style="margin:-6px 0 10px;color:var(--cafe-doux);font-size:.88rem">Cannelle l'apporte sur la carte comme un de ses cadeaux habituels (en sortant d'un bâtiment, ou au plus tard 1 minute après). Rien n'indique qu'il vient de toi.</p>
+    <div class="cad-presets" id="cad-presets"></div>
+    <div class="cad-ligne">
+      <input id="cad-n" type="number" inputmode="numeric" min="1" max="5000" step="1" value="50" aria-label="Montant en Nuggets">
+      <span class="unite">Nuggets</span>
+      <button class="cad-envoyer" id="cad-envoyer">Envoyer le cadeau</button>
+    </div>
+    <div class="cad-msg" id="cad-msg"></div>
+    <ul class="cad-liste" id="cad-liste"></ul>
+  </div>
+  <div class="carte" id="bt-carte">
+    <h2><span class="ico"></span>🍾 Bouteilles à la mer</h2>
+    <div id="bt-elle"></div>
+    <textarea id="bt-texte" maxlength="4000" placeholder="Ta réponse… Elle arrivera par la mer et s’échouera sur la plage de la carte."></textarea>
+    <div class="bt-bas"><span class="cpt" id="bt-cpt">0 / 4000</span><button class="cad-envoyer" id="bt-envoyer" disabled>Envoyer la bouteille</button></div>
+    <div class="cad-msg" id="bt-msg"></div>
+    <ul class="cad-liste" id="bt-liste"></ul>
+  </div>
+  <div id="contenu"><div class="carte"><p class="vide">Chargement…</p></div></div>
+  <footer id="pied"></footer>
+</div>
+
+<script>
+
+const CLE_K='cannelleBordCle';
+function lireCle(){ try{ const o=JSON.parse(decodeURIComponent(escape(atob((localStorage.getItem(CLE_K)||'').trim())))); return (o&&o.url&&o.secret)?o:null; }catch(_){ return null; } }
+const FIREBASE = lireCle() || {};
+if(!FIREBASE.url){
+  document.addEventListener('DOMContentLoaded',()=>{
+    document.body.innerHTML='<div style="max-width:440px;margin:18vh auto 0;padding:26px 22px;background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(90,60,30,.15);font-family:system-ui,sans-serif;text-align:center"><h2 style="margin:0 0 8px;font-size:22px;color:#3a2a1e">Accès privé</h2><p style="margin:0 0 16px;color:#7a6250;font-size:15px">Colle ta clé pour continuer.</p><textarea id="cle-in" rows="4" autocapitalize="off" autocomplete="off" spellcheck="false" style="width:100%;box-sizing:border-box;padding:12px;border:2px solid #e6d3b8;border-radius:14px;font-size:16px;font-family:monospace"></textarea><p id="cle-err" style="color:#c0392b;font-size:14px;min-height:18px;margin:8px 0"></p><button id="cle-ok" style="padding:13px 30px;border:0;border-radius:999px;background:#c8803e;color:#fff;font-weight:800;font-size:16px">Valider</button></div>';
+    document.getElementById('cle-ok').onclick=()=>{ try{ localStorage.setItem(CLE_K,document.getElementById('cle-in').value.replace(/\s+/g,'')); }catch(_){} if(lireCle()) location.reload(); else { try{localStorage.removeItem(CLE_K);}catch(_){} document.getElementById('cle-err').textContent='Clé incorrecte. Recopie-la en entier.'; } };
+  });
+  throw new Error('clé requise');
+}
+
+const RUBRIQUES = { accueil:'Carte du monde', jeux:'Mini-jeux', quiz:'Quiz', defis:'Défis',
+  tirage:'Tirage de cartes', album:'Album', commande:'Personnalisation', fiche:'Univers de Cannelle',
+  blog:'Journal', reseau:'Réseau', petition:'Pétitions', boutique:'Boutique' };
+const JEUX = { morpion:'Morpion', blast:'Nuggets Blast', triomino:'Triomino', quiz:'Quiz',
+  'course-cannelle':'La Course de Cannelle', 'royaume-enigmes':'Le Royaume des Énigmes',
+  'coup-de-coeur-clairval':'Amour Sucré 2' };
+const PETITIONS_TOTAL = 12;
+
+/* ---------- Outils ---------- */
+const $ = s => document.querySelector(s);
+function duree(ms){ ms=Math.max(0,Math.round(ms||0)); const s=Math.round(ms/1000);
+  if(s<60) return s+' s'; const m=Math.round(s/60); if(m<60) return m+' min';
+  const h=Math.floor(m/60), r=m%60; return r? h+' h '+r+' min' : h+' h'; }
+function relatif(t){ if(!t) return '—'; const d=Date.now()-t; const m=Math.round(d/60000);
+  if(m<1) return "à l'instant"; if(m<60) return 'il y a '+m+' min';
+  const h=Math.round(m/60); if(h<24) return 'il y a '+h+' h';
+  const j=Math.round(h/24); return 'il y a '+j+' j'; }
+function jour(t){ const d=new Date(t); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function esc(x){ return String(x==null?'':x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+
+/* ---------- Chargement des données ---------- */
+async function charger(){
+  if(FIREBASE && FIREBASE.url){
+    const base=FIREBASE.url.replace(/\/$/,'');
+    const url=base+'/suivi/'+encodeURIComponent(FIREBASE.joueur||'kira')+'.json'+(FIREBASE.secret?('?auth='+encodeURIComponent(FIREBASE.secret)):'');
+    const r=await fetch(url,{cache:'no-store'}); if(!r.ok) throw new Error('Firebase '+r.status);
+    return { data: await r.json(), mode:'ligne' };
+  }
+  let d=null;
+  try{ d=JSON.parse(localStorage.getItem('cannelleSuiviV1')||'null'); }catch(_){}
+  return { data:d, mode:'local' };
+}
+
+/* ---------- Rendu ---------- */
+function rendre(data, mode){
+  $('#mode-pill').textContent = mode==='ligne' ? 'Mode en ligne' : 'Mode local (démo)';
+  $('#mode-pill').className = 'pill' + (mode==='ligne'?' live':'');
+  if(!data || (!data.sessions && !data.snapshot)){
+    $('#contenu').innerHTML='<div class="carte"><h2><span class="ico"></span>Aucune donnée pour l’instant</h2>'+
+      '<p class="vide">Dès que le site est ouvert, l’activité apparaît ici. '+
+      (mode==='local'?'(En mode local, ouvre le site dans ce même navigateur.)':'(En attente des premières données envoyées par la copie de Kira.)')+'</p></div>';
+    return;
+  }
+  const sessions=(data.sessions||[]).slice().sort((a,b)=>a.start-b.start);
+  const last=sessions[sessions.length-1]||null;
+  const snap=data.snapshot||{};
+  const views=data.views||{};
+  const games=data.games||{};
+  const events=(data.events||[]).slice().sort((a,b)=>a.t-b.t);
+  const lastSeen=data.majAt || (last&&last.lastSeen) || snap.t || 0;
+  const act=data.activite || (last&&last.activite) || null;
+  const enLigne = lastSeen && (Date.now()-lastSeen) < 45000;
+
+  let H='';
+
+  /* 1. Statut */
+  let quoi='—';
+  if(enLigne && act) quoi = act.kind==='jeu' ? ('joue à '+esc(act.label)) : ('est sur « '+esc(act.label)+' »');
+  H+='<div class="carte"><div class="statut">'+
+     '<span class="point'+(enLigne?' on':'')+'"></span>'+
+     '<span class="gros">'+(enLigne?'En ligne':'Hors ligne')+'</span>'+
+     (enLigne? '<span class="quoi">'+quoi+'</span>'
+             : '<span class="sub" style="color:var(--cafe-doux)">Dernière activité '+relatif(lastSeen)+'</span>')+
+     '</div></div>';
+
+  /* 2. Progression */
+  const alb=snap.album, pct = alb&&alb.total? Math.round(100*alb.unlocked/alb.total):0;
+  const def=snap.defis||{faits:0,total:0};
+  function tuile(lab,val,sub,frac){
+    return '<div class="tuile"><div class="lab">'+lab+'</div><div class="val">'+val+(sub?' <small>'+sub+'</small>':'')+'</div>'+
+      (frac!=null?'<div class="barre"><i style="width:'+Math.round(frac*100)+'%"></i></div>':'')+'</div>';
+  }
+  H+='<div class="carte"><h2><span class="ico"></span>Progression</h2><div class="grille">';
+  H+=tuile('Nuggets', snap.nuggets!=null?snap.nuggets:'—');
+  H+=tuile('Album', alb?alb.unlocked:'—', alb?('/ '+alb.total+' · '+pct+'%'):'', alb?alb.unlocked/alb.total:null);
+  H+=tuile('Défis', def.total?def.faits:'—', def.total?('/ '+def.total):'', def.total?def.faits/def.total:null);
+  H+=tuile('Pétitions signées', snap.petitionsSignees!=null?snap.petitionsSignees:'—', '/ '+PETITIONS_TOTAL, snap.petitionsSignees!=null?snap.petitionsSignees/PETITIONS_TOTAL:null);
+  H+=tuile('Jeux débloqués', snap.jeuxDebloques!=null?snap.jeuxDebloques:'—');
+  if(snap.course&&snap.course.medailles!=null) H+=tuile('Course · médailles', snap.course.medailles);
+  if(snap.royaume&&snap.royaume.resolus!=null) H+=tuile('Royaume · résolus', snap.royaume.resolus);
+  H+=tuile('100 % atteint', snap.centPourCent?'Oui 🎉':'Pas encore');
+  H+='</div>';
+  const info=[];
+  if(snap.premiereVisite) info.push('Première ouverture : '+esc(snap.premiereVisite));
+  if(snap.joursAbsents) info.push(snap.joursAbsents+' jour'+(snap.joursAbsents>1?'s':'')+' d’absence (programme décalé d’autant)');
+  if(info.length) H+='<div class="chips" style="margin-top:14px">'+info.map(x=>'<span class="chip">'+x+'</span>').join('')+'</div>';
+  H+='</div>';
+
+  /* 3. Visites */
+  const tpsTotal=sessions.reduce((a,s)=>a+Math.max(0,(s.lastSeen||s.start)-s.start),0);
+  const parJour={};
+  sessions.forEach(s=>{ const k=jour(s.start); parJour[k]=(parJour[k]||0)+Math.max(0,(s.lastSeen||s.start)-s.start); });
+  const joursVus=Object.keys(parJour).length;
+  H+='<div class="carte"><h2><span class="ico"></span>Visites</h2><div class="grille">';
+  H+=tuile('Jours joués', joursVus);
+  H+=tuile('Visites', sessions.length);
+  H+=tuile('Temps total', duree(tpsTotal));
+  H+=tuile('Visite moyenne', sessions.length?duree(tpsTotal/sessions.length):'—');
+  H+=tuile('Dernière visite', relatif(lastSeen));
+  H+='</div>';
+  // mini-calendrier des 21 derniers jours
+  let cal='<div class="cal" style="margin-top:14px">';
+  for(let i=20;i>=0;i--){ const d=new Date(); d.setDate(d.getDate()-i); const k=jour(d.getTime());
+    const vu=parJour[k]; const lettre=['D','L','M','M','J','V','S'][d.getDay()];
+    cal+='<div class="j"><div class="d">'+lettre+'</div><div class="b'+(vu?' vu':'')+'" title="'+k+'">'+(vu?Math.max(1,Math.round(vu/60000))+"'":'')+'</div></div>'; }
+  cal+='</div>';
+  H+=cal+'</div>';
+
+  /* 4. Temps par rubrique */
+  const vEntries=Object.entries(views).filter(([,ms])=>ms>0).sort((a,b)=>b[1]-a[1]);
+  const vMax=vEntries.length?vEntries[0][1]:1;
+  H+='<div class="carte"><h2><span class="ico"></span>Temps par rubrique</h2>';
+  if(!vEntries.length) H+='<p class="vide">Rien encore.</p>';
+  else{ H+='<div class="rows">'; vEntries.forEach(([id,ms])=>{
+    H+='<div class="row"><div class="nom">'+esc(RUBRIQUES[id]||id)+'</div>'+
+       '<div class="track"><i style="width:'+Math.round(100*ms/vMax)+'%"></i></div>'+
+       '<div class="tps">'+duree(ms)+'</div></div>'; });
+    H+='</div>'; }
+  H+='</div>';
+
+  /* 5. Jeux */
+  const gEntries=Object.entries(games).sort((a,b)=>(b[1].temps||0)-(a[1].temps||0));
+  H+='<div class="carte"><h2><span class="ico"></span>Jeux</h2>';
+  if(!gEntries.length) H+='<p class="vide">Elle n’a encore ouvert aucun jeu.</p>';
+  else{ H+='<table><thead><tr><th>Jeu</th><th class="num">Parties</th><th class="num">Temps</th><th class="num">Dernière fois</th></tr></thead><tbody>';
+    gEntries.forEach(([id,g])=>{ H+='<tr><td>'+esc(g.label||JEUX[id]||id)+'</td>'+
+      '<td class="num">'+(g.ouvertures||0)+'</td><td class="num">'+duree(g.temps)+'</td>'+
+      '<td class="num">'+(g.dernier?relatif(g.dernier):'—')+'</td></tr>'; });
+    H+='</tbody></table>'; }
+  H+='</div>';
+
+  /* 6. Pas encore touché */
+  const rubFaites=new Set(Object.keys(views)); rubFaites.add('accueil');
+  const rubManque=Object.keys(RUBRIQUES).filter(k=>!(views[k]>0));
+  const jeuxFaits=new Set(Object.keys(games));
+  const jeuxManque=Object.keys(JEUX).filter(k=>!jeuxFaits.has(k));
+  H+='<div class="carte"><h2><span class="ico"></span>Pas encore touché</h2>';
+  if(!rubManque.length && !jeuxManque.length) H+='<p class="vide">Elle a tout visité au moins une fois 👏</p>';
+  else{
+    if(rubManque.length) H+='<p style="margin:.2em 0 .5em;font-weight:700;font-size:.85rem;color:var(--cafe-doux)">Rubriques</p><div class="chips">'+rubManque.map(k=>'<span class="chip" style="background:#f2ece2;color:var(--cafe-doux);border-color:#e6dac6">'+esc(RUBRIQUES[k])+'</span>').join('')+'</div>';
+    if(jeuxManque.length) H+='<p style="margin:.9em 0 .5em;font-weight:700;font-size:.85rem;color:var(--cafe-doux)">Jeux</p><div class="chips">'+jeuxManque.map(k=>'<span class="chip" style="background:#f2ece2;color:var(--cafe-doux);border-color:#e6dac6">'+esc(JEUX[k])+'</span>').join('')+'</div>';
+  }
+  H+='</div>';
+
+  /* 7. Journal récent */
+  H+='<div class="carte"><h2><span class="ico"></span>Journal récent</h2>';
+  const recents=events.slice(-28).reverse();
+  if(!recents.length) H+='<p class="vide">Rien encore.</p>';
+  else{ H+='<ul class="tl">'; recents.forEach(e=>{ H+='<li><span class="q">'+relatif(e.t)+'</span><span>'+ligneEvent(e)+'</span></li>'; }); H+='</ul>'; }
+  H+='</div>';
+
+  $('#contenu').innerHTML=H;
+  $('#pied').innerHTML = 'Mise à jour '+relatif(lastSeen)+' · appareil '+esc(data.device||'?')+
+    ' · '+(mode==='ligne'?'données reçues en ligne':'données lues en local')+'<br>Observateur passif : rien de ceci n’est visible pour Kira.';
+}
+
+function ligneEvent(e){
+  switch(e.type){
+    case 'session_start': return 'A ouvert le site';
+    case 'vue_debut': return 'Est allée sur <b>'+esc(RUBRIQUES[e.id]||e.label||e.id)+'</b>';
+    case 'jeu_debut': return 'A lancé <b>'+esc(e.label||JEUX[e.id]||e.id)+'</b>';
+    case 'jeu_fin': return 'A quitté '+esc(e.label||JEUX[e.id]||e.id)+' (après '+duree(e.duree)+')';
+    case 'progression': {
+      const b=[]; if(e.nuggets!=null) b.push(e.nuggets+' nuggets'); if(e.album) b.push('album '+e.album.unlocked+'/'+e.album.total);
+      if(e.petitions!=null) b.push(e.petitions+' pétitions');
+      return 'Progression — '+ (b.join(' · ')||'mise à jour');
+    }
+    case 'vue_fin': return 'A quitté '+esc(RUBRIQUES[e.id]||e.label||e.id);
+    default: return esc(e.type);
+  }
+}
+
+async function rafraichir(){
+  try{ const {data,mode}=await charger(); rendre(data,mode); }
+  catch(err){ $('#contenu').innerHTML='<div class="carte"><h2><span class="ico"></span>Erreur</h2><p class="vide">'+esc(err.message||err)+'</p></div>'; }
+}
+/* ---------- Cadeaux envoyés par Louis ---------- */
+const CAD_PRESETS=[30,50,80,100,150,250,500];
+function cadUrl(id){ if(!FIREBASE||!FIREBASE.url) return null; const base=FIREBASE.url.replace(/\/$/,'')+'/cadeaux/'+encodeURIComponent(FIREBASE.joueur||'kira');
+  return base+(id?'/'+encodeURIComponent(id):'')+'.json'+(FIREBASE.secret?('?auth='+encodeURIComponent(FIREBASE.secret)):''); }
+function heure(t){ const d=new Date(t); return d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})+' à '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}); }
+function cadMsg(txt,cls){ const m=$('#cad-msg'); m.textContent=txt; m.className='cad-msg '+(cls||''); }
+function cadPresets(){
+  const v=Number($('#cad-n').value);
+  $('#cad-presets').innerHTML=CAD_PRESETS.map(n=>'<button type="button" data-n="'+n+'" class="'+(n===v?'on':'')+'">'+n+'</button>').join('');
+}
+$('#cad-presets').addEventListener('click',e=>{ const b=e.target.closest('[data-n]'); if(!b) return; $('#cad-n').value=b.dataset.n; cadPresets(); });
+$('#cad-n').addEventListener('input',cadPresets);
+async function cadCharger(){
+  const url=cadUrl(); const L=$('#cad-liste');
+  if(!url){ $('#cad-envoyer').disabled=true; L.innerHTML='<li class="vide">Disponible seulement en mode en ligne (Firebase).</li>'; return; }
+  try{
+    const r=await fetch(url,{cache:'no-store'}); if(!r.ok) throw new Error('Firebase '+r.status);
+    const d=(await r.json())||{};
+    const items=Object.entries(d).filter(([,v])=>v&&typeof v==='object').sort((a,b)=>(b[1].envoyeA||0)-(a[1].envoyeA||0)).slice(0,12);
+    if(!items.length){ L.innerHTML='<li class="vide">Aucun cadeau envoyé pour l’instant.</li>'; return; }
+    L.innerHTML=items.map(([id,v])=>{
+      let st, cls='st', annul='';
+      if(v.ouvertA){ st='Ouvert ✔ '+heure(v.ouvertA); cls+=' ouv'; }
+      else if(v.recuA){ st='Reçu par le site, Cannelle va l’apporter dès qu’elle est sur la carte'; annul='<button type="button" data-annule="'+esc(id)+'">Annuler</button>'; }
+      else { st='En attente : le site n’est pas ouvert (il arrivera à sa prochaine visite)'; annul='<button type="button" data-annule="'+esc(id)+'">Annuler</button>'; }
+      return '<li><span class="m">🎁 '+esc(v.montant)+' Nuggets</span><span class="'+cls+'">'+st+'</span><span style="color:var(--gris);font-size:.78rem">envoyé '+relatif(v.envoyeA)+'</span>'+annul+'</li>';
+    }).join('');
+  }catch(err){ L.innerHTML='<li class="vide">'+esc(err.message||err)+'</li>'; }
+}
+$('#cad-liste').addEventListener('click',async e=>{
+  const b=e.target.closest('[data-annule]'); if(!b) return;
+  b.disabled=true;
+  try{ const r=await fetch(cadUrl(b.dataset.annule),{method:'DELETE'}); if(!r.ok) throw new Error('Firebase '+r.status); cadMsg('Cadeau annulé.','ok'); }
+  catch(err){ cadMsg('Impossible d’annuler : '+(err.message||err),'err'); }
+  cadCharger();
+});
+$('#cad-envoyer').addEventListener('click',async()=>{
+  const n=Math.round(Number($('#cad-n').value));
+  if(!Number.isFinite(n)||n<1||n>5000){ cadMsg('Choisis un montant entre 1 et 5000 Nuggets.','err'); return; }
+  const url=cadUrl(); if(!url) return;
+  const btn=$('#cad-envoyer'); btn.disabled=true;
+  try{
+    const r=await fetch(url,{method:'POST',body:JSON.stringify({montant:n,envoyeA:Date.now()})});
+    if(!r.ok) throw new Error('Firebase '+r.status);
+    cadMsg('Envoyé ! '+n+' Nuggets : Cannelle va les apporter.','ok');
+  }catch(err){ cadMsg('Échec de l’envoi : '+(err.message||err),'err'); }
+  btn.disabled=false; cadCharger();
+});
+cadPresets(); cadCharger(); setInterval(cadCharger,10000);
+
+/* ---------- Bouteilles à la mer ---------- */
+function btUrl(chemin){ if(!FIREBASE||!FIREBASE.url) return null; return FIREBASE.url.replace(/\/$/,'')+'/bouteilles/'+encodeURIComponent(FIREBASE.joueur||'kira')+chemin+'.json'+(FIREBASE.secret?('?auth='+encodeURIComponent(FIREBASE.secret)):''); }
+function btMsg(txt,cls){ const m=$('#bt-msg'); m.textContent=txt; m.className='cad-msg '+(cls||''); }
+const btTa=$('#bt-texte');
+btTa.addEventListener('input',()=>{ $('#bt-cpt').textContent=btTa.value.length+' / 4000'; $('#bt-envoyer').disabled=!btTa.value.trim()||!btUrl(''); });
+async function btCharger(){
+  const L=$('#bt-liste'), E=$('#bt-elle');
+  if(!btUrl('')){ E.innerHTML='<p class="vide">Disponible seulement en mode en ligne (Firebase).</p>'; btTa.disabled=true; return; }
+  try{
+    const [re,rr]=await Promise.all([fetch(btUrl('/elle'),{cache:'no-store'}),fetch(btUrl('/reponses'),{cache:'no-store'})]);
+    if(!re.ok||!rr.ok) throw new Error('Firebase '+(re.ok?rr.status:re.status));
+    const elle=await re.json(), d=(await rr.json())||{};
+    E.innerHTML = elle&&elle.texte
+      ? '<div class="bt-elle"><small>Sa bouteille, jetée '+relatif(elle.at)+' ('+heure(elle.at)+')</small>'+esc(elle.texte)+'</div>'
+      : '<p class="vide" style="margin:0 0 12px">Elle n’a pas encore jeté sa bouteille à la mer. Tu peux quand même lui en envoyer une.</p>';
+    const items=Object.entries(d).filter(([,v])=>v&&typeof v==='object').sort((a,b)=>(b[1].envoyeA||0)-(a[1].envoyeA||0)).slice(0,12);
+    if(!items.length){ L.innerHTML='<li class="vide">Aucune bouteille envoyée pour l’instant.</li>'; return; }
+    L.innerHTML=items.map(([id,v])=>{
+      let st, cls='st', annul='';
+      if(v.luA){ st='Lue ✔ '+heure(v.luA); cls+=' ouv'; }
+      else if(v.arriveeA){ st='Échouée sur la plage '+heure(v.arriveeA)+', pas encore ouverte'; annul='<button type="button" data-bt-annule="'+esc(id)+'">Retirer</button>'; }
+      else if(v.recuA){ st='Reçue par le site : elle s’échouera dès qu’elle sera sur la carte'; annul='<button type="button" data-bt-annule="'+esc(id)+'">Retirer</button>'; }
+      else { st='En attente : le site n’est pas ouvert'; annul='<button type="button" data-bt-annule="'+esc(id)+'">Retirer</button>'; }
+      const apercu=String(v.texte||'').replace(/\s+/g,' ').slice(0,70)+(String(v.texte||'').length>70?'…':'');
+      return '<li><span class="m">🍾 « '+esc(apercu)+' »</span><span class="'+cls+'">'+st+'</span><span style="color:var(--gris);font-size:.78rem">envoyée '+relatif(v.envoyeA)+'</span>'+annul+'</li>';
+    }).join('');
+  }catch(err){ L.innerHTML='<li class="vide">'+esc(err.message||err)+'</li>'; }
+}
+$('#bt-liste').addEventListener('click',async e=>{
+  const b=e.target.closest('[data-bt-annule]'); if(!b) return;
+  b.disabled=true;
+  try{ const r=await fetch(btUrl('/reponses/'+encodeURIComponent(b.dataset.btAnnule)),{method:'DELETE'}); if(!r.ok) throw new Error('Firebase '+r.status); btMsg('Bouteille retirée.','ok'); }
+  catch(err){ btMsg('Impossible de la retirer : '+(err.message||err),'err'); }
+  btCharger();
+});
+$('#bt-envoyer').addEventListener('click',async()=>{
+  const texte=btTa.value.trim(); if(!texte) return;
+  const btn=$('#bt-envoyer'); btn.disabled=true;
+  try{
+    const r=await fetch(btUrl('/reponses'),{method:'POST',body:JSON.stringify({texte:texte.slice(0,4000),envoyeA:Date.now()})});
+    if(!r.ok) throw new Error('Firebase '+r.status);
+    btTa.value=''; $('#bt-cpt').textContent='0 / 4000';
+    btMsg('Bouteille envoyée ! Elle s’échouera sur la plage à son prochain passage sur la carte.','ok');
+  }catch(err){ btMsg('Échec de l’envoi : '+(err.message||err),'err'); btn.disabled=false; }
+  btCharger();
+});
+btCharger(); setInterval(btCharger,15000);
+
+$('#btn-maj').addEventListener('click', rafraichir);
+rafraichir();
+setInterval(rafraichir, 10000);
+</script>
+</body>
+</html>
