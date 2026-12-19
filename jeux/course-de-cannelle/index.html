@@ -2,7 +2,37 @@
 <html lang="fr" class="r55-loading r55-preparing">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=auto">
+<!-- Application à part sur l'écran d'accueil du téléphone (Safari : Partager → « Sur l'écran d'accueil ») -->
+<link rel="manifest" href="appli.webmanifest">
+<link rel="apple-touch-icon" href="images/appli-180.png">
+<link rel="icon" type="image/png" href="images/appli-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Course Cannelle">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#172c20">
+<style id="appli-tel">
+/* Ouvert seul sur un téléphone (pas dans Cannelle World) : écran figé, et « tourne ton téléphone » s'il est debout */
+html.appli-tel,html.appli-tel body{overscroll-behavior:none;touch-action:manipulation;-webkit-text-size-adjust:100%}
+#appli-tourne{display:none}
+@media (orientation:portrait){html.appli-tel #appli-tourne{display:flex;position:fixed;inset:0;z-index:2147483647;background:#172c20;color:#fff2d2;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:32px;font:700 20px/1.4 system-ui,sans-serif}}
+#appli-tourne .ic{font-size:64px;animation:appliTourne 2.2s ease-in-out infinite}
+@keyframes appliTourne{0%,30%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}
+</style>
+<script>
+(function(){try{
+  if (window.top !== window.self) return; // dans Cannelle World : rien ne change
+  if (!matchMedia('(pointer: coarse)').matches || Math.min(screen.width, screen.height) > 600) return;
+  document.documentElement.classList.add('appli-tel');
+  document.addEventListener('DOMContentLoaded', function(){
+    var d=document.createElement('div'); d.id='appli-tourne';
+    d.innerHTML='<div class="ic">📱</div><div>Tourne ton téléphone<br>pour jouer à la Course de Cannelle</div><div style="font-weight:500;font-size:15px;opacity:.8">Si l’écran ne tourne pas, désactive le verrouillage de la rotation dans le centre de contrôle.</div>';
+    document.body.appendChild(d);
+  });
+  ['gesturestart','gesturechange'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault()},{passive:false})});
+}catch(e){}})();
+</script>
 <title>La Course de Cannelle — R80</title>
 <style id="r55-critical">
 html.r55-loading,html.r55-loading body{margin:0;background:#172c20;min-height:100%;color:#fff2d2}
