@@ -30,6 +30,13 @@
       const finish = success => {
         if (settled) return;
         settled = true; cancel(timeout); im.onload = im.onerror = null;
+        // Réseau capricieux (téléphone) : chaque image ratée est retentée 4 fois en silence avant d'être signalée.
+        job.tries = (job.tries || 0) + 1;
+        if (!success && job.tries <= 4) {
+          active--; job.state = 'waiting'; im.removeAttribute?.('src');
+          timer(() => { job.state = 'pending'; pending.push(job); pump(); }, 1200 * job.tries);
+          pump(); return;
+        }
         job.state = success ? 'loaded' : 'failed'; active--;
         if (success) { loaded++; if (job.critical) criticalLoaded++; }
         else failed.add(job);
@@ -60,7 +67,7 @@
       snapshot,
       start() { if (started) return; started = true; notify(); pump(); },
       retry() {
-        for (const job of failed) job.state = 'pending';
+        for (const job of failed) { job.state = 'pending'; job.tries = 0; }
         failed.clear();
         pending = jobs.filter(j => j.state === 'pending' && j.critical).concat(jobs.filter(j => j.state === 'pending' && !j.critical));
         cursor = 0;
