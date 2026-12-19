@@ -266,7 +266,7 @@ dialog.jc-bottle[open]{animation:jcPop .3s cubic-bezier(.2,.8,.3,1) both}
     d.showModal(); ta.focus();
   }
 
-  /* ---------------- La bouteille : annonce (une seule fois, le lendemain de la 1re visite) ---------------- */
+  /* ---------------- La bouteille : annonce (une seule fois, dès la prochaine visite sur la carte, tutoriel terminé) ---------------- */
   const ANN = 'cannelleBouteilleAnnonce';
   // Début (minuit, heure locale) du jour de la première visite : la date est enregistrée « AAAA-MM-JJ ».
   const firstVisit = () => { const v = raw('cannelleSiteFirstVisitDate') || ''; const m = v.match(/^(\d{4})-(\d{2})-(\d{2})$/); if (m) return new Date(+m[1], +m[2] - 1, +m[3]).getTime(); const t = Date.parse(v) || Number(v); if (!t) return now(); const d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); };
@@ -291,7 +291,7 @@ dialog.jc-bottle[open]{animation:jcPop .3s cubic-bezier(.2,.8,.3,1) both}
     document.body.append(box); box.querySelector('button').focus({ preventScroll: true });
   }
   setInterval(() => {
-    if (window.cannelleTutorialRunning || raw('cannelleTutorielV1') !== 'done' || !onMapPage() || raw(ANN) === '1' || !bottleHere() || now() < firstVisit() + 86400000) return;
+    if (window.cannelleTutorialRunning || raw('cannelleTutorielV1') !== 'done' || !onMapPage() || raw(ANN) === '1' || !bottleHere()) return;
     window.CannelleUI?.enqueue?.({ key: 'bouteille-annonce', priority: 25, duration: 6000, valid: () => onMapPage() && raw(ANN) !== '1' && bottleHere(), show: () => announceBottle(false) });
   }, 17000);
 

@@ -26,6 +26,10 @@
 .mb-plat{transform:none!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;perspective:none!important;contain:none!important;will-change:auto!important;animation:none!important}
 .mb-x{position:absolute;z-index:5;top:max(6px,env(safe-area-inset-top));left:max(6px,env(safe-area-inset-left));width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(255,255,255,.75);background:rgba(20,14,10,.55);color:#fff;font:700 18px/1 system-ui,sans-serif;display:grid;place-items:center;opacity:.6;padding:0;-webkit-tap-highlight-color:transparent}
 .mb-x:active{opacity:1;transform:scale(.94)}
+/* La croix ne cache pas les infos du jeu (en haut à gauche dans les trois grands jeux) */
+.mb-jeu.re-stage>.mb-x,.mb-jeu.co-stage>.mb-x{left:50%;transform:translateX(-50%)}
+.mb-jeu.re-stage>.mb-x:active,.mb-jeu.co-stage>.mb-x:active{transform:translateX(-50%) scale(.94)}
+.mb-jeu.cc-stage>.mb-x{left:auto;right:max(10px,env(safe-area-inset-right));top:56px}
 .mb-mot{position:absolute;z-index:5;left:50%;bottom:14px;transform:translateX(-50%);padding:9px 16px;border-radius:999px;background:rgba(20,14,10,.82);color:#fff;font:700 14px Nunito,system-ui,sans-serif;white-space:nowrap;pointer-events:none;transition:opacity .6s}
 .mb-mot.fini{opacity:0}
 html.mb-en-jeu,html.mb-en-jeu body{overflow:hidden!important;overscroll-behavior:none}
@@ -138,7 +142,7 @@ html.cw-tel input,html.cw-tel textarea,html.cw-tel select{font-size:max(16px,1em
     const x = document.createElement('button'); x.type = 'button'; x.className = 'mb-x'; x.setAttribute('aria-label', 'Revenir au site'); x.textContent = '✕';
     x.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); fermer(); });
     const mot = document.createElement('div'); mot.className = 'mb-mot';
-    mot.textContent = debout() ? 'Penche ton téléphone pour jouer ↻' : 'La croix en haut à gauche ramène au site';
+    mot.textContent = debout() ? 'Penche ton téléphone pour jouer ↻' : 'La croix ✕ ramène au site';
     scene.classList.add('mb-jeu'); scene.append(x, mot);
     racine.classList.add('mb-en-jeu');
     jeu = { scene, plats, x, mot };
@@ -403,6 +407,46 @@ html.mb-pl-triomino #panel-triomino>.tmo-actions{grid-column:2;grid-row:4;margin
       .observe(document.body, { childList: true, subtree: true, characterData: true });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', lancerTextes, { once: true }); else lancerTextes();
+
+  /* ---------- Textes « clic / Échap » à l'intérieur des grands jeux (même site : on peut y écrire) ---------- */
+  const MOTS_JEUX = [
+    [/Clique sur le sol pour marcher et sur un habitant pour parler\. Sur téléphone, utilise le joystick et le bouton d’action\./g, 'Utilise le joystick (ou touche le sol) pour marcher, et le bouton d’action pour parler aux habitants.'],
+    [/ \(bouton Flair, touche F ou clic droit\)/g, ' (bouton Flair)'],
+    [/\(Espace, touche B, ou un clic sur Cannelle\)/g, '(touche Cannelle)'],
+    [/\(clic ou Espace pour passer\)/g, '(touche pour passer)'],
+    [/, ou utilise les flèches du clavier\)/g, ')'],
+    [/ ou un clic à côté pour revenir/g, 'Touche à côté pour revenir'],
+    [/\bclique dessus\b/g, 'appuie dessus'], [/\bClique dessus\b/g, 'Appuie dessus'],
+    [/\bclique pour le toucher\b/g, 'appuie pour le toucher'],
+    [/\bClique (sur|un|une|le|la|les|là)\b/g, 'Touche $1'], [/\bclique (sur|un|une|le|la|les|là)\b/g, 'touche $1'],
+    [/\bTouche sur /g, 'Touche '], [/\btouche sur /g, 'touche ']
+  ];
+  const CLE_JEUX = /[Cc]li(c|qu)|Échap|Espace|clavier/;
+  function reecrireJeu(doc, n) {
+    if (n.nodeType === 3) {
+      const t = n.nodeValue; if (!t) return;
+      if (t.trim() === 'Échap' && /clic à côté|à côté pour revenir/.test(n.parentNode?.parentNode?.textContent || '')) { n.nodeValue = ''; return; }
+      if (!CLE_JEUX.test(t)) return;
+      let u = t; for (const [a, b] of MOTS_JEUX) u = u.replace(a, b); if (u !== t) n.nodeValue = u; return;
+    }
+    if (n.nodeType !== 1 || /^(SCRIPT|STYLE|TEXTAREA|INPUT|CANVAS)$/i.test(n.tagName)) return;
+    const w = doc.createTreeWalker(n, NodeFilter.SHOW_TEXT); let x; const l = []; while ((x = w.nextNode())) l.push(x); l.forEach(y => reecrireJeu(doc, y));
+  }
+  const cadresVus = new WeakSet();
+  function surveillerCadres() {
+    if (!tel()) return;
+    for (const f of document.querySelectorAll('#game-card iframe')) {
+      let doc; try { doc = f.contentDocument; } catch (_) { continue; }
+      if (!doc || !doc.body || cadresVus.has(doc)) continue;
+      cadresVus.add(doc);
+      // Royaume des Énigmes : « Comment jouer » s'ouvrait sous l'écran-titre
+      if (/royaume/i.test(f.src)) { const st = doc.createElement('style'); st.textContent = '.roy-panel{z-index:56}'; doc.head.appendChild(st); }
+      reecrireJeu(doc, doc.body);
+      new MutationObserver(ms => { for (const m of ms) { if (m.type === 'characterData') reecrireJeu(doc, m.target); else for (const n of m.addedNodes) reecrireJeu(doc, n); } })
+        .observe(doc.body, { childList: true, subtree: true, characterData: true });
+    }
+  }
+  setInterval(surveillerCadres, 800);
 
   window.CannelleMobile = { get actif() { return tel(); }, jeu: { ouvrir: () => ouvrir(document.querySelector('#game-card .game-panel.active')?.querySelector(SCENES)), fermer, get ouvert() { return !!jeu; } } };
 })();
