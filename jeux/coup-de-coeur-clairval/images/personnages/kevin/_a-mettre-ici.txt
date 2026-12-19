@@ -1,0 +1,12 @@
+Kevin Morin
+roux bouclé, taches de rousseur, yeux verts, sweat noir, gros casque de gamer
+
+Images à mettre dans ce dossier (6), PNG sur fond transparent, en buste :
+  rire.png   (rire (grand sourire))
+  neutre.png   (neutre)
+  surpris.png   (surpris)
+  sourire-en-coin.png   (sourire en coin)
+  sourire.png   (sourire)
+  triste.png   (triste)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

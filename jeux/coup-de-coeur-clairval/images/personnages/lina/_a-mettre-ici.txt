@@ -1,0 +1,10 @@
+Lina
+petite fille de 10 ans, peau brune, queue de cheval, sweat rose poudré, une montre licorne au poignet (son pyjama licorne a son propre dossier, lina-pyjama)
+
+Images à mettre dans ce dossier (4), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  triste.png   (triste)
+  sourire.png   (sourire)
+  surpris.png   (surpris)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

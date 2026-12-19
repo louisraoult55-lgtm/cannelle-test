@@ -1,0 +1,12 @@
+Inès — tenue « ines-soiree » (ch. 3)
+Inès en robe rouge de soirée, à la place du gilet rose et de la chemise ; queue-de-cheval rousse et frange comme d’habitude ; un grand sac à l’épaule. La même robe que dans l’illustration ch3-amis-villa.
+Même visage, même cadrage et même échelle que les portraits du dossier « ines ».
+
+Images à mettre dans ce dossier (4), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  sourire-en-coin.png   (sourire en coin)
+  triste.png   (triste)
+
+Le jeu l’affiche : ch. 3, samedi soir, à la villa des Delaunay (quand elle y va).
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « ines »).

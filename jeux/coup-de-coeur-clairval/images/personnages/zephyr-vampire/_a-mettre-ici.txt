@@ -1,0 +1,11 @@
+Zéphyr Valcourt — tenue « zephyr-vampire » (ch. 6)
+Zéphyr en comte vampire : cape noire doublée de satin rouge, col relevé, sur une chemise blanche ; cheveux argentés attachés bas. Sans les fausses canines dans la bouche (il les enlève pour parler).
+Même visage, même cadrage et même échelle que les portraits du dossier « zephyr ».
+
+Images à mettre dans ce dossier (3), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+
+Le jeu l’affiche : ch. 6, Halloween, de la récré du matin jusqu’au slow.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « zephyr »).

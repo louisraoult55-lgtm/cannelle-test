@@ -1,0 +1,10 @@
+Noam Achard — tenue « noam-soiree » (ch. 6)
+Noam en chemise noire à la place du t-shirt blanc, un simple masque noir plié à la main (pas sur le visage) ; cheveux bruns plaqués, chaîne.
+Même visage, même cadrage et même échelle que les portraits du dossier « noam ».
+
+Images à mettre dans ce dossier (2), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+
+Le jeu l’affiche : ch. 6, la soirée d’Halloween, s’il vient.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « noam »).

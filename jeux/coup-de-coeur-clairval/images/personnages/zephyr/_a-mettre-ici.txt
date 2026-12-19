@@ -1,0 +1,19 @@
+Zéphyr Valcourt
+longs cheveux blanc argenté en queue basse, mèche de côté, yeux framboise, blazer bordeaux, cravate dorée, chevalière
+
+Images à mettre dans ce dossier (8), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  sourire-en-coin.png   (sourire en coin)
+  triste.png   (triste)
+  colere.png   (en colère)
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.
+
+Facultatif (version 37) :
+  mouille.png   (sous la pluie : cheveux mouillés et collés, gouttes sur le visage et les vêtements, vêtements assombris par l’eau ; expression neutre ou petit sourire, même cadrage que les autres)
+      Utilisée pour toutes ses émotions dans les scènes de pluie : ch. 7 (la gare, le dernier train).
+      Si elle manque, le jeu garde les images normales.

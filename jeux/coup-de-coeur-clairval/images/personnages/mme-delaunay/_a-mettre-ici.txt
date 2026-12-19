@@ -1,0 +1,11 @@
+Mme Delaunay
+blonde, carré, tailleur crème, bijou doré
+
+Images à mettre dans ce dossier (5), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  surpris.png   (surpris)
+  colere.png   (en colère)
+  sourire.png   (sourire)
+  triste.png   (triste)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

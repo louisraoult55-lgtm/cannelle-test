@@ -1,0 +1,13 @@
+Maman
+carré brun, traits doux, col roulé
+
+Images à mettre dans ce dossier (7), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  triste.png   (triste)
+  sourire.png   (sourire)
+  colere.png   (en colère)
+  sourire-en-coin.png   (sourire en coin)
+  rire.png   (rire (grand sourire))
+  surpris.png   (surpris)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

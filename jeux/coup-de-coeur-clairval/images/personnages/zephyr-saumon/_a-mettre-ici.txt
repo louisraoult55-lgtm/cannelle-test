@@ -1,0 +1,13 @@
+Zéphyr Valcourt — tenue « zephyr-saumon » (ch. 4)
+Zéphyr enrhumé : son blazer passé du bordeaux au rose saumon au séchage, un peu trop court aux poignets ; écharpe en soie bordeaux enroulée haut autour du cou ; nez rougi, un mouchoir à la main ; cravate dorée, cheveux argentés en queue basse.
+Même visage, même cadrage et même échelle que les portraits du dossier « zephyr ».
+
+Images à mettre dans ce dossier (5), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Le jeu l’affiche : ch. 4, toute la journée, seulement s’il a sauté dans la piscine au ch. 3.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « zephyr »).

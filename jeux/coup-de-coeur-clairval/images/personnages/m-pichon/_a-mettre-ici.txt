@@ -1,0 +1,11 @@
+M. Pichon
+chauve, moustache, lunettes, veste brune, cravate verte, un pigeon sur l’épaule
+
+Images à mettre dans ce dossier (5), WebP sur fond transparent, en buste :
+  sourire.webp   (sourire)
+  rire.webp   (rire (grand sourire))
+  neutre.webp   (neutre)
+  surpris.webp   (surpris)
+  triste.webp   (triste)
+
+Une émotion absente utilise neutre.webp ; si neutre.webp manque aussi, le jeu garde son dessin.

@@ -1,0 +1,12 @@
+Sacha Ravel
+cheveux noirs ébouriffés avec une mèche turquoise, yeux noisette, boucle d’oreille, peinture sur les mains, sweat anthracite
+
+Images à mettre dans ce dossier (6), PNG sur fond transparent, en buste :
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  neutre.png   (neutre)
+  surpris.png   (surpris)
+  sourire-en-coin.png   (sourire en coin)
+  triste.png   (triste)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

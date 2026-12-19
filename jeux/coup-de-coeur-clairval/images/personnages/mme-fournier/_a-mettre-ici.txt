@@ -1,0 +1,10 @@
+Mme Fournier
+prof d’anglais, la quarantaine, carré auburn, col roulé vert sapin, boucles d’oreilles
+
+Images à mettre dans ce dossier (4), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  surpris.png   (surpris)
+  rire.png   (rit)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

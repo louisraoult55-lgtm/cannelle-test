@@ -1,0 +1,178 @@
+Photos et dessins envoyés par message : 32 images. Format portrait 3:4 (768 × 1024 au moins), PNG, JPG ou WEBP, nommées exactement comme ci-dessous.
+Elles s'affichent dans les bulles du téléphone (petit format, coins arrondis), puis en grand dans l'app Photos. Pas de cadre, pas de légende, pas d'interface de téléphone autour : le jeu les ajoute.
+Tant qu'une image manque, le jeu dessine une vignette avec la description (un papier ligné pour les dessins de Clémence, une photo floue colorée sinon). Rien ne casse.
+Règles communes : l'héroïne apparaît normalement, visage compris (son visage est celui défini dans le jeu) ; elle n'est presque jamais sur ces photos : c'est elle qui les reçoit. Les photos de téléphone ont l'air de vraies photos de lycéens : cadrage approximatif, lumière du soir, un peu de bruit. Les dessins de Clémence sont des dessins au crayon et au feutre sur une page de carnet (on voit le papier), photographiés de près.
+(Le selfie de Dantès du chapitre 5 reste dans images/telephone/dantes-selfie-1.png, voir le fichier de ce dossier-là.)
+
+======================================================================
+CHAPITRE 1 · PREMIER JOUR (lundi soir, chambre, vers 21 h)
+======================================================================
+
+napoleon-cercle.png — Milo : le cercle de Napoléon
+    Qui l'envoie, quand : Milo, le lundi soir du chapitre 1, si l'héroïne a aidé à calibrer Napoléon (« Napoléon vient de tracer un cercle parfait. Tout seul. »).
+    Ce qu'on doit voir : une grande feuille blanche posée sur l'établi de la salle de robotique, avec un cercle parfait au feutre noir au milieu. Dans un coin du cadre, la pince métallique de Napoléon (bras robotique à pince) tient encore le feutre. Lumière orange de la lampe d'établi.
+
+napoleon-eclairs.png — Milo : les éclairs de Napoléon
+    Qui l'envoie, quand : Milo, le lundi soir du chapitre 1, si l'héroïne n'a pas aidé (« Napoléon a dessiné un éclair ce soir. Puis un deuxième. Il a de la rancune. »).
+    Ce qu'on doit voir : la même feuille, mais avec deux éclairs au feutre noir tracés si fort que le papier est troué par endroits. La pince de Napoléon dans le coin.
+
+napoleon-coeur.png — Milo : le cœur « raté »
+    Qui l'envoie, quand : Milo, le lundi soir du chapitre 1, s'il a un peu le béguin (« PS : Napoléon a dessiné un cœur. Il prétend que c'est un carré raté. »).
+    Ce qu'on doit voir : un cœur un peu carré, d'un seul trait de feutre, qui tremble dans un angle. Rien d'autre sur la feuille.
+
+======================================================================
+CHAPITRE 2
+======================================================================
+
+dantes-bandes.png — Dantès : les bandes de boxe
+    Qui l'envoie, quand : Dantès, le mardi soir du chapitre 2, si l'héroïne lui a offert des bandes de boxe (« Elles servent. » / « Tu montres pas ça. »).
+    Ce qu'on doit voir : deux mains d'adolescent enroulées dans des bandes de boxe neuves (rouges ou noires), posées sur un sac de frappe en cuir usé. Photo floue, mal cadrée, prise d'en haut, dans la salle de boxe du lycée le soir. Pas de visage.
+
+======================================================================
+CHAPITRE 3
+======================================================================
+
+ciel-tilleul.png — l'héroïne → Léon : le ciel par la fenêtre
+    Qui l'envoie, quand : l'héroïne elle-même, à Léon, le dimanche soir du chapitre 3 (réponse « Lui envoyer une photo du ciel par ta fenêtre »).
+    Ce qu'on doit voir : le ciel du soir vu de la fenêtre de sa chambre, bleu foncé qui vire à l'orange en bas, avec au premier plan, en ombre, la branche du vieux tilleul du jardin.
+
+registre-retenues-1987.png — l'héroïne : la page du registre
+    Qui l'envoie, quand : l'héroïne, au chapitre 3 (passe_ch3.js, conversation de l'enquête) : « 📷 Photo : la page quarante-sept du registre des retenues, 1987. »
+    Ce qu'on doit voir : une page de registre ancien, papier jauni, colonnes à l'encre, écriture de surveillant ; en haut « 1987 », numéro de page 47. Prise au téléphone, un peu de biais, avec un doigt qui tient la page.
+
+======================================================================
+CHAPITRE 4
+======================================================================
+
+plafond-araignee.png — l'héroïne → Firmin : son plafond
+    Qui l'envoie, quand : l'héroïne, à Firmin, le lundi soir du chapitre 4 (réponse « Lui envoyer une photo du plafond de ta chambre »).
+    Ce qu'on doit voir : un plafond blanc, une ampoule nue au bout de son fil, et une petite toile d'araignée dans un coin. Rien d'autre. Lumière de lampe de chevet.
+
+clemence-gaspard.png — Clémence : Gaspard, le cactus
+    Qui l'envoie, quand : Clémence, le lundi soir du chapitre 4.
+    Ce qu'on doit voir : un dessin au crayon d'un petit cactus en pot, avec un nœud papillon bordeaux au feutre, et une trace de semelle de chaussure en diagonale sur la page (la seule chose qu'elle n'a pas dessinée).
+
+======================================================================
+CHAPITRE 5
+======================================================================
+
+clemence-derniere-rose.png — Clémence : la dernière rose
+    Qui l'envoie, quand : Clémence, le soir du chapitre 5.
+    Ce qu'on doit voir : un dessin de la dernière rose rouge de la serre, tombée sur de la terre noire, un pétale encore accroché. Crayon gris, la rose seule en couleur.
+
+sacha-baleine-mur.png — Sacha : la baleine finie
+    Qui l'envoie, quand : Sacha, vers 1 h du matin dans la nuit du chapitre 5 (scène, hors du téléphone) : « Elle est finie. Elle regarde le lycée. »
+    Ce qu'on doit voir : un mur gris, la nuit, éclairé par un lampadaire, avec une baleine turquoise immense peinte à la bombe, qui nage vers le haut. Un œil blanc, très rond, très ouvert. Pas de personnage.
+
+clemence-graphique-preau.png — Clémence : le garçon dans la colonne « préau »
+    Qui l'envoie, quand : Clémence, le soir du chapitre 5 (jeudi 16 octobre), si elle était la binôme de l'héroïne pour le questionnaire de Mme Ledoux (« Si Clairval fermait l'an prochain, qu'est-ce que vous regretteriez ? ») et qu'elles ont commencé par « les gens que personne n'interroge jamais » (« La colonne « préau » est en vert d'eau. Le garçon des marches est assis dedans. Il ne le saura pas. »).
+    Ce qu'on doit voir : une page de carnet avec un graphique en barres colorié au crayon de couleur vert d'eau, chaque barre avec son étiquette écrite à la main ; la colonne « préau » est la plus haute. Dedans, débordant un peu dans la marge, un garçon dessiné au crayon gris, tout petit, assis sur une marche, les coudes sur les genoux, vu de loin (on ne doit pas pouvoir dire qui c'est). Rien d'autre en couleur que le vert d'eau.
+
+======================================================================
+CHAPITRE 6 · HALLOWEEN (la nuit, minuit et demi)
+Ces trois photos sont prises par Bastien pendant la soirée d'Halloween et postées dans le groupe de la classe, à minuit et demi, si l'héroïne n'a répondu à personne (« Ne répondre à personne. Laisser minuit décider. ») : le jeu montre celle du camp que sa personnalité lui donne. L'héroïne y apparaît normalement, visage compris (son visage est celui défini dans le jeu). Son costume d'Halloween dépend des choix : cadre en buste, avec un manteau sombre fermé jusqu'au menton par-dessus et rien sur la tête. Ce sont des photos de nuit prises au flash, un peu granuleuses, cadrage d'amateur.
+======================================================================
+
+ch6-groupe-revolte.png — Bastien : sous le grand arbre
+    Qui l'envoie, quand : Bastien, dans le groupe de la classe, la nuit d'Halloween (chapitre 6, vers minuit et demi), quand le camp de l'héroïne est la Révolte. Sa légende : « Sous l'arbre, vers neuf heures. Les premières banderoles. Lundi de la rentrée, devant le portail, ils seront au moins trois. »
+    Ce qu'on doit voir : la cour la nuit, sous le grand tilleul presque sans feuilles, éclairée par le flash. Dantès (blouson trop grand fermé jusqu'au menton, pas déguisé) et Firmin (en « dormeur » : veste de pyjama rayée par-dessus son sweat vert olive) de chaque côté, et l'héroïne entre eux. Firmin porte sous le bras une pile de grandes feuilles blanches roulées ; l'héroïne en tient une, à moitié déroulée, encore vierge. Personne ne sourit vraiment à l'objectif : ils ont l'air surpris en train de préparer quelque chose.
+
+ch6-groupe-enquete.png — Bastien : le hall, sous la seule lampe
+    Qui l'envoie, quand : Bastien, dans le groupe de la classe, la nuit d'Halloween (chapitre 6, vers minuit et demi), quand le camp de l'héroïne est l'Enquête. Sa légende : « Le hall, vers neuf heures et demie. Le centenaire a trouvé ses archivistes. »
+    Ce qu'on doit voir : le hall du lycée dans le noir, une seule lampe allumée au-dessus de la plaque de bronze et du vieux banc. Devant la plaque, Léon (sweat gris, capuche baissée, pas déguisé) et l'héroïne, côte à côte, la tête levée vers le bronze ; à leurs pieds, un carton marqué « ARCHIVES — CENTENAIRE ». Le flash les a surpris : Léon plisse les yeux.
+
+ch6-groupe-double.png — Bastien : la salle de robotique
+    Qui l'envoie, quand : Bastien, dans le groupe de la classe, la nuit d'Halloween (chapitre 6, vers minuit et demi), quand le camp de l'héroïne est le Double jeu. Sa légende : « Salle de robotique, vers neuf heures. Ils se sont tus quand je suis entré. Je n'ai pas posé de question. »
+    Ce qu'on doit voir : la salle de robotique éclairée par la seule lampe de l'établi. Zéphyr (chemise blanche, sa cape noire doublée de rouge posée sur le dossier) à cheval sur une chaise retournée ; Milo (blouse blanche de savant fou par-dessus son sweat bleu) assis sur l'établi ; l'héroïne entre eux deux, penchée sur un bureau. Tous les trois lèvent la tête vers l'objectif, l'air pris en faute. Dans un coin du cadre, la pince de Napoléon.
+
+======================================================================
+CHAPITRE 7 (les vacances)
+======================================================================
+
+gwendoline-gabriel-lac.png — Inès : la photo du lac
+    Qui l'envoie, quand : Inès, le premier soir des vacances (chapitre 7), si l'héroïne n'a pas passé l'après-midi avec elle (« Tu as vu la photo ? Gwendoline et lui, au bord d'un lac. Il a l'air d'un otage. »).
+    Ce qu'on doit voir : une capture d'écran d'un réseau social : Gwendoline et Gabriel au bord d'un lac. Elle sourit à l'objectif, impeccable (manteau camel) ; lui est raide comme un piquet, regarde ailleurs. Bandeau de l'application en haut, quelques cœurs en bas.
+
+clemence-foyer-vide.png — Clémence : le foyer après la soirée
+    Qui l'envoie, quand : Clémence, le premier soir des vacances (chapitre 7).
+    Ce qu'on doit voir : dessin au crayon gris du foyer vide après la soirée d'Halloween : deux cents chaises en désordre. Sur l'une d'elles, un bonnet de nuit oublié, le seul élément en rouge.
+
+castaing-rectorat.png — Milo : Castaing sur le site du rectorat
+    Qui l'envoie, quand : Milo, dans la conversation du « double jeu » avec Zéphyr, au chapitre 7.
+    Ce qu'on doit voir : une capture d'écran d'un site officiel (bandeau bleu-blanc-rouge sobre) : un homme d'une cinquantaine d'années, costume gris, cravate bleue, qui sourit devant un drapeau. Il ne faut pas pouvoir lire de vrai nom d'institution réelle.
+
+clemence-chat-abribus.png — Clémence : le chat de l'abribus
+    Qui l'envoie, quand : Clémence, dans le groupe « Les filles du banc » (chapitre 7, ajouts32.js).
+    Ce qu'on doit voir : une photo floue d'un chat roux (orange brûlé, tache blanche sur le nez), très digne, assis sous un abribus, la queue enroulée autour des pattes.
+
+clemence-table-tilleuls.png — Clémence : la table du café
+    Qui l'envoie, quand : Clémence, le dernier soir des vacances (chapitre 7), si l'héroïne a pris la photo de groupe au Polaroid.
+    Ce qu'on doit voir : la photo de la grande table du Café des Tilleuls redessinée au feutre, tous les amis autour ; dans un coin, Monsieur Paulo (le vieux monsieur à l'échiquier) porte une couronne dorée.
+
+======================================================================
+CHAPITRE 8
+======================================================================
+
+clemence-gymnase-robot.png — Clémence : le gymnase et la boîte noire
+    Qui l'envoie, quand : Clémence, le soir du chapitre 8, si l'héroïne lui a demandé ce dessin.
+    Ce qu'on doit voir : dessin du gymnase plein, vu d'en haut ; au milieu, un petit robot ; dans la tribune, deux hommes en manteau, de dos ; l'un tient une boîte noire sous le bras.
+
+clemence-eclat-platre.png — Clémence : l'éclat de plâtre
+    Qui l'envoie, quand : Clémence, le soir du chapitre 8 (autre variante).
+    Ce qu'on doit voir : un éclat de plâtre dessiné très agrandi, avec ses cinq couches de couleur bien visibles ; dessous, au crayon : « 1926 ? ».
+
+clemence-gymnase-kevin.png — Clémence : le gymnase et Kevin
+    Qui l'envoie, quand : Clémence, le soir du chapitre 8 (variante par défaut).
+    Ce qu'on doit voir : le gymnase plein vu d'en haut, un petit robot au milieu, et dans un coin, tout petit, Kevin avec sa pancarte.
+
+plafond-lampe.png — l'héroïne → Dantès : son plafond
+    Qui l'envoie, quand : l'héroïne, à Dantès, le soir du chapitre 8 (« T'as un plafond de riche, Cagettes. »).
+    Ce qu'on doit voir : un plafond blanc sans une fissure, avec une lampe boule en papier.
+
+milo-point-bleu.png — Milo : le point bleu
+    Qui l'envoie, quand : Milo, la nuit du chapitre 8 (fil « double jeu »), quand le camion quitte le lycée.
+    Ce qu'on doit voir : une capture d'écran d'une carte de nuit (thème sombre) : la zone industrielle nord, des rues grises, et un point bleu arrêté devant un grand rectangle gris (un entrepôt).
+
+======================================================================
+CHAPITRE 9
+======================================================================
+
+clemence-chaton-boue.png — Clémence : le chaton
+    Qui l'envoie, quand : Clémence, le soir du chapitre 9, si elle a vu l'héroïne sauver le chaton.
+    Ce qu'on doit voir : dessin d'une fille allongée dans la boue (l'héroïne, de profil, la joue presque contre le sol), le bras dans un trou, et une toute petite tête de chat au bout de ses doigts. Le reste de la cour est vide.
+
+clemence-clementine.png — Clémence : la clémentine
+    Qui l'envoie, quand : Clémence, le soir du chapitre 9 (autre variante).
+    Ce qu'on doit voir : une grille verte, la pluie en traits fins, et une seule clémentine orange dans le caniveau. En bas, au crayon : « pour toi, sèche ».
+
+======================================================================
+CHAPITRE 10 ET TOUS LES SOIRS D'ÉCHECS
+======================================================================
+
+kevin-ours.png — Kevin : le selfie avec l'ours
+    Qui l'envoie, quand : Kevin, le soir du chapitre 10, s'il est allé au muséum.
+    Ce qu'on doit voir : un selfie au muséum d'histoire naturelle : Kevin, flou, fait un signe de victoire à côté d'un ours brun empaillé, lui parfaitement net.
+
+milo-feuille-partie.png — Milo : la partie recopiée
+    Qui l'envoie, quand : Milo, le soir qui suit une partie d'échecs pas encore racontée (n'importe quel chapitre à partir du 3).
+    Ce qu'on doit voir : une feuille de partie d'échecs recopiée à la main, coup par coup, avec des flèches de quatre couleurs dessinées sur un petit échiquier ; une seule flèche est entourée en rouge.
+
+======================================================================
+CHAPITRE 11 (vendredi 21 novembre, la nuit après le tournoi de Kevin)
+======================================================================
+
+selfie-tournoi.png — Inès : le selfie du tournoi
+    Qui l'envoie, quand : Inès, la nuit du vendredi, après le tournoi de jeu vidéo de Kevin au foyer (chapitre 11), en tête de sa rafale de messages.
+    Ce qu'on doit voir : un selfie dans le foyer, le soir, à la lueur bleue des écrans : Inès (rousse, queue-de-cheval et frange, yeux verts, un pull) et l'héroïne (son apparence de référence, visage compris, comme sur les selfies de la galerie), joue contre joue, qui sourient ; au-dessus d'elles, une chauve-souris en papier qui pend du plafond. Derrière, Kevin (roux bouclé, sweat noir, casque autour du cou), flou, les bras en l'air. Cadrage serré : le haut des têtes est coupé par le bord (Inès porte un béret bordeaux dans certaines parties et pas dans d'autres : on ne doit pas pouvoir le dire).
+
+ines-beret.png — Inès : le béret qui dort
+    Qui l'envoie, quand : Inès, la même nuit, si l'héroïne lui répond « Le béret était parfait. » (seulement quand Inès porte son béret bordeaux, depuis le rendez-vous du chapitre 10).
+    Ce qu'on doit voir : un béret bordeaux posé sur un oreiller blanc, roulé en rond « comme un chat qui dort ». Lumière de lampe de chevet. Rien d'autre qu'un coin de couette.
+
+kevin-nyctalope-quitte.png — Kevin : la bande grise
+    Qui l'envoie, quand : Kevin, la même nuit (« premiere fois que je la prends en photo, sa deco. pour les archives »).
+    Ce qu'on doit voir : le grand écran du foyer, pris au téléphone, de travers, avec des reflets et un léger moirage d'écran : une image de jeu figée et grise (une forêt la nuit, des troncs bleus à peine visibles), barrée d'une bande où l'on lit, en petites lettres sans majuscule, « nyctalope a quitté la partie ». Dans le coin, une horloge en petits chiffres blancs : 21:59. En bas du cadre, le bord de la petite scène.
+
+clemence-nuques.png — Clémence : les nuques
+    Qui l'envoie, quand : Clémence, la même nuit (« Les nuques de ce soir. Kevin, j'ai pris le rouge brique, il n'y avait pas plus rouge. »).
+    Ce qu'on doit voir : une page de carnet dessinée au crayon : des nuques de joueurs vus de dos, penchés sur leurs écrans, et un fil électrique qui court de l'une à l'autre. Une seule nuque est coloriée, en rouge brique vif : celle de Kevin (cheveux roux bouclés, casque). Dans un coin de la page, près d'un radiateur esquissé, une nuque à peine commencée, juste quelques traits (« Il est parti avant. »).

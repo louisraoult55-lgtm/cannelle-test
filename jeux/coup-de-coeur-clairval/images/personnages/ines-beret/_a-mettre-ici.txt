@@ -1,0 +1,16 @@
+Inès — tenue « ines-beret » (ch. 6 à 10)
+Inès dans sa tenue de tous les jours (gilet rose sur chemise blanche, queue-de-cheval rousse et frange, yeux verts) avec un béret noir. C’est son nouveau portrait habituel à partir d’Halloween : les 8 émotions.
+Même visage, même cadrage et même échelle que les portraits du dossier « ines ».
+
+Images à mettre dans ce dossier (8), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  sourire-en-coin.png   (sourire en coin)
+  triste.png   (triste)
+  colere.png   (en colère)
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Le jeu l’affiche : ch. 6 jusqu’aux coulisses (ensuite c’est la citrouille), puis tous les chapitres 7 à 10.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « ines »).

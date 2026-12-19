@@ -1,0 +1,13 @@
+Zéphyr Valcourt — tenue « zephyr-trempe » (ch. 3)
+Zéphyr trempé dans sa veste de soirée (la même que zephyr-soiree) : cheveux argentés mouillés et collés, mèches qui gouttent, veste et chemise assombries par l’eau, gouttes sur le visage. À dessiner pudique : cheveux et vêtements mouillés, rien qui colle à la peau.
+Même visage, même cadrage et même échelle que les portraits du dossier « zephyr ».
+
+Images à mettre dans ce dossier (5), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Le jeu l’affiche : ch. 3, à la villa, dès qu’il saute dans la piscine pour la sortir de l’eau, et jusqu’à minuit (sa danse de fin comprise).
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « zephyr »).

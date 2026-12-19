@@ -1,0 +1,11 @@
+Kevin Morin — tenue « kevin-pnj » (ch. 6)
+Kevin dans sa tenue habituelle (sweat noir, casque de gamer autour du cou) avec, sur la poitrine, un carton suspendu à une ficelle où il a écrit « PNJ » au feutre.
+Même visage, même cadrage et même échelle que les portraits du dossier « kevin ».
+
+Images à mettre dans ce dossier (3), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+
+Le jeu l’affiche : ch. 6, Halloween.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « kevin »).

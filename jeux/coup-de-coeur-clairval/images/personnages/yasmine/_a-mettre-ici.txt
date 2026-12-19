@@ -1,0 +1,10 @@
+Yasmine Haddad (lycée Jean-Moulin, robotique — nouvelle au ch. 4)
+peau mate, cheveux noirs en queue-de-cheval très serrée, lunettes rectangulaires, veste bleu marine fermée jusqu’en haut, chemise blanche
+
+Images à mettre dans ce dossier (4), WebP sur fond transparent, en buste :
+  neutre.webp   (neutre)
+  sourire-en-coin.webp   (sourire en coin)
+  sourire.webp   (sourire)
+  surpris.webp   (surpris)
+
+Une émotion absente utilise neutre.webp ; si neutre.webp manque aussi, le jeu garde son dessin.

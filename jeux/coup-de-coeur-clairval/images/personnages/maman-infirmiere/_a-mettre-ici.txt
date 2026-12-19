@@ -1,0 +1,12 @@
+Maman — tenue « maman-infirmiere » (ch. 7)
+Maman au travail : blouse bleue d’infirmière, badge épinglé sur la poitrine, un stylo derrière l’oreille.
+Même visage, même cadrage et même échelle que les portraits du dossier « maman ».
+
+Images à mettre dans ce dossier (4), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  triste.png   (triste)
+
+Le jeu l’affiche : ch. 7, au CHU (service d’ophtalmologie), quand l’héroïne lui apporte son déjeuner.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « maman »).

@@ -1,0 +1,9 @@
+Hugo
+châtain roux, blouson bleu marine avec un écusson
+
+Images à mettre dans ce dossier (3), PNG sur fond transparent, en buste :
+  sourire-en-coin.png   (sourire en coin)
+  rire.png   (rire (grand sourire))
+  colere.png   (en colère)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

@@ -1,0 +1,19 @@
+Inès
+rousse cuivrée, queue de cheval avec frange, yeux verts, uniforme avec gilet rose, toujours un classeur
+
+Images à mettre dans ce dossier (8), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  sourire-en-coin.png   (sourire en coin)
+  triste.png   (triste)
+  colere.png   (en colère)
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.
+
+Facultatif (version 37) :
+  mouille.png   (sous la pluie : cheveux mouillés et collés, gouttes sur le visage et les vêtements, vêtements assombris par l’eau ; expression neutre ou petit sourire, même cadrage que les autres)
+      Utilisée pour toutes ses émotions dans les scènes de pluie : aucune pour l’instant (au ch. 5, elle est sous son parapluie : le jeu garde son portrait normal ; à partir du ch. 6, c’est le dossier ines-beret qui s’affiche).
+      Si elle manque, le jeu garde les images normales.

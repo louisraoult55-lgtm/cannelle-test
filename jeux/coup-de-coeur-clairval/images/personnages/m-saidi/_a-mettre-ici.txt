@@ -1,0 +1,10 @@
+M. Saïdi
+peau mate, cheveux noirs courts, t-shirt vert, carrure d’ours
+
+Images à mettre dans ce dossier (4), WebP sur fond transparent, en buste :
+  neutre.webp   (neutre)
+  sourire.webp   (sourire)
+  colere.webp   (en colère)
+  surpris.webp   (surpris)
+
+Une émotion absente utilise neutre.webp ; si neutre.webp manque aussi, le jeu garde son dessin.

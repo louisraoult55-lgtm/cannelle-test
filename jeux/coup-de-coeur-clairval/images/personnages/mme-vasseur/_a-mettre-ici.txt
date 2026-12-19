@@ -1,0 +1,12 @@
+Mme Vasseur (la directrice)
+cheveux gris en chignon, blazer bordeaux, broche dorée, lunettes rouges
+
+Images à mettre dans ce dossier (6), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  triste.png   (triste)
+  sourire-en-coin.png   (sourire en coin)
+  colere.png   (en colère)
+  surpris.png   (surpris)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

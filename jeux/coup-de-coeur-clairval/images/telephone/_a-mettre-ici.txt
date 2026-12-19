@@ -1,0 +1,5 @@
+Photos envoyées par message, format portrait 3:4 (768 × 1024), PNG ou JPG.
+Décrites dans le document « Illustrations à faire — Clairval », section « Les photos envoyées par message ».
+Tant qu’une photo manque, le jeu montre un polaroïd avec le portrait du personnage.
+
+  dantes-selfie-1.png   (Dantès, ch. 5 : selfie à la salle de boxe)

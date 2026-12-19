@@ -1,0 +1,13 @@
+Zéphyr Valcourt — tenue « zephyr-chemise » (ch. 6)
+Zéphyr en chemise blanche, col ouvert, sans la cape ni les canines, sans blazer ni écharpe ; cheveux argentés attachés bas. Il a l’air beaucoup plus jeune : « un garçon de seize ans ».
+Même visage, même cadrage et même échelle que les portraits du dossier « zephyr ».
+
+Images à mettre dans ce dossier (5), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Le jeu l’affiche : ch. 6, à partir du slow (son moment dans les coulisses, ou la scène avec Capucine) et jusqu’à la fin de la soirée (la salle de robotique à 21 h).
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « zephyr »).

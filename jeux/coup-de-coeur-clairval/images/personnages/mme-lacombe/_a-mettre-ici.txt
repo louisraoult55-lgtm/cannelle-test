@@ -1,0 +1,14 @@
+Mme Lacombe
+chignon brun foncé, mêmes yeux que Dantès en plus fatigués, tablier orange brique
+
+Images à mettre dans ce dossier (3), PNG sur fond transparent, en buste :
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  neutre.png   (neutre)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.
+
+Facultatif (version 37) :
+  mouille.png   (sous la pluie : cheveux mouillés et collés, gouttes sur le visage et les vêtements, vêtements assombris par l’eau ; expression neutre ou petit sourire, même cadrage que les autres)
+      Utilisée pour toutes ses émotions dans les scènes de pluie : ch. 9 (la grille).
+      Si elle manque, le jeu garde les images normales.

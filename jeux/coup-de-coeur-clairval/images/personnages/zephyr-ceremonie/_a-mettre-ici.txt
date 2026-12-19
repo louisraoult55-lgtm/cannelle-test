@@ -1,0 +1,12 @@
+Zéphyr Valcourt — tenue « zephyr-ceremonie » (ch. 8)
+Zéphyr maître de cérémonie : costume trois pièces (gilet de costume sur chemise blanche, veste assortie) et nœud papillon ; cheveux argentés en queue basse. Un nœud papillon à moitié défait qui pend au col irait aussi pour sa scène du soir.
+Même visage, même cadrage et même échelle que les portraits du dossier « zephyr ».
+
+Images à mettre dans ce dossier (4), WebP sur fond transparent, en buste :
+  neutre.webp   (neutre)
+  sourire.webp   (sourire)
+  rire.webp   (rire (grand sourire))
+  rougit.webp   (rougit)
+
+Le jeu l’affiche : ch. 8, au micro du concours, puis jusqu’à sa scène du soir (la scène vide du foyer, ou la répétition avec Capucine).
+Une émotion absente utilise neutre.webp de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « zephyr »).

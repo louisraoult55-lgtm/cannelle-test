@@ -1,0 +1,10 @@
+Zéphyr Valcourt — tenue « zephyr-ouvrier » (ch. 8)
+Zéphyr déguisé en ouvrier de chantier : casque de chantier jaune posé de travers, gilet orange fluo enfilé par-dessus son blazer bordeaux ; cheveux argentés en queue basse qui dépassent du casque.
+Même visage, même cadrage et même échelle que les portraits du dossier « zephyr ».
+
+Images à mettre dans ce dossier (2), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  rire.png   (rire (grand sourire))
+
+Le jeu l’affiche : ch. 8, fil « Double jeu », à midi au foyer, quand il essaie son déguisement pour la nuit.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « zephyr »).

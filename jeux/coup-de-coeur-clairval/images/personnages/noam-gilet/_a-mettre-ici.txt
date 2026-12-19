@@ -1,0 +1,11 @@
+Noam Achard — tenue « noam-gilet » (ch. 7)
+Noam en gilet rouge d’employé du supermarché sur son t-shirt blanc, badge « NOAM — Équipe du matin ».
+Même visage, même cadrage et même échelle que les portraits du dossier « noam ».
+
+Images à mettre dans ce dossier (3), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  surpris.png   (surpris)
+
+Le jeu l’affiche : ch. 7, au supermarché du boulevard (son travail du samedi matin).
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « noam »).

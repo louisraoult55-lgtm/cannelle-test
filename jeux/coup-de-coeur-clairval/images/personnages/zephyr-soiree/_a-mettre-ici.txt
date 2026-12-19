@@ -1,0 +1,13 @@
+Zéphyr Valcourt — tenue « zephyr-soiree » (ch. 3)
+Zéphyr dans sa veste « d’ambassadeur » : une vieille veste de soirée élégante et un peu démodée (achetée quatre euros à la friperie), sur une chemise blanche, à la place du blazer bordeaux et de la cravate dorée ; écharpe en soie bordeaux, bague dorée ; cheveux argentés en queue basse. La même veste que dans l’illustration ch3-zephyr.
+Même visage, même cadrage et même échelle que les portraits du dossier « zephyr ».
+
+Images à mettre dans ce dossier (5), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Le jeu l’affiche : ch. 3, samedi soir à la villa, tant qu’il n’a pas sauté dans la piscine.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « zephyr »).

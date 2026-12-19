@@ -1,0 +1,8 @@
+M. Tessier
+prof de physique-chimie, la trentaine, cheveux bruns courts, lunettes, veste grise et cravate rouge
+
+Images à mettre dans ce dossier (2), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

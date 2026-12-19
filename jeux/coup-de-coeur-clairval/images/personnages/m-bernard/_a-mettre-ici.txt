@@ -1,0 +1,9 @@
+M. Bernard
+83 ans, crâne dégarni, cheveux blancs, lunettes rondes, veste kaki
+
+Images à mettre dans ce dossier (3), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

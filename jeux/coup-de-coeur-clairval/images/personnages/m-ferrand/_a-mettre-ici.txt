@@ -1,0 +1,8 @@
+M. Ferrand
+prof d’histoire-géo, la soixantaine, cheveux gris, lunettes, veste en velours marron et cravate bleue
+
+Images à mettre dans ce dossier (2), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

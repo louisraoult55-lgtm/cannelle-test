@@ -1,0 +1,12 @@
+Papa
+cheveux bruns, lunettes, t-shirt bleu, air bon vivant
+
+Images à mettre dans ce dossier (6), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  surpris.png   (surpris)
+  triste.png   (triste)
+  colere.png   (en colère)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

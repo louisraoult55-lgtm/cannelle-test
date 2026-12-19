@@ -1,0 +1,13 @@
+Maman — tenue « maman-nuit » (ch. 5, 6)
+Maman en tenue de nuit : pyjama clair et robe de chambre nouée par-dessus, carré brun un peu défait.
+Même visage, même cadrage et même échelle que les portraits du dossier « maman ».
+
+Images à mettre dans ce dossier (5), WebP sur fond transparent, en buste :
+  neutre.webp   (neutre)
+  sourire-en-coin.webp   (sourire en coin)
+  triste.webp   (triste)
+  colere.webp   (en colère)
+  surpris.webp   (surpris)
+
+Le jeu l’affiche : ch. 5, vers minuit et demi (au pied du tilleul, puis dans la cuisine) ; ch. 6, à 22 h 25 dans la cuisine.
+Une émotion absente utilise neutre.webp de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « maman »).

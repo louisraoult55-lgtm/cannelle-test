@@ -1,0 +1,17 @@
+Gwendoline Delaunay
+blonde dorée, longs cheveux lissés, yeux bleus, uniforme framboise
+
+Images à mettre dans ce dossier (6), PNG sur fond transparent, en buste :
+  sourire-en-coin.png   (sourire en coin)
+  neutre.png   (neutre)
+  colere.png   (en colère)
+  surpris.png   (surpris)
+  triste.png   (triste)
+  rougit.png   (rougit)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.
+
+Facultatif (version 37) :
+  mouille.png   (sous la pluie : cheveux mouillés et collés, gouttes sur le visage et les vêtements, vêtements assombris par l’eau ; expression neutre ou petit sourire, même cadrage que les autres)
+      Utilisée pour toutes ses émotions dans les scènes de pluie : aucune pour l’instant (à la grille du ch. 9, elle a son parapluie : le jeu garde son portrait normal).
+      Si elle manque, le jeu garde les images normales.

@@ -1,0 +1,13 @@
+Milo Roussel — tenue « milo-savant » (ch. 6)
+Milo en savant fou : blouse blanche de chimie ouverte par-dessus le sweat bleu, lunettes de piscine relevées sur le front.
+Même visage, même cadrage et même échelle que les portraits du dossier « milo ».
+
+Images à mettre dans ce dossier (5), WebP sur fond transparent, en buste :
+  neutre.webp   (neutre)
+  sourire.webp   (sourire)
+  rire.webp   (rire (grand sourire))
+  surpris.webp   (surpris)
+  rougit.webp   (rougit)
+
+Le jeu l’affiche : ch. 6, toute la journée et toute la soirée.
+Une émotion absente utilise neutre.webp de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « milo »).

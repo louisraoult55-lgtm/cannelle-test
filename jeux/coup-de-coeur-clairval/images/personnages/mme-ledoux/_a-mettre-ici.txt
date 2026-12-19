@@ -1,0 +1,9 @@
+Mme Ledoux
+chignon noir strict, lunettes, col roulé gris
+
+Images à mettre dans ce dossier (3), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  colere.png   (en colère)
+  surpris.png   (surpris)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

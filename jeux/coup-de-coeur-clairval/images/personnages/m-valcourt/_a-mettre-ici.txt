@@ -1,0 +1,7 @@
+M. Valcourt (l’homme en gris)
+cheveux gris, costume gris, lunettes fines, carnet noir
+
+Images à mettre dans ce dossier (1), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

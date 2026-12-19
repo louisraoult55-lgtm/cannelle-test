@@ -1,0 +1,12 @@
+Lina — tenue « lina-pyjama » (ch. 3)
+Lina (10 ans) en pyjama licorne rose (capuche à corne et petites oreilles, ou grand motif licorne), cheveux en queue de cheval un peu défaite : elle devrait déjà être couchée.
+Même visage, même cadrage et même échelle que les portraits du dossier « lina ».
+
+Images à mettre dans ce dossier (4), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  triste.png   (triste)
+  surpris.png   (surpris)
+
+Le jeu l’affiche : ch. 3, samedi soir, chez les Roussel (la soirée chez Milo).
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « lina »).

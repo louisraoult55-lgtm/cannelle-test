@@ -1,0 +1,13 @@
+Milo Roussel — tenue « milo-concours » (ch. 8)
+Milo habillé pour le concours : chemise et cravate à la place du sweat bleu, le nœud un peu trop serré.
+Même visage, même cadrage et même échelle que les portraits du dossier « milo ».
+
+Images à mettre dans ce dossier (5), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Le jeu l’affiche : ch. 8, le concours de robotique au gymnase, et son moment dans le gymnase vide.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « milo »).
