@@ -14948,6 +14948,8 @@ const p75Skip=skipTrans;skipTrans=function(){const T=S.trans;if(T&&(T.phase==='p
 <style id="appli-menu-zones">
 /* Menu : plus de bouton Cinématiques ; la Carte n'apparaît qu'une fois le tour du monde fini */
 #s-title #b-cinema{display:none!important}
+/* Toutes les touches d'action (Pioupiou, Frapper, Parler…) à gauche de Sauter, sur la même ligne */
+#wrap #pad .pad-right{flex-direction:row!important;align-items:flex-end!important}
 #s-title .tiles #b-niv-1[hidden]{display:none!important}
 #s-title .tiles:has(#b-niv-1[hidden]) #b-param-1{grid-column:1/-1;justify-self:center;width:calc(50% - 7 * var(--r55-u,1px))!important}
 </style>
