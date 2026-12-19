@@ -33,6 +33,9 @@
 .mb-mot{position:absolute;z-index:5;left:50%;bottom:14px;transform:translateX(-50%);padding:9px 16px;border-radius:999px;background:rgba(20,14,10,.82);color:#fff;font:700 14px Nunito,system-ui,sans-serif;white-space:nowrap;pointer-events:none;transition:opacity .6s}
 .mb-mot.fini{opacity:0}
 html.mb-en-jeu,html.mb-en-jeu body{overflow:hidden!important;overscroll-behavior:none}
+/* Cadre fixe : pas de rebond en haut/bas de page, pas de glissement de côté, pas de zoom en tapotant deux fois */
+html.cw-tel,html.cw-tel body{touch-action:manipulation}
+html.cw-tel{overscroll-behavior-y:none}
 html.mb-en-jeu #site-nav{visibility:hidden}
 /* ---------- Le site se joue couché : debout, on demande de tourner le téléphone ---------- */
 .mb-tourne{display:none}
@@ -439,6 +442,38 @@ html.mb-pl-triomino #panel-triomino>.tmo-actions{grid-column:2;grid-row:4;margin
     }
   }
   setInterval(surveillerCadres, 800);
+
+  /* ---------- Le site ne se zoome pas avec deux doigts (l'iPhone l'autorise malgré la consigne de la page) ---------- */
+  function bloquerZoom(doc) {
+    const non = e => { if (tel()) e.preventDefault(); };
+    doc.addEventListener('gesturestart', non, { passive: false });
+    doc.addEventListener('gesturechange', non, { passive: false });
+    doc.addEventListener('gestureend', non, { passive: false });
+    doc.addEventListener('touchmove', e => { if (tel() && e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
+  }
+  bloquerZoom(document);
+  const cadresSansZoom = new WeakSet();
+  setInterval(() => {
+    if (!tel()) return;
+    for (const f of document.querySelectorAll('iframe')) {
+      let d; try { d = f.contentDocument; } catch (_) { continue; }
+      if (d && d.documentElement && !cadresSansZoom.has(d)) { cadresSansZoom.add(d); bloquerZoom(d); try { d.documentElement.style.overscrollBehavior = 'none'; d.documentElement.style.touchAction = 'manipulation'; } catch (_) {} }
+    }
+  }, 900);
+
+  /* ---------- Ouvert dans Safari (et pas depuis l'icône) : rappeler comment avoir l'écran sans barres ---------- */
+  setTimeout(() => {
+    try {
+      if (!tel() || navigator.standalone !== false || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches) return;
+      if (sessionStorage.getItem('cwAstuceIcone')) return; sessionStorage.setItem('cwAstuceIcone', '1');
+      const d = document.createElement('div');
+      d.setAttribute('role', 'status');
+      d.style.cssText = 'position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2147483000;max-width:min(620px,92vw);background:#2a1d17;color:#fff7ec;font:600 15px/1.4 system-ui,sans-serif;padding:12px 44px 12px 16px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)';
+      d.innerHTML = 'Pour jouer sans les barres de Safari : touche <b>Partager</b>, puis <b>« Sur l’écran d’accueil »</b>, et ouvre Cannelle World depuis son icône.<button aria-label="Fermer" style="position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;background:none;color:#fff7ec;font-size:20px">×</button>';
+      d.querySelector('button').onclick = () => d.remove();
+      document.body.appendChild(d); setTimeout(() => d.remove(), 12000);
+    } catch (_) {}
+  }, 4000);
 
   window.CannelleMobile = { get actif() { return tel(); }, jeu: { ouvrir: () => ouvrir(document.querySelector('#game-card .game-panel.active')?.querySelector(SCENES)), fermer, get ouvert() { return !!jeu; } } };
 })();
