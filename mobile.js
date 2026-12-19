@@ -467,5 +467,20 @@ html.mb-pl-triomino #panel-triomino>.tmo-actions{grid-column:2;grid-row:4;margin
     } catch (_) {}
   }, 4000);
 
+  /* ---------- Diagnostic d'affichage (pour Louis) : toucher l'écran avec trois doigts en même temps ---------- */
+  document.addEventListener('touchstart', e => {
+    if (!tel() || !e.touches || e.touches.length !== 3) return;
+    const vv = window.visualViewport || {}, m = document.getElementById('cw-viewport');
+    let d = document.getElementById('mb-diag');
+    if (d) { d.remove(); return; }
+    d = document.createElement('div'); d.id = 'mb-diag';
+    d.style.cssText = 'position:fixed;left:8px;top:8px;z-index:2147483647;background:rgba(0,0,0,.85);color:#fff;font:13px/1.45 ui-monospace,monospace;padding:10px 12px;border-radius:10px;max-width:90vw;white-space:pre-wrap';
+    d.textContent = ['écran ' + screen.width + '×' + screen.height + ' orientation ' + (window.orientation ?? '?'),
+      'fenêtre ' + innerWidth + '×' + innerHeight, 'visible ' + Math.round(vv.width) + '×' + Math.round(vv.height) + ' échelle ' + (vv.scale || 0).toFixed(3),
+      'page ' + document.documentElement.clientWidth + ' (défile ' + document.scrollingElement.scrollWidth + '×' + document.scrollingElement.scrollHeight + ')',
+      'appli icône : ' + (navigator.standalone ? 'oui' : 'non'), (m && m.content) || '', '(trois doigts pour fermer)'].join('\n');
+    document.body.appendChild(d);
+  }, { passive: true });
+
   window.CannelleMobile = { get actif() { return tel(); }, jeu: { ouvrir: () => ouvrir(document.querySelector('#game-card .game-panel.active')?.querySelector(SCENES)), fermer, get ouvert() { return !!jeu; } } };
 })();
