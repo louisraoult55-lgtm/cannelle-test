@@ -365,6 +365,7 @@ body.jx-cadre #game-card { margin-left: auto; margin-right: auto; padding: 20px;
   let jxFitOn = false, jxFitRaf = 0;
   function jxFit() {
     jxFitRaf = 0;
+    if (document.documentElement.classList.contains('mb-plateau')) return; // téléphone : mobile.js cadre lui-même le jeu (plein écran couché)
     const panel = JX_FIT_PANELS.map(id => document.getElementById(id)).find(p => p && p.classList.contains('active'));
     const on = !!(panel && jxCard && jxCard.style.display !== 'none' && jxSection.classList.contains('active'));
     if (!on) {

@@ -72,8 +72,40 @@ html.cw-tel .uc-intro-overlay>*{max-height:calc(100dvh - 16px)!important;overflo
 html.cw-tel #accueil .land .ld-building-label,html.cw-tel #accueil .land .ld-building-icon{width:34px!important;height:34px!important}
 html.cw-tel #accueil .ld-building-icon svg{width:20px!important;height:20px!important}
 /* Panneau de Cannelle ouvert : on lui laisse toute la hauteur (le quiz du jour et le mot d'accueil s'effacent) */
-html.cw-tel body:has(.ld-care-visible) #mgz-daily-btn,html.cw-tel body:has(.ld-care-visible) #cw-welcome{display:none!important}
+html.cw-tel body:has(.ld-care-visible) #mgz-daily-btn,html.cw-tel body:has(.ld-care-visible) #cw-welcome,html.cw-tel body:has(.ld-care-visible) .nl-btn{display:none!important}
 html.cw-tel #accueil .ld-world-care{max-height:calc(100% - 86px)!important}
+/* Calendrier de Noël : toutes les cases tiennent sur l'écran couché (8 par ligne), et le cadre défile si besoin */
+html.cw-tel .nl-cal{width:min(900px,96vw)!important;max-height:calc(100dvh - 16px)!important;overflow-y:auto!important;padding:14px 18px!important}
+html.cw-tel .nl-cal h2{font-size:24px!important}
+html.cw-tel .nl-cal .nl-sub{margin:4px 0 10px!important;font-size:14px!important}
+html.cw-tel .nl-grid{grid-template-columns:repeat(8,1fr)!important;gap:8px!important}
+html.cw-tel .nl-day .nl-n{font-size:26px!important}
+html.cw-tel .nl-cal .nl-x{width:40px!important;height:40px!important;right:10px!important;top:10px!important}
+/* Grande roue : l'ouverture du booster et la révélation des cartes tiennent sur l'écran couché (boutons visibles sans défiler) */
+html.cw-tel .tg-ov{padding:10px 12px!important;justify-content:safe center!important}
+html.cw-tel .tg-ov-title{margin-bottom:8px!important;min-height:0!important}
+html.cw-tel .tg-ov-title h2{font-size:22px!important}
+html.cw-tel .tg-ov-title p{margin-top:2px!important;font-size:14px!important}
+html.cw-tel .tg-ov .tg-pack{width:190px!important;height:274px!important}
+html.cw-tel .tg-card{width:150px!important;height:215px!important}
+html.cw-tel .tg-ov-actions{margin-top:12px!important}
+/* Album : la fiche « fabriquer une carte » en deux colonnes (l'image à gauche), pour tenir sur l'écran couché */
+html.cw-tel .alx-craft{align-items:safe center!important;overflow-y:auto!important;padding:8px!important}
+html.cw-tel .alx-craft-box{display:grid!important;grid-template-columns:130px 1fr;column-gap:22px;align-content:start;width:min(640px,100%)!important;padding:18px 22px 16px!important;text-align:left}
+html.cw-tel .alx-craft-box>:not(.alx-craft-art):not(.alx-craft-x){grid-column:2}
+html.cw-tel .alx-craft-art{grid-column:1;grid-row:1 / span 12;margin:0!important;align-self:center}
+html.cw-tel .alx-craft-bal{justify-content:flex-start!important}
+html.cw-tel .alx-craft-rar{justify-self:start}
+html.cw-tel .alx-craft-x{width:40px!important;height:40px!important}
+/* Boutique : le panier défile en entier (le bas, avec « Paiement », reste collé en bas de l'écran) */
+html.cw-tel .shp-drawer{overflow-y:auto!important}
+html.cw-tel .shp-drawer-items{flex:none!important;overflow:visible!important;min-height:auto!important}
+html.cw-tel .shp-drawer-head{padding:12px 20px!important}
+html.cw-tel .shp-drawer-foot{position:sticky;bottom:0;margin-top:auto;padding:12px 20px 14px!important;z-index:2}
+/* Petit mot d'accueil sur la carte : une croix assez grande pour le doigt */
+html.cw-tel #cw-welcome button{min-width:40px!important;min-height:40px!important}
+/* Pendant « Interagir », le panneau ne garde que les actions (sinon il faudrait faire défiler un panneau trop haut pour l'écran couché) */
+html.cw-tel #accueil .ld-world-care:has(.ld-world-actions>div) :is(.cc-happy,.cc-needs){display:none!important}
 /* Jeux à plateau : le bouton retour ne garde que sa flèche, pour ne pas cacher le jeu */
 html.cw-tel body.jx-cadre #jeux .games-back-btn{left:8px!important;padding:4px!important}
 html.cw-tel body.jx-cadre #jeux .games-back-btn>span:last-child{display:none!important}
@@ -139,6 +171,133 @@ html.cw-tel input,html.cw-tel textarea,html.cw-tel select{font-size:max(16px,1em
     if (cadre && !dejaOuverts.has(cadre)) { dejaOuverts.add(cadre); ouvrir(cadre.closest(SCENES)); }
   }
   setInterval(surveiller, 400);
+
+  /* ================= 1 bis. Jeux du plateau (Morpion, Nuggets Blast, Triomino) en grand, couchés ================= */
+  // Sur un téléphone couché, ces jeux pensés en colonne étaient réduits de moitié (cases minuscules). Ici, chacun
+  // reçoit une mise en page « paysage » : le plateau à gauche, sur toute la hauteur, et le reste à droite.
+  // Le jeu occupe tout l'écran (barre du site masquée) ; la flèche en haut à gauche ramène à la salle de jeux.
+  const PLATEAUX = { morpion: [900, 420], blast: [900, 420], triomino: [1100, 500] };
+  const cssPl = document.createElement('style');
+  cssPl.textContent = `
+html.mb-plateau,html.mb-plateau body{overflow:hidden!important;overscroll-behavior:none}
+html.mb-plateau #site-nav,html.mb-plateau #mgz-daily-btn,html.mb-plateau #cw-fs-card,html.mb-plateau #cw-welcome{display:none!important}
+html.mb-plateau body::after{content:'';position:fixed;inset:0;z-index:328;background:#140f0b;pointer-events:none}
+html.mb-plateau #game-card{position:fixed!important;z-index:330!important;left:var(--mbx,0px)!important;top:var(--mby,0px)!important;right:auto!important;bottom:auto!important;margin:0!important;width:var(--mbw)!important;height:var(--mbh)!important;max-width:none!important;max-height:none!important;min-height:0!important;box-sizing:border-box!important;padding:12px 16px 12px 64px!important;border-radius:0!important;overflow:hidden!important;transform:none!important}
+html.mb-plateau #jeux .games-back-btn{position:fixed!important;z-index:336!important;left:max(8px,env(safe-area-inset-left))!important;top:max(8px,env(safe-area-inset-top))!important;margin:0!important;padding:3px!important;background:transparent!important;box-shadow:none!important}
+html.mb-plateau #jeux .games-back-btn>span:last-child{display:none!important}
+html.mb-plateau #game-card .game-panel.active{height:100%!important;width:100%!important;margin:0!important;max-width:none!important}
+/* ---- Morpion : plateau à gauche, Cannelle et les boutons à droite ---- */
+html.mb-pl-morpion #morpion-game-area.active{position:relative!important;height:100%!important;display:grid!important;grid-template-columns:376px 1fr;grid-template-rows:auto auto 1fr auto;column-gap:28px;row-gap:10px;align-items:center;width:100%!important;max-width:none!important;margin:0!important}
+html.mb-pl-morpion #morpion-stage{display:contents!important}
+html.mb-pl-morpion #morpion-board-wrap{grid-column:1;grid-row:1 / -1;align-self:center;justify-self:center;margin:0!important}
+html.mb-pl-morpion #morpion-cannelle-wrap{grid-column:2;grid-row:1;flex-direction:row!important;align-items:center!important;gap:14px!important;margin:0!important;min-height:0!important;height:auto!important}
+html.mb-pl-morpion #cannelle-avatar{width:104px!important;height:104px!important;min-width:104px!important;flex:none!important;margin:0!important}
+html.mb-pl-morpion #cannelle-avatar img{width:98px!important;height:98px!important}
+html.mb-pl-morpion #cannelle-says{flex:1 1 auto!important;margin:0!important;max-width:none!important;font-size:17px!important}
+html.mb-pl-morpion #morpion-stage .cw-player-label{grid-column:2;grid-row:2;justify-content:flex-start!important;margin:0!important}
+html.mb-pl-morpion #morpion-game-msg{grid-column:2;grid-row:3;align-self:end;text-align:left!important;font-size:19px!important;margin:0!important}
+html.mb-pl-morpion #reset-btn{grid-column:2;grid-row:4;justify-self:start;margin:0!important;min-height:48px;font-size:17px!important}
+html.mb-pl-morpion #morpion-first-overlay{position:absolute!important;inset:0!important;width:auto!important;height:auto!important}
+html.mb-pl-morpion #morpion-start-screen{height:100%!important;overflow:auto!important}
+/* ---- Nuggets Blast : plateau à gauche, score et pièces à droite ---- */
+html.mb-pl-blast #panel-blast.active{display:grid!important;grid-template-columns:384px 1fr;grid-auto-rows:auto;column-gap:26px;row-gap:0;align-content:center;align-items:center;text-align:center}
+html.mb-pl-blast #panel-blast>.board-mat{grid-column:1;grid-row:1 / span 20;align-self:center;justify-self:center;margin:0!important}
+html.mb-pl-blast #panel-blast>:not(.board-mat){grid-column:2;margin-top:0!important;margin-bottom:10px!important}
+html.mb-pl-blast #panel-blast>h1{margin:0!important}
+html.mb-pl-blast #panel-blast>.game-sub{font-size:15px!important;margin:0!important}
+html.mb-pl-blast #panel-blast>.piece-tray{min-height:118px!important;justify-content:space-around!important}
+html.mb-pl-blast #panel-blast>#blast-reset-btn{justify-self:center;min-height:46px}
+/* ---- Triomino : tapis à gauche, joueurs, chevalet et pioche à droite ---- */
+html.mb-pl-triomino #panel-triomino.active{display:grid!important;grid-template-columns:1fr 410px;grid-template-rows:auto auto minmax(0,1fr) auto;column-gap:22px;row-gap:10px}
+html.mb-pl-triomino #panel-triomino>.tmo-board{grid-column:1;grid-row:1 / 4;height:auto!important;min-height:0!important;margin:10px 10px 0!important}
+html.mb-pl-triomino #panel-triomino>.tmo-status{grid-column:1;grid-row:4;margin:4px 0 0!important;min-height:0!important}
+html.mb-pl-triomino #panel-triomino>.tmo-top{grid-column:2;grid-row:1;grid-template-columns:1fr 1fr!important;gap:8px!important;margin:0!important}
+html.mb-pl-triomino #panel-triomino .tmo-title{display:none!important}
+html.mb-pl-triomino #panel-triomino .tmo-player{padding:8px 10px!important;gap:8px!important;min-width:0!important}
+html.mb-pl-triomino #panel-triomino .tmo-pinfo{min-width:0!important;flex:1 1 auto!important}
+html.mb-pl-triomino #panel-triomino .tmo-pname{white-space:nowrap!important;overflow:visible!important;text-overflow:clip!important}
+html.mb-pl-triomino #panel-triomino .tmo-psub{white-space:nowrap!important}
+html.mb-pl-triomino #panel-triomino .tmo-long{display:none!important}
+html.mb-pl-triomino #panel-triomino>.tmo-levels{grid-column:2;grid-row:2;flex-wrap:nowrap!important;gap:6px!important;margin:0!important}
+html.mb-pl-triomino #panel-triomino .tmo-lvl{flex:1 1 0!important;min-width:0!important;padding:6px 4px!important}
+html.mb-pl-triomino #panel-triomino>.tmo-opp-rack{display:none!important}
+html.mb-pl-triomino #panel-triomino>.tmo-bottom{grid-column:2;grid-row:3;min-height:0!important;grid-template-columns:1fr 92px!important;gap:10px!important}
+html.mb-pl-triomino #panel-triomino .tmo-rack{min-height:0!important;overflow-y:auto!important;overflow-x:hidden!important;align-content:flex-start!important;padding:22px 8px 26px!important;gap:10px 4px!important}
+html.mb-pl-triomino #panel-triomino .tmo-rtile{width:80px!important;height:71px!important}
+html.mb-pl-triomino #panel-triomino .tmo-rack-label{top:4px!important}
+html.mb-pl-triomino #panel-triomino .tmo-deck{min-width:0!important;width:auto!important}
+html.mb-pl-triomino #panel-triomino>.tmo-actions{grid-column:2;grid-row:4;margin:0!important}
+`;
+  document.head.appendChild(cssPl);
+  let plateau = null; // { nom, plats: [] }
+  function placerPlateau() {
+    if (!plateau) return;
+    const [w, h] = PLATEAUX[plateau.nom], W = innerWidth, H = innerHeight;
+    const z = Math.min(W / w, H / h);
+    const st = racine.style;
+    st.setProperty('--mbw', w + 'px'); st.setProperty('--mbh', h + 'px'); st.setProperty('--mbz', z.toFixed(4));
+    // centrer (selon les navigateurs, left/top d'un élément zoomé sont comptés avant ou après le zoom : on vérifie)
+    const cx = (W - w * z) / 2, cy = (H - h * z) / 2;
+    st.setProperty('--mbx', (cx / z) + 'px'); st.setProperty('--mby', (cy / z) + 'px');
+    const c = document.getElementById('game-card'); if (!c) return;
+    if (c.style.zoom !== z.toFixed(4)) c.style.zoom = z.toFixed(4); // en ligne : les jeux lisent ce zoom pour viser les cases
+    const r = c.getBoundingClientRect();
+    if (Math.abs(r.left - cx) > 3 || Math.abs(r.top - cy) > 3) { st.setProperty('--mbx', cx + 'px'); st.setProperty('--mby', cy + 'px'); }
+  }
+  function sortirPlateau() {
+    if (!plateau) return;
+    racine.classList.remove('mb-plateau', 'mb-pl-' + plateau.nom);
+    const c = document.getElementById('game-card'); if (c) c.style.zoom = '';
+    for (const p of plateau.plats) p.classList.remove('mb-plat');
+    plateau = null;
+    try { window.jxCadrerJeu?.(); } catch (_) {}
+  }
+  function suivrePlateau() {
+    const p = document.querySelector('#game-card .game-panel.active');
+    const nom = p && /^panel-(morpion|blast|triomino)$/.test(p.id) ? p.id.slice(6) : null;
+    const ok = nom && tel() && !debout() && document.getElementById('jeux')?.classList.contains('active') && document.getElementById('game-card')?.style.display !== 'none';
+    if (!ok) { sortirPlateau(); return; }
+    if (plateau?.nom !== nom) {
+      sortirPlateau();
+      const plats = [];
+      for (let e = document.getElementById('game-card').parentElement; e && e !== document.body; e = e.parentElement) {
+        const s = getComputedStyle(e);
+        if (s.transform !== 'none' || s.filter !== 'none' || s.perspective !== 'none' || (s.backdropFilter && s.backdropFilter !== 'none') || (s.contain && s.contain !== 'none') || /transform|filter/.test(s.willChange)) { e.classList.add('mb-plat'); plats.push(e); }
+      }
+      plateau = { nom, plats };
+      racine.classList.add('mb-plateau', 'mb-pl-' + nom);
+    }
+    placerPlateau();
+  }
+  setInterval(suivrePlateau, 250);
+  // Nuggets Blast ne connaît que la souris : sur téléphone, le doigt est traduit en souris (glisser une pièce sur le plateau).
+  let doigtBlast = null;
+  const souris = (type, cible, t) => cible.dispatchEvent(new MouseEvent(type, { bubbles: true, cancelable: true, view: window, clientX: t.clientX, clientY: t.clientY, screenX: t.screenX, screenY: t.screenY, button: 0, buttons: type === 'mouseup' || type === 'click' ? 0 : 1 }));
+  document.addEventListener('touchstart', e => {
+    if (!tel() || doigtBlast || e.touches.length !== 1) return;
+    if (!e.target.closest?.('#panel-blast') || e.target.closest('button,a,input,select,textarea,label')) return;
+    const t = e.touches[0]; e.preventDefault();
+    doigtBlast = { id: t.identifier, el: e.target, x: t.clientX, y: t.clientY, bouge: false };
+    souris('mousedown', e.target, t);
+  }, { capture: true, passive: false });
+  document.addEventListener('touchmove', e => {
+    if (!doigtBlast) return;
+    const t = [...e.changedTouches].find(x => x.identifier === doigtBlast.id); if (!t) return;
+    e.preventDefault();
+    if (Math.hypot(t.clientX - doigtBlast.x, t.clientY - doigtBlast.y) > 6) doigtBlast.bouge = true;
+    souris('mousemove', document.elementFromPoint(t.clientX, t.clientY) || document.body, t);
+  }, { capture: true, passive: false });
+  const finBlast = e => {
+    if (!doigtBlast) return;
+    const t = [...e.changedTouches].find(x => x.identifier === doigtBlast.id); if (!t) return;
+    e.preventDefault();
+    souris('mouseup', document.elementFromPoint(t.clientX, t.clientY) || document.body, t);
+    if (!doigtBlast.bouge && e.type === 'touchend' && doigtBlast.el.isConnected) souris('click', doigtBlast.el, t);
+    doigtBlast = null;
+  };
+  document.addEventListener('touchend', finBlast, { capture: true, passive: false });
+  document.addEventListener('touchcancel', finBlast, { capture: true, passive: false });
+  addEventListener('resize', () => setTimeout(suivrePlateau, 60));
 
   /* ================= 2. Carte : zoom au doigt, vue de départ plus proche ================= */
   // Vue de départ : la carte remplit la largeur de l'écran (on glisse pour voir le haut et le bas).
@@ -218,9 +377,20 @@ html.cw-tel input,html.cw-tel textarea,html.cw-tel select{font-size:max(16px,1em
     [/Signe ici avec la souris \(ou le doigt\)/g, 'Signe ici avec ton doigt'],
     [/Déplace la souris \(ou glisse le doigt\) dans la zone\./g, 'Glisse ton doigt dans la zone.'],
     [/Molette : zoom de ×1 à ×2\. Glisse pour explorer, Échap pour voir toute la carte\./g, 'Écarte deux doigts pour zoomer, glisse pour explorer.'],
-    [/\(ou la barre Espace\)/g, ''], [/ ou la barre Espace/g, ''], [/ ou appuie sur Espace/g, '']
+    [/\(ou la barre Espace\)/g, ''], [/ ou la barre Espace/g, ''], [/ ou appuie sur Espace/g, ''],
+    // Clics → toucher (phrases du site, des jeux et de l'aide)
+    [/Survole un bâtiment pour le découvrir, clique pour y entrer\./g, 'Touche un bâtiment pour y entrer.'],
+    [/quand je clique sur lui/g, 'quand je le touche'],
+    [/Double-clique sur /g, 'Touche deux fois '],
+    [/\b([Mm]aintiens|[Gg]arde) le clic( enfoncé)?/g, '$1 le doigt appuyé'],
+    [/Trop de clics d’affilée/g, 'Trop de tapes d’affilée'],
+    [/\bClique dessus\b/g, 'Appuie dessus'], [/\bclique dessus\b/g, 'appuie dessus'],
+    [/\bClique sur /g, 'Touche '], [/\bclique sur /g, 'touche '],
+    [/\bClique (là|l’endroit|l'endroit|pour|encore|ici)\b/g, 'Touche $1'], [/\bclique (là|l’endroit|l'endroit|pour|encore|ici)\b/g, 'touche $1'],
+    [/ et clique\)/g, ' et touche)'],
+    [/\ben cliquant\b/g, 'en touchant']
   ];
-  const cle = /souris|molette|Échap|Espace|Plein écran/;
+  const cle = /souris|molette|Échap|Espace|Plein écran|[Cc]liqu|[Cc]lic|[Ss]urvol/;
   function reecrire(n) {
     if (n.nodeType === 3) { const t = n.nodeValue; if (t && t.length > 8 && cle.test(t)) { let u = t; for (const [a, b] of MOTS) u = u.replace(a, b); if (u !== t) n.nodeValue = u; } return; }
     if (n.nodeType !== 1 || /^(SCRIPT|STYLE|TEXTAREA|INPUT|IFRAME|CANVAS|SVG)$/i.test(n.tagName)) return;
