@@ -1,0 +1,510 @@
+Décors (90 + 17 facultatifs), 16:9 (1920 × 1080), sans personnage. PNG, JPG ou WEBP.
+Règle : tout ce qui est « obligatoire » doit être visible, car le jeu en parle ; tout ce qui est « à ne pas dessiner » dépend des choix du joueur ou arrive plus tard.
+
+Règle (version 37) : le jeu ne dessine plus rien par-dessus un décor. Un décor modifié (travaux, pluie, panne, nuit…) a sa propre image dans cette liste ; tant qu’elle manque, le jeu montre le décor de base tel quel. Concernés : lycee-travaux, milo-toit-pluie, portail-blocus, hall-travaux, salle-b12-trou, gymnase-concours, camion-nuit, chantier-nuit, hall-panne, cour-pluie-chantier, hall-plaque-boite.
+
+LYCÉE, INTÉRIEUR
+  hall.png   (Ch. 1 à 6, matin et fin d’après-midi)
+      Obligatoire : Vieux banc en bois contre le mur ; juste au-dessus, une plaque de bronze terni vissée au mur, polie en bas à gauche (texte facultatif : « Lycée Clairval, fondé en 1926 par Augustine Clair. Ce que je vous laisse est sous vos yeux. ») ; distributeur de boissons et de chips avec une étiquette scotchée ; photomaton ; tableau d’affichage en liège ; grande porte d’entrée vitrée ; escalier qui monte (au moins 4 marches visibles, on s’assoit sur la 3e) ; une porte « Salle polyvalente ».
+      À ne pas dessiner : Personne, paquets de chips, charte « on ne filme personne », affiche du conseil, journaux sur des tables.
+  couloir-casiers.png   (Ch. 1 à 6)
+      Obligatoire : Rangée de casiers métalliques numérotés, le 112 et le 113 côte à côte et lisibles ; panneau des clubs en liège ; une fenêtre qui donne sur la cour ; carrelage, plinthes, néons au plafond.
+      À ne pas dessiner : Baleine peinte en bas du 113, rose, lavande, casier ouvert.
+  salle-b12.png   (Ch. 1 à 6)
+      Obligatoire : Une trentaine de places en rangs ; tableau à craie presque vide ; bureau du professeur avec un tiroir ; grandes fenêtres sur un côté (la place du fond est près de la fenêtre) ; porte près du premier rang ; vieux radiateur sous les fenêtres.
+      À ne pas dessiner : Cage du pigeon (M. Pichon l’apporte), élèves, phrase écrite au tableau.
+  cantine.png   (Ch. 1 à 6)
+      Obligatoire : Longues tables, plateaux, comptoir du self, panneau du menu de la semaine (texte illisible), grandes fenêtres.
+      À ne pas dessiner : Personne.
+  cour.png   (Ch. 1 à 6, toute la journée)
+      Obligatoire : Façade ancienne du lycée (1926) ; le grand arbre est un vieux tilleul au tronc tordu qui penche vers la gauche, feuillage d’automne roux, un banc dessous ; d’autres bancs ; un muret ; un grillage sur un côté ; le portail ; un préau ; au fond, le petit jardin : potager, petite serre aux vitres embuées avec un rosier rouge dedans, pancarte émaillée à moitié mangée par le lierre.
+      À ne pas dessiner : Arbre en fleurs ou vert vif (c’est l’automne), initiales lisibles, barrette, pochoir, ballon, personne.
+  gymnase.png   (Ch. 1 à 6)
+      Obligatoire : Gradins sur un côté ; au-dessus des gradins, une dalle manquante au plafond, un seau dessous et un ruban « ZONE INTERDITE » ; coin matériel (ballons dégonflés, plots orange, cordes à sauter emmêlées) ; un sac de frappe suspendu au fond ; un panneau de basket ; les portes du vestiaire et de la réserve.
+      À ne pas dessiner : Bande de boxe « D.L. », inscription à la craie, photo de classe.
+  infirmerie.png   (Ch. 1 à 5)
+      Obligatoire : Stores à moitié baissés ; deux lits, dont un au fond ; une table de nuit ; bureau de l’infirmière avec un bocal de bonbons ; affiche « Respirez : 4 s, 7 s, 8 s » au mur ; boîte de mouchoirs.
+      À ne pas dessiner : Flacon de collyre, personne.
+  robotique.png   (Ch. 1 à 6, journée)
+      Obligatoire : Établi avec une lampe articulée ; Napoléon : un bras articulé monté sur une petite base à roulettes, posé sur l’établi ; banderole « Club de robotique de Clairval, avec le soutien de la Fondation Delaunay » ; étagères avec des boîtes de vis (dont une étagère haute) et une boîte « PIÈCES DÉTACHÉES » ; fer à souder, câbles au sol ; petite enceinte ; échiquier ; une fenêtre ; une porte avec une vitre.
+      À ne pas dessiner : Plan du concours, dessin de Lina, enveloppe, parcours au scotch, pigeon.
+  robotique-soir.png   (Ch. 2 à 4 et 6, le soir)
+      Obligatoire : Même salle que « robotique », même disposition ; lumière orange, seule la lampe de l’établi est allumée, Napoléon dessous.
+      À ne pas dessiner : Personne.
+  atelier-arts.png   (Ch. 1 à 6)
+      Obligatoire : Chevalets ; grandes tables tachées de peinture ; bocaux de pinceaux ; caisse d’accessoires de théâtre d’où dépassent une couronne en papier, une perruque bleue et une épée en carton ; une poubelle ; une fenêtre lumineuse ; panneaux de décor en contreplaqué contre un mur.
+      À ne pas dessiner : Baleine peinte, bombes de peinture, panneau « Le Malade imaginaire », dessins de rose.
+  salle-delegues.png   (Ch. 1 à 6)
+      Obligatoire : Petite salle ; table de réunion où une douzaine de personnes tiennent serrées ; un bureau ; une boîte à idées ; un carton « Objets trouvés » ; une armoire au fond, fermée à clé ; affiches sur la porte.
+      À ne pas dessiner : Trousseau de clés, piles de dossiers, chaussette.
+  bureau-directrice.png   (Ch. 1 à 4)
+      Obligatoire : Bureau avec un cactus en pot coiffé d’un minuscule chapeau de paille (Gaspard) ; au mur, photo encadrée d’un petit garçon tout rond qui sourit ; une clé accrochée près du cactus ; dossiers, tasse de café ; une fenêtre.
+      À ne pas dessiner : Chemise « Rectorat », téléphone.
+  foyer-theatre.png   (Ch. 4 à 6)
+      Obligatoire : Petite scène à rideaux roses, rangées de sièges rouges, décor de forêt peint au fond de la scène.
+      À ne pas dessiner : Décorations d’Halloween (elles sont dans « foyer-halloween »).
+  foyer-halloween.png   (Ch. 6, de 18 h à 21 h)
+      Obligatoire : Le foyer-théâtre décoré pour Halloween, lumière basse : guirlande orange en travers du plafond avec des fanions orange, violets et noirs ; ampoules jaunes ; chauves-souris en papier ; citrouilles sculptées allumées sur les rebords des fenêtres ; sur la petite scène, le grand décor du « Malade imaginaire » à moitié peint (lit à baldaquin, fenêtre peinte avec un ciel turquoise et, tout au fond, minuscule, une queue de baleine) ; des rangées de chaises ; une table de buffet avec des gobelets orange, un saladier de bonbons et un gâteau en forme de cercueil ; une platine de DJ sur une table sur le côté ; une banderole « HALLOWEEN ».
+      À ne pas dessiner : Personne ; le texte de la petite carte du buffet.
+  salle-journal.png   (Ch. 4)
+      Obligatoire : Ancienne réserve de manuels, photos punaisées partout, table de réunion, vieil appareil photo argentique posé.
+      À ne pas dessiner : Écran d’ordinateur au premier plan (Bastien travaille en argentique).
+  salle-sieste.png   (Ch. 4)
+      Obligatoire : Fond du foyer derrière un rideau de velours : gros coussins, poufs, tapis, store à demi baissé, un radiateur.
+      À ne pas dessiner : Personne.
+  reserve-gymnase.png   (Ch. 4)
+      Obligatoire : Pile de tapis bleus, filets de ballons, une seule ampoule au plafond.
+      À ne pas dessiner : Personne.
+  marches-lycee.png   (Ch. 4 et 6)
+      Obligatoire : Marches de l’entrée du lycée au crépuscule, façade ancienne, un lampadaire allumé.
+      À ne pas dessiner : Personne.
+  cdi.png   (Ch. 5 et 6, midi)
+      Obligatoire : Deux grandes bibliothèques ; une table au fond près de la fenêtre ; une longue table ; le comptoir de la documentaliste ; au moins deux lampes de table.
+      À ne pas dessiner : Personne, livre vert ouvert.
+  cdi-soir.png   (Ch. 5, vers 17 h 50)
+      Obligatoire : Même CDI à la tombée du jour : une lampe sur deux éteinte, une seule lampe allumée au fond, au-dessus d’une table.
+      À ne pas dessiner : Personne.
+  salle-permanence.png   (Ch. 6, heure de trou de 11 h 15, nouveau — facultatif : tant qu’elle manque, le jeu montre la salle B12)
+      Obligatoire : Salle de permanence au rez-de-chaussée, derrière le CDI : tables d’écolier en rangs serrés ; une horloge ronde au mur ; un bureau de surveillant près de la porte ; une seule prise électrique dans le mur, près d’une table ; une fenêtre sur la cour ; néons au plafond.
+      À ne pas dessiner : Personne, ordinateur, carnet, code de la route.
+
+LYCÉE, EXTÉRIEUR ET NUIT
+  bazar.png   (Ch. 1 à 6)
+      Obligatoire : Petite boutique de quartier au fond de la cour, très encombrée : comptoir avec une caisse, étagères jusqu’au plafond, présentoir à chips, caisses de jus de fruits, machine à chocolat chaud, une étagère de lampes de poche, un portant de déguisements et de tenues, une vitrine.
+      À ne pas dessiner : Le vendeur, le chat roux, un costume en vitrine (le homard arrive au ch. 5).
+  toit-lycee.png   (Ch. 1, coucher de soleil)
+      Obligatoire : Toit plat avec une rambarde et la porte de l’escalier de service ; la ville au loin : la gare, le canal, un clocher, le vieux cinéma ; ciel orange et rose.
+      À ne pas dessiner : Personne.
+  parking-lycee.png   (Ch. 1 à 4, crépuscule)
+      Obligatoire : Petit parking en cul-de-sac derrière le gymnase ; un seul lampadaire qui marche ; une vieille moto noire couverte de poussière (poignées du guidon propres, pas de clé) ; un muret.
+      À ne pas dessiner : Moto propre ou neuve, personne.
+  lycee-nuit.png   (Ch. 5, minuit)
+      Obligatoire : Façade du lycée la nuit ; grille de la cour ouverte ; dans la cour, une camionnette blanche garée de travers, le logo de la portière couvert de ruban adhésif gris ; une lueur de lampe torche à une fenêtre du rez-de-chaussée, côté gymnase ; dans la rue, un arrêt de bus avec un muret ; ciel couvert, orange de lampadaires.
+      À ne pas dessiner : Lune, personne, nom lisible sur la camionnette.
+  cour-nuit.png   (Ch. 6, de 20 h 30 à 21 h 15)
+      Obligatoire : La cour du lycée la nuit : le grand arbre (vieux tilleul au tronc tordu qui penche vers la gauche) presque sans feuilles, feuilles mortes au sol ; sur l’écorce, des initiales gravées dont un « D.L. » profond ; les fenêtres du foyer allumées qui jettent un rectangle de lumière jaune sur les feuilles ; quelques citrouilles en carton par terre ; le muret ; un lampadaire.
+      À ne pas dessiner : Camionnette, personne.
+  piscine-nuit.png   (Ch. 5, de 22 h 55 à 23 h 30)
+      Obligatoire : Long mur gris et aveugle derrière la piscine municipale (enseigne « PISCINE MUNICIPALE »), terrain vague devant ; sur le mur, la couche de peinture grise fraîche laisse deviner la queue d’une ancienne baleine, et une grande baleine est esquissée à la craie par-dessus ; une échelle pliante ; un sac de sport avec des bombes de peinture rangées par couleur ; au loin, le toit du lycée au-dessus des arbres ; ciel couvert, orange de lampadaires.
+      À ne pas dessiner : Baleine peinte en couleur, lune, personne.
+  piscine-nuit-baleine.png   (Ch. 5, minuit (facultatif))
+      Obligatoire : Le même cadrage que « piscine-nuit », mais la baleine est finie : immense, turquoise et bleu nuit, elle nage vers le haut du mur, vers le toit du lycée.
+      À ne pas dessiner : L’œil de la baleine : la tête sort du cadre ou reste dans l’ombre, car le joueur choisit l’œil (ouvert, fermé ou clin d’œil).
+
+EN VILLE
+  kiosque-glaces.png   (Ch. 1, fin d’après-midi)
+      Obligatoire : Kiosque à glaces ouvert dans un petit square, comptoir, quelques chaises et tables, ciel rose.
+      À ne pas dessiner : Personne.
+  kiosque-hiver.png   (Ch. 5, 18 h (facultatif))
+      Obligatoire : Le même kiosque fermé pour l’hiver : chaises empilées et enchaînées, vitrine couverte d’un drap, affichette « Fermé pour l’hiver » ; on peut s’asseoir sur le comptoir.
+      À ne pas dessiner : Glaces, personne.
+  canal.png   (Ch. 1 et 4, nuit tombante)
+      Obligatoire : Quai pavé, rambarde, eau noire et immobile, réverbères allumés, maisons d’un côté, une écluse au loin.
+      À ne pas dessiner : Personne.
+  rue-pluie.png   (Ch. 1 et 5, fin de journée)
+      Obligatoire : Rue de quartier sous une pluie fine, trottoir mouillé, un réverbère, quelques vitrines.
+      À ne pas dessiner : Parapluie, personne.
+  rialto.png   (Ch. 1 à 3 (nuit), ch. 7 (samedi après-midi))
+      Obligatoire : Façade d’un vieux cinéma ; enseigne au néon éteinte « Le Rialto » ; affichette « Fermé depuis 2019 » ; des marches devant l’entrée.
+      À ne pas dessiner : Néon allumé, personne.
+  salle-boxe.png   (Ch. 2 et 3)
+      Obligatoire : Salle de boxe au sous-sol (soupiraux en haut des murs) ; sacs de frappe ; cordes à sauter ; un banc ; une chaise ; gants accrochés ; porte entrouverte.
+      À ne pas dessiner : Ring de compétition, personne.
+  cafe-tilleuls.png   (Ch. 1, 3, 5 et 7 (jeudi, goûter de 15 h à la nuit tombée))
+      Obligatoire : Enseigne « Café des Tilleuls » ; tables avec des échiquiers près de la vitre ; au fond, une grande table (trois tables qu’on peut pousser l’une contre l’autre) ; comptoir avec une boîte à sucres en forme de cochon ; grande vitre sur la rue.
+      À ne pas dessiner : Personne.
+  gare.png   (Ch. 2 (soir) et 7 (samedi après-midi))
+      Obligatoire : Quai numéro deux, voies, un banc, panneau des départs (« MONTARGIS · 18h52 »), une horloge, lumière de fin de journée.
+      À ne pas dessiner : Train à quai, personne.
+  marche.png   (Ch. 3 (samedi matin), 5 (jeudi soir) et 7 (samedi après-midi))
+      Obligatoire : Halle de marché couverte, charpente métallique, ouverte sur les côtés, néons au plafond, pavés ; stand de fruits sous une bâche rouge délavée marquée « LACOMBE », cagettes de pommes et de clémentines empilées ; fleuriste avec dahlias, chrysanthèmes et tournesols ; fromager ; un muret.
+      À ne pas dessiner : Roses rouges chez le fleuriste, personne.
+  parc.png   (Ch. 3 et 5)
+      Obligatoire : Étang sombre dont on ne voit pas le fond, canards, bancs, feuilles mortes, arbres d’automne, une aire de jeux avec au moins une balançoire.
+      À ne pas dessiner : Personne.
+  parc-nuit.png   (Ch. 6, de 19 h 45 à 20 h 10)
+      Obligatoire : Le même parc la nuit : l’étang noir au milieu avec un ponton en bois qui avance sur l’eau ; des lampadaires qui font des ronds jaunes et du noir entre eux ; une grosse lune ; des lanternes en papier orange accrochées dans les arbres et posées dans l’herbe ; au fond, une grille, et derrière la rue, l’arrière du gymnase du lycée.
+      À ne pas dessiner : Camionnette (selon les choix), personne, lanterne au bout du ponton.
+  friperie.png   (Ch. 3)
+      Obligatoire : Friperie « Deuxième Vie » : portants de vêtements, un grand miroir ancien un peu piqué, une cabine d’essayage, étiquettes de prix écrites à la main, un comptoir.
+      À ne pas dessiner : Personne.
+  mediatheque.png   (Ch. 3)
+      Obligatoire : Salle des archives : cartons, étagères, grande table où sont étalées de vieilles photos de classe en noir et blanc.
+      À ne pas dessiner : Personne.
+
+  piscine-grand-bassin.png   (Ch. 10, lundi matin, nouveau)
+      Obligatoire : La piscine municipale couverte, de jour, vue depuis le bord du grand bassin : l’eau bleu foncé au premier plan, une ligne noire au fond qui ondule ; « 4 m » peint en rouge sur la margelle ; une échelle métallique de quatre barreaux qui descend dans l’eau ; des lignes d’eau rouges et blanches ; au fond, le petit bassin, plus clair ; la vitre du bureau du maître-nageur avec une feuille scotchée (la liste des groupes) ; un banc contre un mur carrelé ; grandes baies vitrées, lumière blanche d’hiver.
+      À ne pas dessiner : Personne, bonnet de bain, plongeoir.
+  museum-baleine.png   (Ch. 10, mercredi après-midi, nouveau)
+      Obligatoire : La grande galerie du muséum d’histoire naturelle d’Orléans : un squelette de baleine d’une vingtaine de mètres suspendu au plafond par des câbles fins ; mâchoire immense comme une porte de grange, côtes comme une coque de bateau à l’envers, nageoires où l’on voit cinq « doigts » ; sol ancien avec un carreau fêlé juste sous la mâchoire ; vitrines en bois sur les côtés ; lumière tamisée ; un petit panneau « échouée en 1841 ».
+      À ne pas dessiner : Personne, groupe scolaire, loups, colibris.
+  entrepot-zone-nord.png   (Ch. 10, lundi soir, fil Double jeu, nouveau)
+      Obligatoire : Zone industrielle à la nuit tombante : un grillage au premier plan ; derrière, un entrepôt gris en tôle, porte entrouverte avec de la lumière dedans ; par la porte, des caisses en carton empilées, l’une marquée au marqueur noir « CLAIRVAL — PAPIERS — NE PAS JETER » ; un lampadaire ; allée goudronnée mouillée ; un panneau « Allée C ».
+      À ne pas dessiner : Personne, camion, lampe frontale.
+
+À LA MAISON
+  chambre.png   (Ch. 1 à 6, soir et nuit)
+      Obligatoire : Chambre à l’étage : lit avec une peluche de lapin, bureau, étagère, un carton marqué « Chambre » ; par la fenêtre, le feuillage d’un vieux tilleul tout proche.
+      À ne pas dessiner : Une branche qui touche le rebord (elle peut avoir été coupée selon les choix), téléphone, personne.
+  cuisine.png   (Ch. 1 à 6, soir)
+      Obligatoire : Cuisine familiale : comptoir avec un grille-pain et un torchon à citrons, table pour trois, frigo, tiroirs ; lumière du soir.
+      À ne pas dessiner : Téléphone sous le torchon, personne.
+  jardin-nuit.png   (Ch. 3 et 5, nuit)
+      Obligatoire : Jardin d’une résidence neuve la nuit ; un vieux tilleul dont une branche passe juste sous une fenêtre de l’étage ; une haie au pied ; la façade de la résidence.
+      À ne pas dessiner : Personne.
+  voiture-nuit.png   (Ch. 3, 5 et 6, nuit)
+  voiture-matin.png   (Ch. 1, le premier matin avec Maman — nouveau)
+  supermarche.png   (Ch. 7, le supermarché du boulevard — nouveau)
+      Obligatoire : Intérieur de la voiture de Papa la nuit : tableau de bord, gobelet de café, pare-brise avec des lampadaires.
+      À ne pas dessiner : Personne.
+
+CHEZ LES DELAUNAY (CH. 3)
+  villa-salon.png   (Ch. 3, soirée)
+      Obligatoire : Salon immense et moderne, grand canapé blanc, baie vitrée vers la terrasse.
+      À ne pas dessiner : Personne.
+  villa-cuisine.png   (Ch. 3)
+      Obligatoire : Grande cuisine moderne avec un frigo américain.
+      À ne pas dessiner : Personne.
+  villa-piscine.png   (Ch. 3)
+      Obligatoire : Piscine éclairée en bleu, jardin, haies taillées au carré.
+      À ne pas dessiner : Chaussure, gobelet, personne.
+  villa-terrasse.png   (Ch. 3)
+      Obligatoire : Terrasse avec une balustrade, pots de lauriers, vue sur la ville et ses lumières.
+      À ne pas dessiner : Personne.
+  villa-bureau.png   (Ch. 3)
+      Obligatoire : Bureau du père ; au milieu, sur une grande table, une maquette sous une cloche de plexiglas : petits immeubles blancs, allées, arbres en mousse, voitures miniatures et, au centre, un grand arbre au tronc tordu (le même que dans la cour du lycée) ; une plaque dorée « LES JARDINS DE CLAIRVAL ».
+      À ne pas dessiner : Personne.
+  villa-etage.png   (Ch. 3)
+      Obligatoire : Couloir de l’étage avec plusieurs portes, une salle de bain entrouverte.
+      À ne pas dessiner : Personne.
+
+CHEZ MILO (CH. 3)
+  milo-salon.png   (Ch. 3)
+      Obligatoire : Petit salon d’appartement chaleureux : canapé, table basse avec des boîtes de pizza, un échiquier.
+      À ne pas dessiner : Personne.
+  milo-cuisine.png   (Ch. 3)
+      Obligatoire : Petite cuisine familiale, pile d’assiettes.
+      À ne pas dessiner : Personne.
+  milo-chambre.png   (Ch. 3)
+      Obligatoire : Chambre de la taille d’un grand placard : un lit, un bureau couvert de schémas de robots, des livres d’informatique en anglais, un tiroir fermé par un trombone tordu, des étagères de robots à moitié finis.
+      À ne pas dessiner : Lettre visible, personne.
+  milo-toit.png   (Ch. 3, nuit)
+      Obligatoire : Toit de l’immeuble la nuit, ciel étoilé, la ville en dessous ; un petit abri au-dessus de la porte de l’escalier ; au loin, derrière les toits, la masse sombre du lycée et son gymnase.
+      À ne pas dessiner : Personne.
+
+LES VACANCES DE LA TOUSSAINT (CH. 7)
+  chu-ophtalmo.png   (Ch. 7, mercredi midi)
+      Obligatoire : Salle d’attente d’hôpital, deuxième étage : panneau bleu « OPHTALMOLOGIE — CONSULTATIONS » ; rangées de chaises en plastique bleu accrochées entre elles ; au mur, un tableau de lettres de plus en plus petites (E, puis F P, puis T O Z…) ; une grande fenêtre ; une porte « Escalier » ; une porte battante vers le service ; lumière blanche, propre.
+      À ne pas dessiner : Personne, dossier médical.
+  garage-dantes.png   (Ch. 7, mardi après-midi et mercredi)
+      Obligatoire : Garage au fond d’une cour : porte basculante relevée à moitié ; une vieille moto noire (réservoir avec une bosse, une rayure réparée au feutre), sous une bâche ou découverte ; un établi avec des outils et une vieille radio couverte de cambouis ; une ampoule nue ; au mur, un calendrier de garage resté ouvert sur « NOVEMBRE » de l’an dernier ; des bidons.
+      À ne pas dessiner : Draps et banderoles, blouson, personne.
+  archives-departementales.png   (Ch. 7, mardi matin, fil Enquête)
+      Obligatoire : Salle de lecture : longues tables en bois avec des lampes vertes ; rayonnages de boîtes d’archives beiges numérotées ; fenêtres trop petites ; un panneau « Salle de lecture — Silence — crayons uniquement » ; ambiance chaude et silencieuse.
+      À ne pas dessiner : Cartons ouverts, documents, personne.
+  zephyr-salon.png   (Ch. 7, mardi matin, fil Double jeu)
+      Obligatoire : Appartement neuf, meublé, propre et impersonnel : murs beiges, canapé gris, grande fenêtre ; des cartons de déménagement partout, jamais ouverts, scotch jauni (étiquettes « Livres », « Cuisine », « Z. ») ; un couloir au fond.
+      À ne pas dessiner : Personne, valise.
+  zephyr-bureau.png   (Ch. 7, mardi matin, fil Double jeu)
+      Obligatoire : Bureau en bois clair, trois piles de dossiers parfaitement droites, une lampe, un sous-main ; une porte qui reste entrouverte de deux doigts ; au mur, un tableau « Réorganisation des lycées du département ».
+      À ne pas dessiner : La note de Castaing (elle dépend du fil), personne.
+  maison-vasseur.png   (Ch. 7, samedi ou mercredi après-midi)
+      Obligatoire : Petite maison blanche à toit rouge dans une rue calme ; sur le rebord de la fenêtre de la cuisine, Gaspard, un petit cactus avec un minuscule chapeau de paille ; un jardin avec un auvent et une table de jardin ; une corde à sauter peut traîner.
+      À ne pas dessiner : Personne.
+  ines-chambre.png   (Ch. 7, samedi ou mercredi après-midi)
+      Obligatoire : Chambre rangée par couleurs, sauf le lit couvert de pulls et de magazines ; au-dessus du bureau, un mur de post-it de couleurs (noms, flèches, points d’interrogation) ; un classeur à onglets sur le bureau ; une citrouille en carton un peu abîmée.
+      À ne pas dessiner : Le post-it rose plié, personne.
+  lycee-travaux.png   (Ch. 7, dimanche 18 h, nuit)
+      Obligatoire : Le lycée la nuit, méconnaissable : échafaudages sur la façade du gymnase ; grandes bâches blanches gonflées par le vent ; sur la grille, un panneau jaune « TRAVAUX DE DÉSAMIANTAGE — ACCÈS INTERDIT » avec un nom d’entreprise inconnu ; derrière une bâche, au rez-de-chaussée, une lumière qui bouge.
+      À ne pas dessiner : Ouvriers, camion, personne.
+
+LA RENTRÉE EN TRAVAUX (CH. 8)
+  lycee-travaux-jour.png   (Ch. 8, lundi matin et mardi)
+      Obligatoire : La façade du lycée de jour, ciel gris de novembre : barrières de chantier grises emboîtées qui font un couloir jusqu’au portail ; panneau jaune « TRAVAUX DE DÉSAMIANTAGE » avec le nom « ARVEL » ; la façade du gymnase couverte d’échafaudages et de bâches blanches ; une cabane de vigile en préfabriqué à côté du portail ; un camion blanc « ARVEL » garé sur le trottoir.
+      À ne pas dessiner : Banderoles, élèves, personne.
+  portail-blocus.png   (Ch. 8, mardi 7 h (fil Révolte))
+      Obligatoire : Le même portail en travaux, à l’aube : deux draps tendus entre les barrières, peints à la main en lettres qui penchent (« PAS À VENDRE », « CLAIRVAL RESTE ») ; des cagettes de marché empilées devant ; la cabane du vigile.
+      À ne pas dessiner : Personne, le texte exact des draps (il change selon les choix).
+  hall-travaux.png   (Ch. 8)
+      Obligatoire : Le hall, sans le vieux banc : à sa place, quatre marques plus claires sur le carrelage ; la plaque de bronze enveloppée dans un film plastique scotché, avec une bande jaune « PROTECTION — NE PAS RETIRER » ; une fine poussière blanche sur les rebords ; à côté du photomaton, un petit trou rebouché au plâtre avec « H-1 » au crayon rouge.
+      À ne pas dessiner : Le grand trou sans numéro à côté de la plaque (il apparaît mardi), personne.
+  gymnase-concours.png   (Ch. 8, lundi après-midi)
+      Obligatoire : Le gymnase plein pour le concours : grande banderole bleue « Concours régional de robotique — avec le soutien de la Fondation Delaunay » ; au milieu du parquet, une arène carrée délimitée au ruban adhésif rouge, une zone jaune, une balle ; gradins pleins de pancartes ; une tribune d’honneur ; une petite estrade avec un micro.
+      À ne pas dessiner : Robots, personne.
+  camion-nuit.png   (Ch. 8, lundi 21 h 30 (fil Double jeu))
+      Obligatoire : Devant le lycée, la nuit : le camion blanc « ARVEL — Désamiantage · Dépollution » garé le long des barrières ; la cabane du vigile éclairée ; un lampadaire ; sur le trottoir d’en face, un banc.
+      À ne pas dessiner : Personne.
+  chantier-nuit.png   (Ch. 8, lundi soir (fils Révolte et Enquête))
+      Obligatoire : Le lycée la nuit vu depuis l’arrière du gymnase et la rue : palissade de chantier avec un trou à hauteur de genou ; au fond, le bâtiment principal sombre avec quelques fenêtres allumées au rez-de-chaussée et les grandes portes vitrées du hall éclairées.
+      À ne pas dessiner : Ouvriers, personne.
+
+LA MONTRE (CH. 9)
+  grille-pluie.png   (Ch. 9, mercredi midi, nouveau)
+      Obligatoire : La grille verte du lycée vue depuis le trottoir, sous une pluie fine : barreaux à pointes, peinture verte un peu écaillée ; le trottoir mouillé, un caniveau, des voitures garées le long ; au coin de la rue, un arrêt de bus.
+      À ne pas dessiner : Les clémentines (elles dépendent de la scène), personne.
+  salle-104.png   (Ch. 5, TP de SVT de 10 h 15 ; ch. 9, matin et quatorze heures)
+      Obligatoire : Une salle de sciences au premier étage : paillasses noires en rangées, avec robinets et petits becs de gaz ; tableau vert ; deux fenêtres sur la pluie ; au-dessus de la porte, un petit bloc vert « SORTIE » ; carrelage blanc au sol.
+      À ne pas dessiner : Texte au tableau, montre, rayure sur une paillasse, personne.
+  couloir-premier-etage.png   (Ch. 9, nouveau)
+      Obligatoire : Le long couloir du premier étage, sans fenêtres sauf une seule tout au bout, qui donne sur la cour sous la pluie ; les portes des salles d’un côté ; de l’autre, contre le mur, des cartons de déménagement empilés (ceux de la B12) ; néons au plafond.
+      À ne pas dessiner : Seau, personne.
+  couloir-noir.png   (Ch. 9, quatorze heures vingt, la panne, nouveau)
+      Obligatoire : Le même couloir dans le noir presque complet : la seule lueur est un petit bloc de secours vert au fond, au-dessus de l’escalier ; on devine à peine la silhouette des cartons à gauche.
+      À ne pas dessiner : Rond de lampe (le jeu l’ajoute quand il faut), personne.
+  hall-panne.png   (Ch. 9, la panne, nouveau)
+      Obligatoire : Le hall en travaux (sans le banc, la plaque sous son plastique) plongé dans la lumière verte des blocs de secours ; une grosse lampe de chantier posée par terre fait un rond jaune au milieu ; les portes vitrées sont grises de pluie.
+      À ne pas dessiner : Personne.
+  cour-pluie-chantier.png   (Ch. 9, fin d’après-midi, nouveau)
+      Obligatoire : La cour sous la bruine, ciel très sombre : la façade du hall, des barrières de chantier grises devant ; au pied de la façade, un trou dans le sol à moitié recouvert d’une planche ; le tilleul, mouillé.
+      À ne pas dessiner : Chaton, personne.
+  abribus-baleine.png   (Ch. 9, fin d’après-midi, nouveau)
+      Obligatoire : L’abribus en face du lycée, sous la pluie : sur la vitre du fond, une baleine turquoise peinte à la main ; un banc ; la rue mouillée.
+      À ne pas dessiner : Personne.
+  parking-marche-nuit.png   (Ch. 9, mercredi soir, nouveau)
+      Obligatoire : Le parking du marché couvert, la nuit, sous la pluie : la halle fermée avec son enseigne « Marché couvert », un seul lampadaire, des flaques, des cagettes vides empilées sous l’auvent.
+      À ne pas dessiner : Moto, scooters, personne.
+  rue-heroine-nuit.png   (Ch. 9, mercredi soir, nouveau)
+      Obligatoire : La rue de l’héroïne la nuit, pluie fine : maisons basses, lampadaires réguliers qui font des ronds jaunes sur le trottoir mouillé ; une flaque qui reflète un lampadaire à l’envers ; un muret de jardin avec un chat noir immobile ; au premier étage d’une maison, une fenêtre bleue de télé allumée.
+      À ne pas dessiner : Personne.
+  perron-maison-nuit.png   (Ch. 9, mercredi soir, nouveau)
+      Obligatoire : Le perron de la maison de l’héroïne, la nuit : porte d’entrée ouverte sur la lumière jaune du couloir, un petit auvent, trois marches, la pluie juste devant.
+      À ne pas dessiner : Coussin, personne.
+  hall-plaque-boite.png   (Ch. 9, jeudi matin, nouveau)
+      Obligatoire : Le hall en travaux : à la place de la plaque, une grande boîte en contreplaqué brut vissée au mur, avec des vis neuves aux quatre coins, et au pochoir « PROTECTION CHANTIER — NE PAS OUVRIR » ; tout en bas dans un coin, minuscule, au crayon rouge : « H-0 » ; à côté, un pan de mur repeint d’un blanc trop neuf, avec des coulures.
+      À ne pas dessiner : Personne.
+
+LE TOURNOI ET LE SAMEDI (CH. 11)
+  foyer-tournoi.png   (Ch. 11, vendredi soir, de 19 h 30 à 22 h 15, le tournoi de Kevin, nouveau ; tant qu’il manque, le jeu montre « foyer-theatre »)
+      Obligatoire : Le foyer-théâtre transformé en salle de tournoi, le soir : les canapés poussés contre les murs (dont un près de la porte, avec un accoudoir où l’on s’assoit) ; au milieu, deux rangées de tables face à face avec six écrans d’ordinateur, trois de chaque côté ; des rallonges orange qui courent par terre, scotchées au gros adhésif gris ; une table de chips entre les deux rangées ; au plafond, juste au-dessus de la table des chips, une chauve-souris en papier oubliée depuis Halloween ; au fond, sur le mur de la scène, un grand écran allumé, et les rideaux roses de la petite scène ouverts de chaque côté ; dans un coin, un radiateur en fonte avec une chaise à côté, sous une pile de manteaux ; le coin des fenêtres, nuit noire derrière les vitres ; la porte du foyer, à ressort, restée entrouverte. Lumière : plafonnier éteint, la salle éclairée surtout par la lueur bleue des écrans.
+      À ne pas dessiner : Personne ; image lisible sur les écrans (le jeu change de carte à chaque manche : ni carte, ni pseudos, ni horloge) ; cageot de clémentines, briques de jus de pomme, micro.
+  cdi-trappe.png   (Ch. 11, vendredi 17 h 25, fil Enquête, nouveau ; tant qu’il manque, le jeu montre « cdi-soir »)
+      Obligatoire : Le CDI fermé et éteint, à la nuit tombée : les rayonnages font des couloirs d’ombre ; un bloc vert « sortie de secours » colore le bout des tables ; les lampadaires de la cour dessinent les fenêtres hautes au plafond ; au fond, sous la grande fenêtre, l’estrade du surveillant (une marche de bois, haute), sa moquette grise soulevée et rabattue sur le côté, les cartons du centenaire poussés à côté ; dans l’estrade, un panneau de bois sombre, plus ancien que le reste, relevé, avec un anneau de fer couché dans une encoche ; dessous, un trou carré de la largeur d’un cartable, fermé par une grille en fonte ; vissée sur le bord intérieur du trou, une petite plaque émaillée bleue aux lettres blanches, un éclat dans l’émail en bas à gauche : « R. 1926 — VENTILATION — NE PAS CONDAMNER ».
+      À ne pas dessiner : Personne, lampe allumée, rond de lumière de téléphone, plan de 1926.
+  permanence-rectorat.png   (Ch. 11, vendredi de 16 h 20 à 17 h 05, fil Double jeu, nouveau ; tant qu’il manque, le jeu montre « gare »)
+      Obligatoire : La rue de la Gare, en pente vers les voies, à la tombée du jour (ciel encore un peu clair, lampadaires qui s’allument) : une pharmacie avec sa croix verte, un kiosque à journaux, des immeubles anciens un peu fatigués ; à mi-pente, l’ancienne perception : façade de pierre grise, « PERCEPTION » gravé au-dessus de la porte ; sur la porte, une feuille imprimée dans une pochette en plastique (texte facultatif : « Rectorat — Dossier du lycée Clairval — Permanence d’information. Sur rendez-vous. ») ; derrière une vitre dépolie, une lampe de bureau allumée ; en face, un abribus.
+      À ne pas dessiner : Personne, voiture garée devant la porte.
+  cafe-gare.png   (Ch. 11, vendredi de 16 h 53 à 17 h 10, fil Double jeu, nouveau ; tant qu’il manque, le jeu montre « gare »)
+      Obligatoire : La place de la gare à la nuit tombante, lampadaires allumés : à l’angle, le café, avec une grande vitre embuée dans le bas, une table éclairée contre la vitre, et un néon « Café de la Gare » (le G un peu plus pâle que les autres lettres : il clignote) ; à une trentaine de mètres du café, un abribus ; sur le côté, l’entrée de la gare avec un distributeur de billets et, plus loin, l’auvent du quai ; un bout de parking, côté voies.
+      À ne pas dessiner : Personne, blouson ARVEL, train.
+  vieille-ville.png   (Ch. 11, samedi de 15 h 20 à 16 h 05, rendez-vous avec Zéphyr, nouveau ; tant qu’il manque, le jeu montre « marche »)
+      Obligatoire : La vieille ville, derrière l’église, un samedi après-midi de novembre, ciel clair, soleil bas : une ruelle pavée en escalier, aux pavés inégaux, qui descend vers un lavoir (un toit de tuiles sur quatre poteaux, un bassin d’eau verte immobile, un rebord de pierre usé en creux là où l’on s’agenouillait) ; en haut de la ruelle, des maisons à colombages, dont une qui penche vraiment : tout son premier étage s’avance au-dessus de la rue ; à côté de sa porte, un petit panneau explicatif ; le soleil passe sous le toit du lavoir et allume l’eau verte.
+      À ne pas dessiner : Personne, gobelets.
+
+FACULTATIFS (LE JEU SE DÉBROUILLE SANS)
+  salle-b12-trou.png   (Ch. 8 (facultatif))
+      Obligatoire : La salle B12 avec, au mur du fond près de la fenêtre, un trou rond rebouché au plâtre blanc et « B12-2 » au crayon rouge ; au tableau, une équation de maths.
+      À ne pas dessiner : Personne.
+  rialto-pluie.png   (Ch. 7, vendredi soir (facultatif))
+      Obligatoire : Le Rialto sous la pluie, la nuit : l’auvent de l’entrée seul endroit sec, la marche du haut, reflets orange sur le trottoir mouillé, une vitrine éteinte en face.
+      À ne pas dessiner : Personne.
+  gare-pluie.png   (Ch. 7, vendredi soir (facultatif))
+      Obligatoire : Le quai deux sous la pluie, vide ; néons qui font des flaques blanches sur le béton ; un abri ; le panneau « Montargis · 18h52 — dernier train ».
+      À ne pas dessiner : Train, personne.
+  garage-dantes-pluie.png   (Ch. 7, vendredi soir (facultatif))
+      Obligatoire : Le garage de Dantès sous la pluie : la porte basculante à moitié levée, rideau de pluie devant, la moto, l’ampoule allumée.
+      À ne pas dessiner : Personne.
+  milo-toit-pluie.png   (Ch. 7, vendredi soir (facultatif))
+      Obligatoire : Le toit de Milo sous la pluie : ciel couvert, sans lune ni étoiles ; le petit abri au-dessus de la porte de l’escalier ; une caisse ; la ville mouillée qui brille en bas et, au loin, une lumière au gymnase du lycée.
+      À ne pas dessiner : Plaids, personne.
+  maison-vasseur-pluie.png   (Ch. 7, vendredi soir (facultatif))
+      Obligatoire : La maison des Vasseur sous la pluie, la nuit : l’auvent du jardin, la lumière jaune de la cuisine, la vitre embuée, Gaspard sur le rebord avec un bonnet de laine.
+      À ne pas dessiner : Personne, tasses.
+  rue-villa-nuit.png   (Ch. 3)
+      Obligatoire : Rue devant la villa la nuit : trottoir, un abri de bus, haies taillées.
+      À ne pas dessiner : Personne.
+  milo-escalier.png   (Ch. 3)
+      Obligatoire : Escalier d’immeuble entre deux étages, minuterie, lumière jaune.
+      À ne pas dessiner : Personne.
+  boxe-dehors.png   (Ch. 2)
+      Obligatoire : Derrière le gymnase, une porte en fer avec une affichette à moitié décollée « BOXE DÉBUTANTS — M. SAÏDI — MARDI 18H ».
+      À ne pas dessiner : Personne.
+
+— Nouveaux en version 40 (quêtes) —
+  bus-interieur.png   (ch. 7 : l’intérieur d’un bus de ville un jour de pluie, vitres embuées, sièges vides, plan des lignes au-dessus des portes)
+  local-sous-escalier.png   (ch. 8 : le local sous l’escalier du hall, encombré, une bâche sur un vieux banc, une ampoule nue ; sinon le hall)
+  labo-photo.png   (ch. 10 : le labo photo du journal du lycée, lumière rouge, trois bacs, un fil à linge avec des tirages)
+
+— Nouveaux en version 40.3 (facultatifs : tant qu'ils manquent, le jeu montre le décor entre crochets) —
+  pont-canal-coucher.png   (ch. 8, fin avec Léon : le pont de pierre sur le canal au coucher du soleil, platanes sans feuilles, lumière orange et rose) [canal]
+  gymnase-concours-vide.png   (ch. 8, fin avec Milo : le gymnase du concours qui se vide, gradins déserts, banderole « Concours régional de robotique », arène au sol) [gymnase-concours]
+  foyer-scene-malade.png   (ch. 8, fin avec Zéphyr : le foyer dans la pénombre, sièges rouges vides, la scène éclairée avec le décor du Malade imaginaire, lit à baldaquin, fenêtre peinte) [foyer-theatre]
+  salle-boxe-municipale.png   (ch. 8, fin avec Firmin : la salle municipale, néons, sacs de frappe, tapis bleus, un ring minuscule dans un coin) [salle-boxe]
+  marches-lycee-chantier.png   (ch. 8 et 10 : les marches de l'entrée avec le chantier, barrières grises, bâches, panneau ARVEL, parpaings) [marches-lycee]
+
+— Nouveau en version 40.17 (facultatif : tant qu'il manque, le jeu montre chambre.png telle quelle) —
+  chambre-doudou.png   (ch. 1 à 10, quand l'héroïne a posé Monsieur Lapin sur l'oreiller au ch. 1 : même décor que chambre.png, même cadrage, avec Monsieur Lapin posé sur le lit, une oreille plus courte que l'autre ; à partir de là, chambre.png peut se dessiner sans peluche) [chambre]
+      Les zones cliquables (version 40.18) : dessine toi-même le contour de chaque meuble sur TON image dans l'Atelier de la chambre (Réglages → Atelier de la chambre, ou Maj + Z), puis « Exporter » : mets le fichier chambre-zones.js téléchargé ici, dans images/decors/. Plus besoin de respecter une disposition.
+      Les objets de déco (guirlande, pothos, photo…) : un calque PNG transparent par objet et par emplacement, dans images/decors/chambre-calques/ (liste et consignes dans chambre-calques/_a-mettre-ici.txt). Avec les calques, chambre.png peut se dessiner sans la peluche : Monsieur Lapin a son calque lapin-lit.png (chambre-doudou.png reste prioritaire si tu l'as déjà faite).
+  chambre-zones.js   (facultatif, version 40.18 : produit par le bouton « Exporter » de l'Atelier de la chambre ; sans lui, le jeu prend les zones de ce navigateur, sinon des zones par défaut)
+
+
+=== VARIANTES SELON L’HEURE (version 41, toutes facultatives) ===
+Le décor suit l’heure affichée en haut de l’écran. Pour chaque lieu, le jeu cherche d’abord la variante qui correspond au moment, puis l’image de base :
+  <nom>-pluie.png   un jour de pluie (pas la nuit : la nuit, la pluie ne change presque rien) ;
+  <nom>-aube.png / <nom>-jour.png / <nom>-coucher.png / <nom>-nuit.png   selon l’heure et la date (lever et coucher du soleil réels de l’automne, heure d’hiver le 26 octobre).
+Une variante absente ne gêne jamais : le jeu montre l’image de base. Fais-les dans l’ordre que tu veux.
+Règle d’or : EXACTEMENT le même cadrage que l’image de base (même point de vue, mêmes meubles aux mêmes endroits), seules la lumière, le ciel et la météo changent. Personne dans le décor.
+La chambre : si tu fais ses variantes, utilise le calque lapin-lit.png pour Monsieur Lapin plutôt que chambre-doudou.png (chambre-doudou.png n’a pas de variantes). Les calques des objets de déco servent pour toutes les variantes : dessine-les avec une lumière neutre.
+Liste exacte, relevée en jouant les 195 parties des robots (seules les variantes où le jeu passe vraiment) : 62 décors, 99 images.
+
+  cafe-tilleuls.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      cafe-tilleuls-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Mercredi 17h30, ch7 Jeudi 16h55)
+      cafe-tilleuls-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch10 Lundi 18h15)
+      cafe-tilleuls-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch5 Jeudi 17h55, ch9 Mercredi 15h55)
+  canal.png → l’image actuelle sert pour : coucher. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      canal-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch1 Lundi 17h05, ch11 Samedi 15h00, ch11 Samedi 15h45)
+  cantine.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      cantine-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 12h45)
+  cdi.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      cdi-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch8 Mardi 7h30)
+      cdi-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Lundi 17h00)
+      cdi-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 12h34, ch9 Mercredi 12h40, ch9 Mercredi 12h46)
+  cdi-soir.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      cdi-soir-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch5 Jeudi 17h50)
+      cdi-soir-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch11 Vendredi 17h15)
+      cdi-soir-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch5 Jeudi 17h50)
+  cdi-trappe.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      cdi-trappe-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch11 Vendredi 17h25)
+  chambre.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      chambre-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch11 Vendredi 7h45, ch8 Lundi 7h05)
+      chambre-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch11 Samedi 9h30, ch3 Dimanche 16h00, ch3 Samedi 16h00)
+      chambre-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch7 Mercredi 17h30)
+      chambre-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch7 Vendredi 10h40, ch7 Vendredi 9h20)
+  couloir-casiers.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      couloir-casiers-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch1 Mardi 7h58, ch2 Mercredi 7h56, ch3 Mercredi 7h50)
+      couloir-casiers-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch6 Vendredi 18h25, ch6 Vendredi 19h10)
+      couloir-casiers-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch6 Vendredi 21h45)
+      couloir-casiers-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch3 Mercredi 7h50, ch9 Mercredi 10h03, ch9 Mercredi 12h28)
+  couloir-premier-etage.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      couloir-premier-etage-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 9h15)
+  cour.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      cour-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch4 Lundi 18h40)
+      cour-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 10h09, ch9 Mercredi 10h12, ch9 Mercredi 12h34)
+  cuisine.png → l’image actuelle sert pour : coucher. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      cuisine-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch11 Vendredi 7h20)
+      cuisine-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch11 Samedi 10h15, ch3 Dimanche 10h00, ch3 Dimanche 12h15)
+      cuisine-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch1 Mardi 7h05, ch10 Lundi 19h40, ch10 Lundi 7h05)
+      cuisine-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch7 Vendredi 17h40, ch9 Mercredi 17h40)
+  entrepot-zone-nord.png → l’image actuelle sert pour : coucher. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      entrepot-zone-nord-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch10 Lundi 18h45, ch10 Lundi 18h50)
+  foyer-halloween.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      foyer-halloween-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch6 Vendredi 18h00)
+      foyer-halloween-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch6 Vendredi 18h28, ch6 Vendredi 19h00, ch6 Vendredi 19h20)
+  foyer-scene-malade.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      foyer-scene-malade-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch8 Lundi 17h10)
+  foyer-theatre.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      foyer-theatre-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Lundi 17h00, ch4 Lundi 18h25, ch4 Lundi 18h50)
+      foyer-theatre-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch6 Vendredi 20h35)
+      foyer-theatre-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch5 Jeudi 17h40, ch9 Mercredi 12h49)
+  garage-dantes.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      garage-dantes-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch9 Mercredi 17h20)
+      garage-dantes-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch9 Mercredi 21h35)
+      garage-dantes-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 16h05, ch9 Mercredi 17h20)
+  garage-dantes-pluie.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      garage-dantes-pluie-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch7 Vendredi 19h00)
+  gare.png → l’image actuelle sert pour : coucher. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      gare-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch7 Mercredi 15h20, ch7 Samedi 15h20)
+  gare-pluie.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      gare-pluie-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch7 Vendredi 18h40)
+  gymnase.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      gymnase-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch4 Lundi 18h25, ch6 Vendredi 18h30)
+      gymnase-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch6 Vendredi 20h35)
+  gymnase-concours-vide.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      gymnase-concours-vide-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch8 Lundi 17h00)
+  hall.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      hall-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch3 Lundi 8h05, ch3 Vendredi 8h05, ch4 Lundi 7h55)
+      hall-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Lundi 16h55, ch4 Lundi 18h55)
+      hall-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch6 Vendredi 20h35, ch6 Vendredi 21h30)
+      hall-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch5 Jeudi 17h10, ch5 Jeudi 17h40, ch9 Mercredi 10h00)
+  hall-plaque-boite.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      hall-plaque-boite-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch10 Lundi 7h58, ch11 Vendredi 7h55, ch9 Jeudi 7h58)
+  hall-travaux.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      hall-travaux-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch9 Mercredi 7h52)
+      hall-travaux-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 7h52)
+  infirmerie.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      infirmerie-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch1 Lundi 15h40, ch1 Lundi 16h00, ch1 Lundi 16h05)
+  kiosque-hiver.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      kiosque-hiver-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch5 Jeudi 18h05)
+  lycee-nuit.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      lycee-nuit-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch11 Vendredi 17h15)
+  lycee-travaux-jour.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      lycee-travaux-jour-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch10 Lundi 7h52, ch8 Lundi 7h40, ch9 Jeudi 7h40)
+      lycee-travaux-jour-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Mercredi 17h10, ch11 Samedi 16h30)
+      lycee-travaux-jour-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 7h40)
+  maison-vasseur-pluie.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      maison-vasseur-pluie-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch7 Vendredi 19h00)
+  marche.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      marche-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch11 Samedi 10h45, ch3 Samedi 10h30, ch3 Samedi 11h00)
+      marche-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch5 Jeudi 18h20, ch8 Lundi 17h15)
+      marche-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch5 Jeudi 18h20)
+  marches-lycee.png → l’image actuelle sert pour : coucher. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      marches-lycee-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch6 Vendredi 20h40)
+  marches-lycee-chantier.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      marches-lycee-chantier-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch8 Lundi 16h50, ch8 Lundi 17h05, ch8 Lundi 17h10)
+  milo-chambre.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      milo-chambre-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 21h26)
+  milo-cuisine.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      milo-cuisine-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 21h54)
+  milo-escalier.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      milo-escalier-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 22h45)
+  milo-salon.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      milo-salon-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 20h30, ch3 Samedi soir 20h58, ch3 Samedi soir 21h26)
+  milo-toit-pluie.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      milo-toit-pluie-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch7 Vendredi 19h00)
+  parc.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      parc-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Mercredi 17h25, ch11 Samedi 16h30, ch11 Samedi 16h45)
+      parc-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch5 Jeudi 17h45, ch5 Jeudi 18h00)
+  parking-lycee.png → l’image actuelle sert pour : coucher. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      parking-lycee-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch1 Lundi 17h05)
+  permanence-rectorat.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      permanence-rectorat-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch11 Vendredi 16h35, ch11 Vendredi 16h42, ch11 Vendredi 16h48)
+  pont-canal-coucher.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      pont-canal-coucher-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch8 Lundi 17h05)
+  portail-blocus.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      portail-blocus-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch8 Mardi 6h40)
+  rialto.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      rialto-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 23h30)
+  rialto-pluie.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      rialto-pluie-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch7 Vendredi 19h00)
+  robotique.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      robotique-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch8 Mardi 7h30)
+      robotique-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Lundi 17h00, ch4 Lundi 18h25)
+      robotique-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 12h58)
+  robotique-soir.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      robotique-soir-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch1 Lundi 17h05)
+      robotique-soir-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch4 Lundi 18h35)
+  rue-heroine-nuit.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      rue-heroine-nuit-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch7 Jeudi 17h20)
+  salle-104.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      salle-104-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch10 Lundi 8h05, ch10 Mercredi 8h00, ch11 Vendredi 8h00)
+      salle-104-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 10h20, ch9 Mercredi 14h05, ch9 Mercredi 8h05)
+  salle-b12.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      salle-b12-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch2 Mardi 7h59, ch2 Mardi 8h00, ch3 Jeudi 8h05)
+      salle-b12-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch3 Mercredi 11h15)
+  salle-boxe.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      salle-boxe-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Lundi 17h00)
+  salle-boxe-municipale.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      salle-boxe-municipale-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch8 Lundi 18h10)
+  salle-delegues.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      salle-delegues-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Lundi 17h00, ch4 Lundi 18h25)
+      salle-delegues-pluie.png   (jour de pluie : ciel gris, vitres ou sol mouillés, gouttes (de jour) — le jeu y passe : ch9 Mercredi 12h52, ch9 Mercredi 12h55)
+  salle-journal.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      salle-journal-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch10 Lundi 17h00, ch4 Lundi 18h25)
+  salle-sieste.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      salle-sieste-coucher.png   (fin d’après-midi : soleil bas et orangé, ombres longues, premières lampes — le jeu y passe : ch4 Lundi 18h25)
+  supermarche.png → l’image actuelle sert pour : nuit. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      supermarche-jour.png   (plein jour : lumière naturelle, ciel clair ou blanc d’automne — le jeu y passe : ch7 Samedi 11h20, ch7 Samedi 11h50)
+  villa-bureau.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      villa-bureau-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 22h25)
+  villa-cuisine.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      villa-cuisine-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 20h57)
+  villa-etage.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      villa-etage-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 22h25, ch3 Samedi soir 22h47)
+  villa-piscine.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      villa-piscine-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 20h57, ch3 Samedi soir 21h41, ch3 Samedi soir 23h25)
+  villa-salon.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      villa-salon-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 20h35, ch3 Samedi soir 21h19, ch3 Samedi soir 22h03)
+  villa-terrasse.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      villa-terrasse-nuit.png   (la nuit : fenêtres noires ou ciel nuit, lumière des lampes et des réverbères — le jeu y passe : ch3 Samedi soir 20h57, ch3 Samedi soir 22h03, ch3 Samedi soir 22h47)
+  voiture-matin.png → l’image actuelle sert pour : jour. À créer, MÊME CADRAGE (les personnages et les zones restent au même endroit) :
+      voiture-matin-aube.png   (le petit matin : lumière froide et basse, ciel bleu-gris qui s’éclaircit, lampes encore allumées — le jeu y passe : ch1 Lundi 7h45)

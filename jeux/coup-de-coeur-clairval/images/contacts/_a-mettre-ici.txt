@@ -1,0 +1,20 @@
+Photos de profil du téléphone (15 images), PNG ou JPG, carré 512 × 512.
+Le visage au centre avec de la marge : la photo s’affiche dans un rond.
+Chaque photo est décrite dans le document « Illustrations à faire — Clairval », section « Les photos de profil du téléphone ».
+Tant qu’une photo manque, le jeu montre le portrait « sourire » du personnage.
+
+  ines.png        (Inès)
+  leon.png        (Léon)
+  dantes.png      (Dantès)
+  milo.png        (Milo)
+  zephyr.png      (Zéphyr)
+  firmin.png      (Firmin)
+  clemence.png    (Clémence)
+  gabriel.png     (Gabriel)
+  sacha.png       (Sacha)
+  kevin.png       (Kevin)
+  napoleon.png    (Napoléon, le robot de Milo)
+  noam.png        (Noam, plus tard)
+  gwendoline.png  (Gwendoline, plus tard)
+  maman.png       (Maman, plus tard)
+  papa.png        (Papa, plus tard)
