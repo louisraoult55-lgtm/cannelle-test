@@ -1,0 +1,10 @@
+Gabriel Mercier — tenue « gabriel-bal » (ch. 6)
+Gabriel en costume sombre bien coupé, chemise blanche, sans pull. neutre.png : un loup noir sur les yeux, raide ; triste.png : sans le loup, qu’il tient à la main, les yeux de quelqu’un qui n’a pas dormi.
+Même visage, même cadrage et même échelle que les portraits du dossier « gabriel ».
+
+Images à mettre dans ce dossier (2), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  triste.png   (triste)
+
+Le jeu l’affiche : ch. 6, la soirée, à partir de son entrée au bras de Gwendoline.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « gabriel »).

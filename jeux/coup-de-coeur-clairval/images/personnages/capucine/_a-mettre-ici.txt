@@ -1,0 +1,9 @@
+Capucine Roux (terminale, théâtre — nouvelle au ch. 4)
+peau claire, cheveux noirs au carré court très droit, uniforme sombre, cravate rouge, une boucle d’oreille, souvent un texte à la main
+
+Images à mettre dans ce dossier (3), WebP sur fond transparent, en buste :
+  neutre.webp   (neutre)
+  sourire-en-coin.webp   (sourire en coin)
+  sourire.webp   (sourire)
+
+Une émotion absente utilise neutre.webp ; si neutre.webp manque aussi, le jeu garde son dessin.

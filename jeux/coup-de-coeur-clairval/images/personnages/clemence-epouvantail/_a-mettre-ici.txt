@@ -1,0 +1,10 @@
+Clémence Aubry — tenue « clemence-epouvantail » (ch. 6)
+Clémence en épouvantail : chapeau de paille, chemise à carreaux, de la paille qui dépasse des manches et du col.
+Même visage, même cadrage et même échelle que les portraits du dossier « clemence ».
+
+Images à mettre dans ce dossier (2), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+
+Le jeu l’affiche : ch. 6, Halloween.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « clemence »).

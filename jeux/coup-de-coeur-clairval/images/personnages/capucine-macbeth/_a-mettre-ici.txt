@@ -1,0 +1,10 @@
+Capucine Roux — tenue « capucine-macbeth » (ch. 6)
+Capucine en Lady Macbeth : longue robe noire à col montant, mains peintes en rouge levées à hauteur du buste (sinon on ne les voit pas) ; carré noir très droit.
+Même visage, même cadrage et même échelle que les portraits du dossier « capucine ».
+
+Images à mettre dans ce dossier (2), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire-en-coin.png   (sourire en coin)
+
+Le jeu l’affiche : ch. 6, Halloween.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « capucine »).

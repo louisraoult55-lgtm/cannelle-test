@@ -1,0 +1,596 @@
+Galerie du téléphone : 107 images. Format portrait 3:4 (768 × 1024 au moins), comme une photo prise avec un téléphone, PNG, JPG ou WEBP, nommées exactement comme ci-dessous, à mettre dans ce dossier (images/galerie/).
+Elles s'affichent dans l'app Photos du téléphone : vignettes carrées rangées par jour (« Lun. 6 oct. »…), puis en grand dans la visionneuse. L'album « Pellicule » contient les photos de l'héroïne, l'album « Reçues » celles qu'on lui envoie (la capture de Kevin est ici ; les autres photos reçues sont dans images/photos/). Pas de cadre, pas de légende, pas d'interface de téléphone autour : le jeu les ajoute.
+Tant qu'une image manque, le jeu dessine une vignette (un dégradé de couleur, un emoji, la légende, et « Selfie », « Photo ratée » ou « Capture d'écran »). Rien ne casse.
+
+Style : le même que les illustrations du jeu (même trait, mêmes visages, mêmes couleurs), mais avec l'allure d'une vraie photo de lycéenne prise au téléphone : cadrage un peu approximatif, lumière du moment (néons du lycée, soleil d'octobre, pluie, lampe de chevet), parfois un peu de flou ou de grain. Les « photos ratées-drôles » sont ratées exprès : trop près, floues, de travers, le sujet minuscule au fond.
+L'héroïne : d'après son apparence de référence (même visage que dans les illustrations du jeu). Sur les selfies, elle apparaît normalement, de face, visage compris, bras tendu (on peut voir son épaule ou son bras qui tient le téléphone). Les descriptions disent « l'héroïne (son apparence de référence) » et ne donnent jamais la couleur de ses cheveux ni de ses yeux : ce sont celles de son apparence de référence. Sa tenue : le joueur la choisit chaque soir ; sauf mention contraire, dessine sa tenue du premier jour (veste bleu marine, cravate rose).
+Tailles des personnages : voir le document des illustrations (images/illustrations/_a-mettre-ici.txt et le document « Illustrations à faire ») ; les grands restent grands (Noam, Firmin), les petits restent petits (Lina, Clémence), à la même échelle que dans les illustrations.
+Tenues des autres personnages ce jour-là : voir images/personnages/_a-mettre-ici.txt (tenues de soirée, d'Halloween, de sport, du marché…). Par défaut : Inès, rousse, queue-de-cheval et frange, yeux verts, gilet rose sur chemise blanche (et son béret noir à partir du chapitre 6) ; Clémence, carré châtain, une petite fleur dans les cheveux ; Kevin, rouquin bouclé, sweat noir, casque de gamer autour du cou ; Milo, cheveux noirs bouclés, sweat bleu ; Firmin, grand sweat vert olive ; Dantès, blouson de cuir marron trop grand ; Zéphyr, cheveux argentés en queue basse, blazer bordeaux et cravate dorée ; Léon, sweat gris à capuche ; Sacha, mèche turquoise.
+Ce sont des lycéens : rien d'intime ni de suggestif, pas de maillot de bain, pas de baiser.
+Variantes : quand une photo dépend d'un choix (le costume d'Halloween, le pull jaune, la une du journal, le garçon du soir…), il y a un fichier par variante ; le jeu prend la bonne.
+Le chat (à partir du chapitre 9) : un chaton gris, un œil qui regarde un peu à côté ; le joueur choisit son nom (Plâtre par défaut), la légende reprend ce nom.
+
+
+======================================================================
+CHAPITRE 1 · lundi 6 octobre
+======================================================================
+
+ch1-facade-voiture.png — PHOTO · chapitre 1, lundi 6 octobre, vers 7 h 50
+    Ce qu'on voit : Le lycée Clairval vu à travers le pare-brise de la voiture des parents, un matin d’octobre vers 7 h 50 : la façade, le portail ouvert, des lycéens qui entrent avec leurs sacs. Lumière froide du matin, un peu de reflet sur la vitre, le rétroviseur intérieur en haut du cadre. Personne de reconnaissable.
+    Légende dans le jeu : « Clairval, depuis la voiture. Premier matin. »
+    Quand elle apparaît : Dès que la scène d’arrivée du premier matin est jouée.
+
+ch1-photomaton-merou.png — PHOTO RATÉE-DRÔLE · chapitre 1, lundi 6 octobre, vers 8 h 05
+    Ce qu'on voit : Une bande de photos d’identité tout juste sortie du photomaton du hall, tenue entre deux doigts devant l’objectif. Sur les photos : l’héroïne (son apparence de référence), qui fait une grimace de mérou surpris (joues gonflées, yeux ronds, bouche en O), dans sa tenue du premier jour (veste bleu marine, cravate rose). Fond du photomaton gris-bleu, flash très blanc.
+    Légende dans le jeu : « Ma photo d’identité. Un mérou très étonné. Elle ira dans mon dossier. »
+    Quand elle apparaît : Si elle a choisi « Grimace de mérou surpris » au photomaton, une fois la photo d’identité faite.
+
+ch1-tableau-allu.png — PHOTO · chapitre 1, lundi 6 octobre, vers 9 h 20
+    Ce qu'on voit : Le tableau vert de la salle B12 photographié de biais depuis une table du milieu : en grandes lettres penchées à la craie, « Hier, je suis allu au marché. », et au-dessus « Le passé simple ». Un bout de l’épaule de M. Pichon (veste marron) qui sort du cadre à gauche. Lumière de classe, un peu floue.
+    Légende dans le jeu : « « Hier, je suis allu au marché. » M. Pichon en fait une par semaine. La classe parie. »
+    Quand elle apparaît : Après le cours de français du lundi matin.
+
+ch1-plaque-hall.png — PHOTO · chapitre 1, lundi 6 octobre, vers 10 h
+    Ce qu'on voit : La plaque de bronze terni vissée au mur du hall, en gros plan, juste au-dessus du banc en bois : « Lycée Clairval, fondé en 1926 par Augustine Clair. Ce que je vous laisse est sous vos yeux. » Un reflet de la lumière du hall sur le bronze ; en bas du cadre, le dossier du banc (et, si on veut, un bout du sweat vert olive de Firmin, assis dessus).
+    Légende dans le jeu : « « Ce que je vous laisse est sous vos yeux. » Jolie phrase. »
+    Quand elle apparaît : Si elle a regardé la plaque de bronze du hall (lundi).
+
+ch1-selfie-ines-cour.png — SELFIE · chapitre 1, lundi 6 octobre, vers 10 h 15
+    Ce qu'on voit : Selfie dans la cour, à la récré de 10 h, sous un ciel d’octobre clair. Au premier plan, l’héroïne (son apparence de référence), dans sa tenue du premier jour (veste bleu marine, cravate rose), un sourire un peu timide de premier jour. Collée à elle, Inès (rousse, queue-de-cheval et frange, yeux verts, gilet rose sur chemise blanche), qui parle encore au moment du clic (bouche ouverte, un doigt levé), son classeur à onglets de couleur serré contre elle. Derrière, la cour, des lycéens flous.
+    Légende dans le jeu : « Première récré, avec Inès. Elle parle plus vite que l’appareil photo. »
+    Quand elle apparaît : Après la rencontre d’Inès dans la cour, si elles sont un peu amies (amitié d’Inès à 10 ou plus).
+
+ch1-robot-napoleon.png — PHOTO · chapitre 1, lundi 6 octobre, vers 14 h 30
+    Ce qu'on voit : La salle de robotique en début d’après-midi : sur l’établi, un bras mécanique fait de pièces de récupération, un feutre noir scotché au bout de la pince, des vis et un paquet de gâteaux secs ouvert à côté. Les mains de Milo (peau mate, manches de sweat bleu retroussées) resserrent une vis. Au fond, une petite enceinte et une banderole défraîchie au mur. Lumière jaune de lampe d’établi.
+    Légende dans le jeu : « Le robot de Milo. Il tremble, il tape, et depuis dix minutes il s’appelle Napoléon. »
+    Quand elle apparaît : Après la première visite à la salle de robotique (lundi).
+
+ch1-monsieur-lapin.png — PHOTO · chapitre 1, lundi 6 octobre, vers 22 h
+    Ce qu'on voit : Monsieur Lapin, un vieux lapin en peluche un peu râpé, une oreille plus courte que l’autre, assis sur l’oreiller d’un lit pas encore tout à fait installé, le soir. Lumière chaude de la lampe de chevet ; au fond, des cartons de déménagement scotchés.
+    Légende dans le jeu : « Monsieur Lapin, sur l’oreiller. Il a survécu au déménagement. »
+    Quand elle apparaît : Lundi soir, si elle a posé Monsieur Lapin sur l’oreiller en ouvrant le carton « CHAMBRE ».
+
+ch1-chambre-cartons.png — PHOTO · chapitre 1, lundi 6 octobre, vers 22 h
+    Ce qu'on voit : Sa nouvelle chambre le premier soir : un lit fait à moitié, une pile de cartons de déménagement marqués au feutre (« CHAMBRE », « DIVERS »), une guirlande lumineuse roulée en boule sur le bureau. Lumière de lampe de chevet, fenêtre noire.
+    Légende dans le jeu : « Ma nouvelle chambre. Des cartons, et encore des cartons. »
+    Quand elle apparaît : Lundi soir, après le dîner, si Monsieur Lapin n’est pas sur l’oreiller.
+
+
+======================================================================
+CHAPITRE 2 · mardi 7 octobre
+======================================================================
+
+ch2-rose-casier.png — PHOTO · chapitre 2, mardi 7 octobre, vers 8 h 05
+    Ce qu'on voit : Le casier 113 ouvert, dans le couloir des casiers de couleur : sur l’étagère, une rose rouge à longue tige et un petit papier plié (« À la seconde où tu as passé la porte. », écriture appliquée). Lumière de néon du matin. Un bout de la main de l’héroïne qui tient la porte.
+    Légende dans le jeu : « Une rose rouge dans mon casier, le 113. Il était fermé à clé. »
+    Quand elle apparaît : Mardi matin, après la découverte de la rose avec Inès.
+
+ch2-selfie-sport.png — SELFIE · chapitre 2, mardi 7 octobre, vers 11 h 55
+    Ce qu'on voit : Selfie au gymnase à la fin du cours de sport : l’héroïne (son apparence de référence), essoufflée, joues rouges, mèches collées au front, en t-shirt et pantalon de sport. Derrière, le terrain, un filet de volley, et M. Saïdi (t-shirt vert, sifflet au cou) de dos qui ramasse les ballons.
+    Légende dans le jeu : « Fin du sport. Trois tours de terrain, un volley, et moi. »
+    Quand elle apparaît : Mardi, après le cours de sport de M. Saïdi, si elle n’a pas fait courir Firmin.
+
+ch2-selfie-sport-firmin.png — SELFIE · chapitre 2, mardi 7 octobre, vers 11 h 55
+    Ce qu'on voit : Selfie au gymnase à la fin du cours de sport : l’héroïne (son apparence de référence), essoufflée, en t-shirt et pantalon de sport, fait un signe de victoire. Derrière elle, Firmin (grand et rond, cheveux blond foncé en bataille, grand sweat vert olive, l’air endormi) en tenue de sport, rouge brique, plié en deux, les mains sur les genoux, qui lève quand même un pouce. M. Saïdi, au fond, écrit sur sa planchette.
+    Légende dans le jeu : « Fin du sport. Firmin a couru. Il fallait une preuve. »
+    Quand elle apparaît : Mardi, après le cours de sport, si elle a fait courir Firmin (« Juste jusqu’au panier »).
+
+ch2-zola-robotique.png — PHOTO RATÉE-DRÔLE · chapitre 2, mardi 7 octobre, vers 13 h 40
+    Ce qu'on voit : Zola, le pigeon gris de M. Pichon, photographié beaucoup trop près : son œil orange et son air de dédain prennent la moitié de l’image, net ; derrière lui, flou, l’établi de la salle de robotique et Napoléon qui dessine sur une feuille.
+    Légende dans le jeu : « Zola, le pigeon de M. Pichon, en salle de robotique. Trop près. Il me juge. »
+    Quand elle apparaît : Mardi, si elle a retrouvé Zola dans la salle de robotique (quête « Zola s’est envolé »).
+
+ch2-dos-photo-1926.png — PHOTO · chapitre 2, mardi 7 octobre, vers 14 h 30
+    Ce qu'on voit : Le dos d’une vieille photographie de 1926 (papier jauni, coins cornés), posé sur une table : une ligne de chiffres et de lettres écrite au crayon, très pâle, et le tampon à moitié effacé d’un studio photo. Les doigts de Bastien tiennent le coin.
+    Légende dans le jeu : « Le dos de la photo de 1926. Des chiffres au crayon. Bastien dit que c’est un message. »
+    Quand elle apparaît : Mardi, quand Bastien lui a montré le code au dos de la photo de 1926 (quête « Le dos de la photo »).
+
+ch2-kevin-presentoir.png — PHOTO RATÉE-DRÔLE · chapitre 2, mardi 7 octobre, vers 15 h 30
+    Ce qu'on voit : Au Bazar, l’après-midi : Kevin (rouquin bouclé, taches de rousseur, sweat noir, casque de gamer autour du cou), endormi debout, appuyé contre le présentoir à chips, la tête penchée, la bouche entrouverte. Photo un peu de travers, prise en cachette. Le comptoir et Gérard (vendeur moustachu) flous derrière.
+    Légende dans le jeu : « Au Bazar, Kevin dort debout contre le présentoir à chips. »
+    Quand elle apparaît : Mardi, après le goûter au Bazar (si elle connaît le prénom de Kevin).
+
+ch2-bazar-chat-genoux.png — SELFIE · chapitre 2, mardi 7 octobre, vers 15 h 45
+    Ce qu'on voit : Selfie au Bazar, assise : sur les genoux de l’héroïne (son apparence de référence) (sa tenue du jour (par défaut, la tenue du premier jour : veste bleu marine, cravate rose)), un gros chat roux endormi, roulé en boule. Elle fait une tête « je n’ose plus bouger ». Autour, flous : Inès (rousse, queue-de-cheval et frange, yeux verts, gilet rose sur chemise blanche) qui colle des gommettes dans son classeur, Milo (peau mate, cheveux noirs bouclés, sweat bleu) assis sur une caisse de jus de fruits, quatre chocolats chauds sur le comptoir.
+    Légende dans le jeu : « Le chat de Gérard s’est endormi sur mes genoux. Je n’ose plus bouger. »
+    Quand elle apparaît : Mardi, après le goûter au Bazar.
+
+ch2-baleine-casier.png — PHOTO · chapitre 2, mardi 7 octobre, vers 16 h 30
+    Ce qu'on voit : La porte du casier 113 avec une petite baleine bleue peinte dessus, encore brillante de peinture fraîche, dans le couloir des casiers de couleur. Pas de signature.
+    Légende dans le jeu : « Sacha a peint une baleine sur mon casier. Pour une chaussette. »
+    Quand elle apparaît : Mardi, après avoir rendu sa chaussette à Sacha (il peint une baleine sur son casier).
+
+
+======================================================================
+CHAPITRE 3 · du mercredi 8 au dimanche 12 octobre
+======================================================================
+
+ch3-selfie-cantine.png — SELFIE · chapitre 3, mercredi 8 octobre, vers 12 h 30
+    Ce qu'on voit : Selfie à la cantine, mercredi midi, plateaux sur la table, pluie sur les vitres derrière. l’héroïne (son apparence de référence) (sa tenue du jour (par défaut, la tenue du premier jour : veste bleu marine, cravate rose)) au premier plan ; autour d’elle Inès (rousse, queue-de-cheval et frange, yeux verts, gilet rose sur chemise blanche), son classeur ouvert à côté du plateau, Clémence (carré châtain, yeux verts, une petite fleur dans les cheveux, gilet crème) en face, et Kevin (rouquin bouclé, taches de rousseur, sweat noir, casque de gamer autour du cou) qui mange d’une main en regardant son téléphone. Tout le monde ne regarde pas l’objectif.
+    Légende dans le jeu : « Mercredi, la cantine. Notre table s’est agrandie toute seule. »
+    Quand elle apparaît : Mercredi 8, après le déjeuner, si elle connaît Clémence et Kevin et qu’Inès est son amie.
+
+ch3-kevin-yeux-ouverts.png — PHOTO RATÉE-DRÔLE · chapitre 3, mercredi 8 octobre, vers 15 h 10
+    Ce qu'on voit : En histoire-géo, mercredi après-midi : Kevin (rouquin bouclé, taches de rousseur, sweat noir, casque de gamer autour du cou) assis bien droit, les yeux grands ouverts, complètement endormi, le menton dans la main. Pluie sur les vitres. Au fond, M. Ferrand regarde le parking par la fenêtre.
+    Légende dans le jeu : « Histoire-géo. Kevin dort les yeux ouverts. Il s’entraîne depuis la sixième. »
+    Quand elle apparaît : Mercredi 8, après les cours de l’après-midi.
+
+ch3-pluie-gymnase.png — PHOTO · chapitre 3, jeudi 9 octobre, vers 10 h 05
+    Ce qu'on voit : Une grande fenêtre du gymnase, jeudi matin, couverte de gouttes de pluie ; dehors, la cour grise et noyée. Dans le reflet, flou, le terrain et les élèves en tenue de sport qui s’échauffent pour le relais.
+    Légende dans le jeu : « Jeudi. Il pleut, alors sport au gymnase. Ça sent le caoutchouc chaud. »
+    Quand elle apparaît : Jeudi 9, après le relais en sport (il pleut, le cours est replié au gymnase).
+
+ch3-stand-lacombe.png — PHOTO · chapitre 3, samedi 11 octobre, vers 9 h 30
+    Ce qu'on voit : Samedi matin au marché : le stand de pommes de Mme Lacombe, des cagettes de reinettes bien alignées, de petites étiquettes écrites à la main. Au fond, Dantès au stand (sweat gris, pas de blouson, cheveux pas coiffés, un crayon derrière l’oreille, mains grises de poussière) porte une cagette sans regarder l’objectif.
+    Légende dans le jeu : « Samedi, le marché. Le stand de Mme Lacombe et ses reinettes. »
+    Quand elle apparaît : Samedi 11, après la scène du stand de Mme Lacombe au marché.
+
+ch3-canard-rate.png — PHOTO RATÉE-DRÔLE · chapitre 3, samedi 11 octobre, vers 10 h 15
+    Ce qu'on voit : Photo floue et penchée : l’étang du parc, un canard qui rate son atterrissage dans une grande gerbe d’eau. Au bord du cadre, un bout de banc et la manche grise de Léon. Lumière de samedi matin.
+    Légende dans le jeu : « Le canard qui rate son atterrissage. Flou. Léon a ri. »
+    Quand elle apparaît : Samedi 11, si elle a vu le canard rater son atterrissage avec Léon, au parc.
+
+ch3-robe-friperie.png — PHOTO · chapitre 3, samedi 11 octobre, vers 10 h 40
+    Ce qu'on voit : À la friperie, samedi matin : Zéphyr (cheveux argentés en queue basse, blazer bordeaux, cravate dorée, écharpe de soie bordeaux, bague dorée) tient sur un cintre, à bout de bras, comme un trophée, une robe noire à paillettes. Portants de vêtements, lumière dorée de boutique, un miroir piqué.
+    Légende dans le jeu : « La friperie. La robe à paillettes que Zéphyr a choisie pour moi. (+ « Sept euros. Achetée. » ou « Je l’ai laissée sur le cintre. ») »
+    Quand elle apparaît : Samedi 11, si Zéphyr lui a choisi la robe à paillettes à la friperie (légende différente si elle l’a achetée).
+
+ch3-echiquier-tilleuls.png — PHOTO · chapitre 3, samedi 11 octobre, vers 11 h
+    Ce qu'on voit : Une table du café des Tilleuls vue d’en haut : un échiquier en bois en pleine partie, deux chocolats chauds, la main de Milo (peau mate, manche de sweat bleu) qui hésite au-dessus d’une pièce. Lumière de samedi matin à travers la vitrine.
+    Légende dans le jeu : « Café des Tilleuls, la table du grand-père de Milo. (ou : « Café des Tilleuls. J’ai battu Milo. Preuve. ») »
+    Quand elle apparaît : Samedi 11, après la partie d’échecs avec Milo au café des Tilleuls (légende différente si elle a gagné).
+
+ch3-page-47.png — PHOTO · chapitre 3, samedi 11 octobre, vers 11 h 30
+    Ce qu'on voit : Gros plan sur une page de registre ancien, à la médiathèque : la page quarante-sept du registre des retenues de 1987, colonnes à l’encre, et une ligne à l’encre bleue qui prend tout l’écran : « Réfléchissait à l’horizontale. ». Le doigt de l’héroïne en bas du cadre.
+    Légende dans le jeu : « Page 47 du registre des retenues, 1987. « Réfléchissait à l’horizontale. » Pour Firmin. »
+    Quand elle apparaît : Samedi 11, si elle a photographié la page 47 pour Firmin (quête « La page quarante-sept »).
+
+ch3-napoleon-panne.png — PHOTO · chapitre 3, samedi 11 octobre, vers 21 h 15
+    Ce qu'on voit : Samedi soir chez Milo, dans sa chambre : Napoléon, le robot de Milo (un petit robot de pièces de récupération, monté sur roues, avec un bras articulé à pince), posé sur le bureau, le capot du ventre ouvert, des fils qui dépassent ; les mains de Milo avec un tournevis ; le rond de lumière d’une lampe tenue hors champ. Des feuilles en anglais punaisées au mur, un peu floues.
+    Légende dans le jeu : « Napoléon en panne, le ventre ouvert, sur le bureau de Milo. (ou : « … C’est moi qui tenais la lampe. ») »
+    Quand elle apparaît : Samedi 11, soirée chez Milo, après la panne de Napoléon (légende différente si c’est elle qui a tenu la lampe).
+
+ch3-maquette-jardins.png — PHOTO · chapitre 3, samedi 11 octobre, vers 21 h 40
+    Ce qu'on voit : Dans le bureau sombre de M. Delaunay : une grande maquette sous une cloche de plexiglas, de petits immeubles blancs, des allées, des arbres en mousse, des voitures miniatures, une fontaine, des bancs minuscules, et au centre un grand arbre au tronc tordu. Plaque dorée « LES JARDINS DE CLAIRVAL », et sur le bord « Livraison prévue : septembre 2028 ». Un reflet de flash sur le plexiglas.
+    Légende dans le jeu : « « Les Jardins de Clairval ». Livraison prévue : septembre 2028. Un grand arbre au milieu. »
+    Quand elle apparaît : Samedi 11, soirée à la villa, si elle a photographié la maquette.
+
+
+======================================================================
+CHAPITRE 4 · lundi 13 octobre
+======================================================================
+
+ch4-banc-vide.png — PHOTO · chapitre 4, lundi 13 octobre, vers 7 h 55
+    Ce qu'on voit : Le hall du lycée lundi matin, très tôt : le banc en bois vide sous la plaque de bronze, personne dessus. Le carrelage, l’accueil au fond, la lumière pâle. Le hall a l’air immense.
+    Légende dans le jeu : « Lundi. Le banc de Firmin, vide. Le hall a l’air trop grand. »
+    Quand elle apparaît : Lundi 13, après la matinée (si son téléphone n’est pas confisqué depuis samedi).
+
+ch4-lavande-casier.png — PHOTO · chapitre 4, lundi 13 octobre, vers 8 h
+    Ce qu'on voit : L’intérieur du casier 113 : des livres empilés, et posé dessus un petit bouquet de lavande séchée, noué d’une ficelle. Lumière du couloir.
+    Légende dans le jeu : « La lavande de M. Bernard, au fond du casier 113. Il sent l’été. »
+    Quand elle apparaît : Lundi 13 au matin, si elle a glissé la lavande de M. Bernard dans son casier (téléphone non confisqué).
+
+ch4-zephyr-saumon.png — PHOTO RATÉE-DRÔLE · chapitre 4, lundi 13 octobre, vers 10 h 05
+    Ce qu'on voit : Zéphyr enrhumé, en buste : son blazer, bordeaux d’habitude, a séché rose saumon et il est un peu trop court aux poignets ; écharpe de soie bordeaux enroulée haut, nez rouge, un mouchoir à la main, cheveux argentés en queue basse, cravate dorée. Il prend quand même la pose, très digne.
+    Légende dans le jeu : « Le blazer de Zéphyr a séché. Il est rose saumon, maintenant. »
+    Quand elle apparaît : Lundi 13, s’il a sauté dans la piscine samedi (téléphone non confisqué).
+
+ch4-photocopie-1926.png — PHOTO · chapitre 4, lundi 13 octobre, vers 13 h 10
+    Ce qu'on voit : Une photocopie un peu grise posée dans un classeur ouvert marqué « 1974 — Affaire du banc » : une vieille photo de 1926 où Augustine Clair, en robe sombre, est assise sur le banc du hall, sous la plaque toute neuve.
+    Légende dans le jeu : « Classeur « 1974 — Affaire du banc ». Augustine Clair, en 1926, assise sur le banc, sous la plaque toute neuve. »
+    Quand elle apparaît : Lundi 13, si elle a trouvé la photo de 1926 dans le classeur de l’armoire du conseil (téléphone non confisqué).
+
+ch4-une-banc.png — PHOTO · chapitre 4, lundi 13 octobre, vers 17 h 15
+    Ce qu'on voit : La maquette de la une du journal du lycée, punaisée au mur de la salle du journal : une grande photo du banc vide du hall, et en titre la phrase de la plaque « Ce que je vous laisse est sous vos yeux ».
+    Légende dans le jeu : « La une du journal du lycée : le banc vide, et la phrase de la plaque. »
+    Quand elle apparaît : Lundi 13, club journal, si la une choisie est le banc vide.
+
+ch4-une-telephones.png — PHOTO · chapitre 4, lundi 13 octobre, vers 17 h 15
+    Ce qu'on voit : La maquette de la une du journal du lycée, punaisée au mur : une photo de dizaines de téléphones levés, vus de dos, et un titre en gros caractères.
+    Légende dans le jeu : « La une du journal du lycée : les téléphones levés. »
+    Quand elle apparaît : Lundi 13, club journal, si la une choisie est « les téléphones levés ».
+
+ch4-une-foret.png — PHOTO · chapitre 4, lundi 13 octobre, vers 17 h 15
+    Ce qu'on voit : La maquette de la une du journal du lycée, punaisée au mur : une grande peinture de forêt signée Sacha, et rien sur la vidéo de Firmin.
+    Légende dans le jeu : « La une du journal du lycée : la forêt de Sacha. »
+    Quand elle apparaît : Lundi 13, club journal, si la une choisie est la forêt de Sacha.
+
+ch4-charte-hall.png — PHOTO · chapitre 4, lundi 13 octobre, vers 17 h 20
+    Ce qu'on voit : Une feuille A3 scotchée sur le tableau d’affichage du hall, avec des signatures en dessous : « Charte : on ne filme personne sans son accord. »
+    Légende dans le jeu : « « On ne filme personne sans son accord. » La charte est affichée dans le hall. »
+    Quand elle apparaît : Lundi 13, après le conseil, si la charte a été adoptée (téléphone non confisqué).
+
+ch4-napoleon-drapeau.png — PHOTO · chapitre 4, lundi 13 octobre, vers 17 h 30
+    Ce qu'on voit : Salle de robotique, fin d’après-midi : Napoléon, le robot de Milo (un petit robot de pièces de récupération, monté sur roues, avec un bras articulé à pince) arrêté pile à côté d’un petit drapeau planté au bout d’un parcours tracé au scotch sur le sol. Milo, accroupi, les bras levés, flou de joie.
+    Légende dans le jeu : « Napoléon a atteint le drapeau. Premier vrai soir de club. »
+    Quand elle apparaît : Lundi 13, club de robotique, si Napoléon a atteint le drapeau (téléphone non confisqué).
+
+ch4-soir-marches.png — PHOTO · chapitre 4, lundi 13 octobre, vers 18 h 45
+    Ce qu'on voit : Les marches du lycée au crépuscule, ciel orange et violet ; assis sur une marche, de dos ou de trois quarts, Léon (sweat gris, capuche relevée). Rien d’autre : un moment calme.
+    Légende dans le jeu : « Les marches du lycée, au crépuscule. »
+    Quand elle apparaît : Lundi 13, fin de journée avec Léon (téléphone non confisqué, pas de rivale).
+
+ch4-soir-moto.png — PHOTO · chapitre 4, lundi 13 octobre, vers 18 h 45
+    Ce qu'on voit : Le parking du lycée au crépuscule : une vieille moto sur sa béquille, couverte de poussière ; Dantès (cheveux noirs plaqués, cicatrice, blouson de cuir marron trop grand sur un t-shirt noir, chaîne au cou) assis dessus, de profil, les mains sur le guidon, sans casque, moteur éteint.
+    Légende dans le jeu : « La moto qui ne va nulle part. »
+    Quand elle apparaît : Lundi 13, fin de journée avec Dantès (téléphone non confisqué, pas de rivale).
+
+ch4-soir-robotique.png — PHOTO · chapitre 4, lundi 13 octobre, vers 18 h 45
+    Ce qu'on voit : La salle de robotique le soir, lampes d’établi allumées : Napoléon, le robot de Milo (un petit robot de pièces de récupération, monté sur roues, avec un bras articulé à pince) arrêté devant une main ouverte posée à plat sur l’établi (la main de l’héroïne). Milo, flou au fond, sourit.
+    Légende dans le jeu : « La salle de robotique, le soir. Napoléon s’arrête devant ma main. »
+    Quand elle apparaît : Lundi 13, fin de journée avec Milo (téléphone non confisqué, pas de rivale).
+
+ch4-soir-canal.png — PHOTO · chapitre 4, lundi 13 octobre, vers 18 h 45
+    Ce qu'on voit : Le long du canal à la nuit tombante : l’eau sombre, les réverbères qui s’allument ; un peu devant, Zéphyr (cheveux argentés en queue basse, blazer bordeaux, cravate dorée, écharpe de soie bordeaux, bague dorée), de dos, qui marche sur le bord comme sur une scène.
+    Légende dans le jeu : « Le long du canal, à la nuit tombante. »
+    Quand elle apparaît : Lundi 13, fin de journée avec Zéphyr (téléphone non confisqué, pas de rivale).
+
+ch4-soir-banc.png — PHOTO · chapitre 4, lundi 13 octobre, vers 18 h 45
+    Ce qu'on voit : Le hall vide le soir, une seule lumière : sur le banc sous la plaque, Firmin (grand et rond, cheveux blond foncé en bataille, grand sweat vert olive, l’air endormi), assis, les mains dans les poches du sweat, qui attend.
+    Légende dans le jeu : « Le banc, sous la plaque. Le hall est vide. »
+    Quand elle apparaît : Lundi 13, fin de journée avec Firmin (téléphone non confisqué, pas de rivale).
+
+
+======================================================================
+CHAPITRE 5 · jeudi 16 octobre (et la nuit)
+======================================================================
+
+ch5-affiche-ca.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 8 h
+    Ce qu'on voit : Une affiche scotchée sur la porte de la salle polyvalente, au fond du hall : « Conseil d’administration — 17 h 15 — Accès réservé ». Écrite proprement, scotch bien droit.
+    Légende dans le jeu : « Dans le hall : « Conseil d’administration — 17 h 15 — Accès réservé ». »
+    Quand elle apparaît : Jeudi 16, après la matinée.
+
+ch5-tp-oignon.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 10 h 40
+    Ce qu'on voit : Photo prise à travers l’oculaire d’un microscope : un rond de lumière où l’on voit des cellules d’oignon colorées à l’iode (rectangles jaune-brun bien rangés, un noyau sombre dans chaque cellule). Le bord noir de l’oculaire tout autour.
+    Légende dans le jeu : « Une cellule d’oignon, à l’iode, à travers l’oculaire. (ou : « … Le noyau s’appelle Racine (merci, Zéphyr). ») »
+    Quand elle apparaît : Jeudi 16, après le TP de SVT (légende différente si Zéphyr a baptisé le noyau « Racine »).
+
+ch5-selfie-tp-ines.png — SELFIE · chapitre 5, jeudi 16 octobre, vers 10 h 50
+    Ce qu'on voit : Selfie en TP de SVT, salle 104, paillasses noires et robinets qui gouttent : l’héroïne (son apparence de référence) (sa tenue du jour (par défaut, la tenue du premier jour : veste bleu marine, cravate rose)) devant le microscope ; à côté d’elle, Inès (rousse, queue-de-cheval et frange, yeux verts, gilet rose sur chemise blanche), qui parle au moment du clic. Un oignon coupé, une lame et une lamelle sur la paillasse.
+    Légende dans le jeu : « TP de SVT, salle 104. Inès a parlé pendant tout le TP. »
+    Quand elle apparaît : Jeudi 16, après le TP de SVT, si elle a fait le TP avec Inès et qu’elles sont amies.
+
+ch5-selfie-tp-clemence.png — SELFIE · chapitre 5, jeudi 16 octobre, vers 10 h 50
+    Ce qu'on voit : Selfie en TP de SVT, salle 104, paillasses noires : l’héroïne (son apparence de référence) (sa tenue du jour (par défaut, la tenue du premier jour : veste bleu marine, cravate rose)) devant le microscope ; à côté d’elle, Clémence (carré châtain, yeux verts, une petite fleur dans les cheveux, gilet crème), penchée sur son carnet, en train de dessiner l’oignon. Un oignon coupé, une lame et une lamelle sur la paillasse.
+    Légende dans le jeu : « TP de SVT, salle 104. Clémence a dessiné l’oignon. »
+    Quand elle apparaît : Jeudi 16, après le TP de SVT, si elle a fait le TP avec Clémence et qu’elles sont amies.
+
+ch5-clemence-canard.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 12 h 30
+    Ce qu'on voit : À la cantine : Clémence (carré châtain, yeux verts, une petite fleur dans les cheveux, gilet crème) pose très sérieusement, le manteau enlevé, dans un pull jaune moutarde avec un canard tricoté en relief sur le ventre (bec orange). Inès (rousse, queue-de-cheval et frange, yeux verts, gilet rose sur chemise blanche) s’est glissée dans le cadre et sourit. Le canard, lui, a l’air surpris.
+    Légende dans le jeu : « Le pull canard de Clémence, pour sa grand-mère. Inès s’est mise dans le cadre. »
+    Quand elle apparaît : Jeudi 16, à midi, si elle a pris la photo de Clémence pour sa grand-mère.
+
+ch5-cdi-1931.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 12 h 50
+    Ce qu'on voit : Au CDI : un vieux livre de 1976 ouvert sur une page cornée ; une phrase soulignée au crayon très léger : « Il restera dans les murs de mon école. » Augustine Clair, 1931 ; une note en marge : « légende ». Lumière de lampe de bureau.
+    Légende dans le jeu : « « Il restera dans les murs de mon école. » Augustine Clair, 1931. Une note dit : légende. »
+    Quand elle apparaît : Jeudi 16, après le midi au CDI avec Léon.
+
+ch5-soir-cdi.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 18 h 05
+    Ce qu'on voit : Le CDI le soir, une lampe sur deux allumée, les rayonnages dans la pénombre ; à une table, Léon (sweat gris, capuche relevée), de profil, un livre ouvert.
+    Légende dans le jeu : « Le CDI, une lampe sur deux. »
+    Quand elle apparaît : Jeudi 16, fin d’après-midi avec Léon (pas de rivale).
+
+ch5-soir-marche-couvert.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 18 h 05
+    Ce qu'on voit : Le marché couvert le jeudi soir : guirlandes d’ampoules, le stand de pommes de Mme Lacombe, des cagettes empilées ; Dantès (sweat gris, crayon derrière l’oreille) range des cagettes, de dos.
+    Légende dans le jeu : « Le marché couvert, le jeudi soir. »
+    Quand elle apparaît : Jeudi 16, fin d’après-midi avec Dantès (pas de rivale).
+
+ch5-soir-balancoires.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 18 h 05
+    Ce qu'on voit : Les balançoires du parc en fin d’après-midi : Lina (10 ans, la petite sœur de Milo) en plein élan, les pieds en l’air ; Milo (peau mate, cheveux noirs bouclés, sweat bleu) pousse la balançoire en riant.
+    Légende dans le jeu : « Les balançoires du parc, avec Lina. »
+    Quand elle apparaît : Jeudi 16, fin d’après-midi avec Milo (pas de rivale).
+
+ch5-soir-chocolat.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 18 h 05
+    Ce qu'on voit : Une table de café en fin d’après-midi : deux chocolats chauds, une cuillère, et en face, la main de Zéphyr (cheveux argentés en queue basse, blazer bordeaux, cravate dorée, écharpe de soie bordeaux, bague dorée) avec sa bague dorée posée sur la table ; dehors, la lumière baisse.
+    Légende dans le jeu : « Un chocolat, pendant l’éclipse. »
+    Quand elle apparaît : Jeudi 16, fin d’après-midi avec Zéphyr (pas de rivale).
+
+ch5-soir-kiosque.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 18 h 05
+    Ce qu'on voit : Le kiosque du parc en fin d’après-midi, l’hiver qui approche : arbres nus, banc en fer ; Firmin (grand et rond, cheveux blond foncé en bataille, grand sweat vert olive, l’air endormi) assis sous le kiosque, les mains dans les manches.
+    Légende dans le jeu : « Le kiosque du parc, l’hiver. »
+    Quand elle apparaît : Jeudi 16, fin d’après-midi avec Firmin (pas de rivale).
+
+ch5-baleine-nuit.png — PHOTO · chapitre 5, jeudi 16 octobre, vers 23 h 40
+    Ce qu'on voit : La nuit, derrière la piscine municipale : une grande baleine peinte sur le mur, encore fraîche, écrasée par le flash du téléphone (couleurs trop blanches au centre, noir autour). Sacha, au bord du cadre, se retourne vers l’objectif, la mèche turquoise dans la lumière, un pinceau à la main.
+    Légende dans le jeu : « La baleine, la nuit. Le flash est parti. « Garde-la pour toi. » »
+    Quand elle apparaît : Jeudi 16, la nuit de la fresque, si elle a photographié la baleine.
+
+ch5-camionnette-floue.png — PHOTO RATÉE-DRÔLE · chapitre 5, vendredi 17 octobre, vers 0 h 10
+    Ce qu'on voit : Photo de nuit très floue, sans flash : une camionnette blanche devant la grille ouverte du lycée, et une fenêtre avec un rond de lumière (une lampe torche). On ne lit rien.
+    Légende dans le jeu : « Une camionnette blanche, une grille ouverte, un rond de lumière. Flou. Mais c’est là. »
+    Quand elle apparaît : Dans la nuit du jeudi 16 au vendredi 17, si elle a photographié la camionnette.
+
+
+======================================================================
+CHAPITRE 6 · vendredi 17 octobre, Halloween
+======================================================================
+
+ch6-zephyr-vampire.png — PHOTO · chapitre 6, vendredi 17 octobre, vers 10 h
+    Ce qu'on voit : Zéphyr en comte vampire, à la récré du matin d’Halloween : cape noire doublée de satin rouge, col relevé, chemise blanche, cheveux argentés attachés bas, sans les fausses canines. Il prend une pose de théâtre, une main sur le cœur.
+    Légende dans le jeu : « Le comte Zéphyr, cape doublée de rouge. Il a pris la pose avant que je demande. »
+    Quand elle apparaît : Vendredi 17, après la matinée (si son téléphone n’est pas confisqué).
+
+ch6-kevin-pnj.png — PHOTO RATÉE-DRÔLE · chapitre 6, vendredi 17 octobre, vers 10 h 05
+    Ce qu'on voit : Kevin (rouquin bouclé, taches de rousseur, sweat noir, casque de gamer autour du cou), déguisé « en PNJ » : un carton suspendu à une ficelle sur la poitrine, avec « PNJ » écrit au feutre. Il ne bouge pas, il attend qu’on lui parle, comme dans un jeu vidéo.
+    Légende dans le jeu : « Kevin, déguisé en PNJ. Le costume, c’est un carton. »
+    Quand elle apparaît : Vendredi 17, après la matinée (téléphone non confisqué).
+
+ch6-classe-en-rang.png — PHOTO · chapitre 6, vendredi 17 octobre, vers 10 h 30
+    Ce qu'on voit : La classe en costumes d’Halloween, rangée sur trois rangs pour la photo de classe, vue de côté, un peu en retrait du photographe du Studio Brémond (on voit son trépied et son dos). Citrouille, vampire, épouvantail, savant fou, PNJ… Tout le monde s’apprête à sourire.
+    Légende dans le jeu : « La classe en rang pour la photo d’Halloween, juste avant le clic du Studio Brémond. »
+    Quand elle apparaît : Vendredi 17, après la photo de classe (téléphone non confisqué).
+
+ch6-homme-tube.png — PHOTO · chapitre 6, vendredi 17 octobre, vers 11 h 20
+    Ce qu'on voit : Photo prise à travers une vitre, devant la mairie : un homme en costume, aux dents très blanches, un grand tube à plans sous le bras ; sur l’étiquette du tube, lisible : « JDC — phase 1 ».
+    Légende dans le jeu : « Devant la mairie, un homme aux dents très blanches. Sur son tube : « JDC — phase 1 ». »
+    Quand elle apparaît : Vendredi 17, pendant l’heure de trou, si elle l’a photographié.
+
+ch6-selfie-ines-fantome.png — SELFIE · chapitre 6, vendredi 17 octobre, vers 18 h
+    Ce qu'on voit : Selfie dans les coulisses du foyer, soir d’Halloween : l’héroïne (son apparence de référence) en fantôme (un drap blanc avec deux trous pour les yeux, le visage caché) et Inès en citrouille (costume rond et orange, béret noir posé de travers, maquillage orange sur les joues, queue-de-cheval rousse), joue contre drap. Guirlandes orange au fond.
+    Légende dans le jeu : « Une citrouille et un fantôme. Halloween au foyer. »
+    Quand elle apparaît : Vendredi 17, à partir des coulisses, si elle est en fantôme, que son téléphone n’est pas confisqué et qu’Inès est son amie.
+
+ch6-selfie-ines-sorciere.png — SELFIE · chapitre 6, vendredi 17 octobre, vers 18 h
+    Ce qu'on voit : Selfie dans les coulisses du foyer : l’héroïne (son apparence de référence) en sorcière (cape violette, chapeau pointu un peu cabossé), qui fait son rire de sorcière ; à côté, Inès en citrouille (costume rond et orange, béret noir de travers, maquillage orange sur les joues).
+    Légende dans le jeu : « Une citrouille et une sorcière. Halloween au foyer. »
+    Quand elle apparaît : Vendredi 17, à partir des coulisses, si elle est en sorcière (téléphone non confisqué, Inès amie).
+
+ch6-selfie-ines-chat.png — SELFIE · chapitre 6, vendredi 17 octobre, vers 18 h
+    Ce qu'on voit : Selfie dans les coulisses du foyer : l’héroïne (son apparence de référence) en chat noir (pull noir à col roulé, oreilles en feutre, moustaches au crayon), qui fait une patte de chat ; à côté, Inès en citrouille (costume rond et orange, béret noir de travers, maquillage orange sur les joues).
+    Légende dans le jeu : « Une citrouille et un chat noir. Halloween au foyer. »
+    Quand elle apparaît : Vendredi 17, à partir des coulisses, si elle est en chat noir (téléphone non confisqué, Inès amie).
+
+ch6-selfie-ines-homard.png — SELFIE · chapitre 6, vendredi 17 octobre, vers 18 h
+    Ce qu'on voit : Selfie dans les coulisses du foyer : l’héroïne (son apparence de référence) en homard (costume rouge vif, pinces en mousse), qui lève une pince ; à côté, Inès en citrouille (costume rond et orange, béret noir de travers, maquillage orange sur les joues), morte de rire.
+    Légende dans le jeu : « Une citrouille et un homard. Halloween au foyer. »
+    Quand elle apparaît : Vendredi 17, à partir des coulisses, si elle est en homard (téléphone non confisqué, Inès amie).
+
+ch6-selfie-ines-cornes.png — SELFIE · chapitre 6, vendredi 17 octobre, vers 18 h
+    Ce qu'on voit : Selfie dans les coulisses du foyer : l’héroïne (son apparence de référence) (sa tenue du jour (par défaut, la tenue du premier jour : veste bleu marine, cravate rose)) avec des cornes rouges sur la tête (prêtées par Inès) ; à côté, Inès en citrouille (costume rond et orange, béret noir de travers, maquillage orange sur les joues).
+    Légende dans le jeu : « Une citrouille et des cornes rouges. Halloween au foyer. »
+    Quand elle apparaît : Vendredi 17, à partir des coulisses, si elle porte les cornes rouges d’Inès (téléphone non confisqué, Inès amie).
+
+ch6-selfie-ines-masque.png — SELFIE · chapitre 6, vendredi 17 octobre, vers 18 h
+    Ce qu'on voit : Selfie dans les coulisses du foyer : l’héroïne (son apparence de référence) (sa tenue du jour (par défaut, la tenue du premier jour : veste bleu marine, cravate rose)) avec le masque blanc sans visage de Clémence (un oiseau, juste un bec et deux yeux) relevé sur le front, pour qu’on voie son visage ; à côté, Inès en citrouille (costume rond et orange, béret noir de travers, maquillage orange sur les joues).
+    Légende dans le jeu : « Une citrouille et un oiseau sans visage. Halloween au foyer. »
+    Quand elle apparaît : Vendredi 17, à partir des coulisses, si elle porte le masque de Clémence (téléphone non confisqué, Inès amie).
+
+ch6-camionnette-plaque.png — PHOTO · chapitre 6, vendredi 17 octobre, vers 19 h 45
+    Ce qu'on voit : Photo sombre prise à travers une grille, le soir : derrière le gymnase, une camionnette, un mur ; en zoomant, on lit les deux premières lettres d’une plaque d’immatriculation, le reste est flou.
+    Légende dans le jeu : « Derrière le gymnase, à travers la grille : une camionnette, et deux lettres de plaque. »
+    Quand elle apparaît : Vendredi 17, le soir, si elle a photographié la camionnette derrière le gymnase.
+
+ch6-rose-pardon.png — PHOTO · chapitre 6, vendredi 17 octobre, vers 21 h 30
+    Ce qu'on voit : Le casier 113 ouvert le soir : une troisième rose rouge, achetée cette fois (un bout d’étiquette de fleuriste sur la tige), et un mot plié : « Pardon. »
+    Légende dans le jeu : « La troisième rose. Un mot : « Pardon. » »
+    Quand elle apparaît : Vendredi 17, après le casier du soir (téléphone non confisqué).
+
+
+======================================================================
+CHAPITRE 7 · les vacances, du samedi 18 octobre au dimanche 2 novembre
+======================================================================
+
+ch7-polaroid-papa.png — PHOTO · chapitre 7, samedi 18 octobre, vers 10 h
+    Ce qu'on voit : Sur le parquet du salon, un carton « DIVERS 2 » ouvert : des câbles, une raquette sans cordes, et au milieu un appareil photo instantané gris et carré, avec une boîte de films encore sous plastique. Lumière de samedi matin.
+    Légende dans le jeu : « Le Polaroid de Papa. Dix films. Il va falloir choisir. »
+    Quand elle apparaît : Samedi 18, si elle a ouvert le carton « DIVERS 2 ».
+
+ch7-sables-mamie.png — PHOTO · chapitre 7, samedi 18 octobre, vers 11 h 30
+    Ce qu'on voit : Une boîte en fer ouverte pleine de sablés à la cannelle, un peu moches, et à côté un petit carnet à spirale taché de beurre, ouvert à la page quatre : « Recettes de Mamie », écriture penchée.
+    Légende dans le jeu : « Les sablés de Mamie, page quatre. Moches. Parfaits. »
+    Quand elle apparaît : Samedi 18, si elle a ouvert le carton « CUISINE 3 » et fait les sablés avec Maman.
+
+ch7-etiquettes-lacombe.png — PHOTO · chapitre 7, samedi 18 octobre, vers 9 h 30
+    Ce qu'on voit : Au marché, des petites ardoises et étiquettes en carton plantées dans des cagettes de pommes, écrites à la main au feutre (« Reinettes », « Golden », des prix), d’une écriture appliquée.
+    Légende dans le jeu : « Au marché, les étiquettes de Mme Lacombe. C’est moi qui les ai écrites. »
+    Quand elle apparaît : Pendant les vacances, si elle a écrit les étiquettes de Mme Lacombe au marché.
+
+ch7-lapin-deux-yeux.png — PHOTO · chapitre 7, samedi 18 octobre, vers 22 h
+    Ce qu'on voit : Monsieur Lapin assis sur le lit, le soir : une oreille plus courte que l’autre, et ses deux yeux, dont un bouton noir tout neuf recousu au point de croix, qui lui donne l’air un peu étonné.
+    Légende dans le jeu : « Monsieur Lapin a retrouvé son œil. Il a l’air un peu étonné. »
+    Quand elle apparaît : Samedi 18 au soir, si elle a retrouvé l’œil de Monsieur Lapin dans le carton « CHAMBRE 2 ».
+
+ch7-gare-montargis.png — PHOTO · chapitre 7, pendant les vacances
+    Ce qu'on voit : Le quai de la gare : un train régional qui démarre, ses fenêtres floues ; au bord du quai, Zéphyr (cheveux argentés en queue basse, blazer bordeaux, cravate dorée, écharpe de soie bordeaux, bague dorée), de dos, qui le regarde partir.
+    Légende dans le jeu : « La gare. Le train de Montargis s’en va. Zéphyr le regarde partir. »
+    Quand elle apparaît : Pendant les vacances, si elle a regardé le train de Montargis partir avec Zéphyr.
+
+ch7-canal-balade.png — PHOTO · chapitre 7, pendant les vacances
+    Ce qu'on voit : Le canal en automne, au hasard d’une promenade : l’eau verte, des feuilles jaunes qui flottent, une péniche amarrée, un pont au loin. Ciel pâle.
+    Légende dans le jeu : « Une sortie au hasard, jusqu’au canal. L’eau, les péniches, le ciel d’automne. »
+    Quand elle apparaît : Pendant les vacances, si elle est sortie au hasard jusqu’au canal.
+
+ch7-note-castaing.png — PHOTO · chapitre 7, mardi 28 octobre, vers 16 h
+    Ce qu'on voit : Une feuille posée sur un bureau dans un appartement : une note dactylographiée signée « M. Castaing », un chiffre (la valeur du terrain) entouré au stylo. Photo nette, prise vite, sans flash.
+    Légende dans le jeu : « Une note signée « M. Castaing ». La valeur du terrain, entourée. »
+    Quand elle apparaît : Pendant les vacances, chez Zéphyr, si elle a photographié la note.
+
+ch7-lasagnes-chu.png — PHOTO · chapitre 7, mercredi 29 octobre, vers 11 h 25
+    Ce qu'on voit : Dans le bus, une boîte de lasagnes enveloppée dans un torchon posée sur ses genoux, et la fiche horaire imprimée par Papa ; par la vitre, la ville floue.
+    Légende dans le jeu : « Les lasagnes de la garde de Maman, sur mes genoux, dans le bus. »
+    Quand elle apparaît : Mercredi 29, en allant porter à déjeuner à Maman au CHU.
+
+ch7-bus-cour.png — PHOTO · chapitre 7, mercredi 29 octobre, vers 11 h 40
+    Ce qu'on voit : À travers la vitre un peu sale du bus : la cour de Clairval, vide pendant les vacances, une camionnette au scotch gris garée dedans, et un homme qui mesure le mur du gymnase à hauteur de visage.
+    Légende dans le jeu : « La cour de Clairval, à travers la vitre du bus. Une camionnette. Un homme mesure le mur. »
+    Quand elle apparaît : Mercredi 29, si elle a pris la photo depuis le bus.
+
+ch7-selfie-gouter.png — SELFIE · chapitre 7, jeudi 30 octobre, vers 16 h 15
+    Ce qu'on voit : Selfie au fond du café des Tilleuls, jeudi après-midi : trois tables poussées l’une contre l’autre, des crêpes, des cartes du Menteur. l’héroïne (son apparence de référence) (sa tenue du jour (par défaut, la tenue du premier jour : veste bleu marine, cravate rose)) au premier plan ; autour, Inès (rousse, queue-de-cheval et frange, yeux verts, gilet rose sur chemise blanche, son béret noir), Clémence (carré châtain, yeux verts, une petite fleur dans les cheveux, gilet crème), Kevin (rouquin bouclé, taches de rousseur, sweat noir, casque de gamer autour du cou), Milo (peau mate, cheveux noirs bouclés, sweat bleu) (un sac à dos sous la table), Firmin (grand et rond, cheveux blond foncé en bataille, grand sweat vert olive, l’air endormi) au bout de la table, et Dantès (blouson de cuir) resté debout derrière une chaise. Tout le monde parle en même temps.
+    Légende dans le jeu : « Le goûter d’Inès, au café des Tilleuls. Tout le monde est venu. »
+    Quand elle apparaît : Jeudi 30, après le goûter d’Inès au café des Tilleuls (Inès amie).
+
+ch7-pluie-vitre.png — PHOTO · chapitre 7, vendredi 31 octobre, vers 18 h 20
+    Ce qu'on voit : La fenêtre de sa chambre vendredi soir : la pluie qui coule sur la vitre, et derrière, flou, la branche du vieux tilleul du jardin et les lumières de la rue.
+    Légende dans le jeu : « Vendredi soir. La pluie sur la vitre de ma chambre. »
+    Quand elle apparaît : Vendredi 31, après la soirée sous la pluie.
+
+ch7-lapin-pls.png — PHOTO RATÉE-DRÔLE · chapitre 7, dimanche 2 novembre, vers 16 h
+    Ce qu'on voit : Sur le tapis du salon, Monsieur Lapin couché en position latérale de sécurité, très sérieusement, une patte sous la tête ; à côté, les genoux de Maman et une feuille « Brevet signé Maman ».
+    Légende dans le jeu : « Leçon de secourisme de Maman. Monsieur Lapin, en position latérale de sécurité. »
+    Quand elle apparaît : Dimanche 2 novembre, après la leçon de secourisme de Maman.
+
+ch7-studio-bremond.png — CAPTURE D’ÉCRAN · chapitre 7, pendant les vacances · album « Reçues »
+    Ce qu'on voit : Capture d’écran de téléphone, envoyée par Kevin : le site du Studio Brémond, une page « Lycée Clairval — photos de classe » avec une liste d’années : 1926, 1927, 1928… puis directement 1951 ; une mention « en cours de numérisation ». Barre d’état de téléphone en haut.
+    Légende dans le jeu : « Capture de Kevin : le site du Studio Brémond. Clairval s’arrête en 1928 et reprend en 1951. »
+    Quand elle apparaît : Pendant les vacances, quand elle a demandé une capture à Kevin (album « Reçues »).
+
+
+======================================================================
+CHAPITRE 8 · lundi 3 et mardi 4 novembre
+======================================================================
+
+ch8-hall-sans-banc.png — PHOTO · chapitre 8, lundi 3 novembre, vers 7 h 50
+    Ce qu'on voit : Le hall le lundi de la rentrée : des barrières de chantier, des bâches, et sous la plaque de bronze, au mur, une marque plus claire là où était le banc. Le banc a disparu.
+    Légende dans le jeu : « La rentrée. Le hall sans le banc. Des barrières partout. »
+    Quand elle apparaît : Lundi 3 novembre, après la matinée.
+
+ch8-tirage-classe.png — PHOTO · chapitre 8, lundi 3 novembre, vers 10 h
+    Ce qu'on voit : Le tirage papier de la photo de classe d’Halloween, tenu en main : la classe en costumes sur trois rangs, et Kevin qui a les yeux fermés. Le logo du Studio Brémond en bas.
+    Légende dans le jeu : « Le tirage de la photo d’Halloween, que Gabriel vient de distribuer. »
+    Quand elle apparaît : Lundi 3 novembre, quand Gabriel a distribué les tirages.
+
+ch8-selfie-kevin.png — SELFIE · chapitre 8, lundi 3 novembre, vers 10 h 10
+    Ce qu'on voit : Selfie contre les casiers : l’héroïne (son apparence de référence) (sa tenue du jour (par défaut, la tenue du premier jour : veste bleu marine, cravate rose)) sourit ; collé à elle, Kevin (rouquin bouclé, taches de rousseur, sweat noir, casque de gamer autour du cou), très droit, le menton levé, les yeux grands ouverts, l’air terrifié.
+    Légende dans le jeu : « Kevin, les yeux ouverts. Grands ouverts. Il a l’air terrifié. »
+    Quand elle apparaît : Lundi 3 novembre, à la récré, si elle a proposé à Kevin d’en refaire une, les yeux ouverts.
+
+ch8-trou-b12.png — PHOTO · chapitre 8, lundi 3 novembre, vers 11 h
+    Ce qu'on voit : Un mur de la salle B12 peint en crème, percé d’un trou rond et net ; à côté, un numéro écrit au marqueur (« B12-1 »). Poussière de plâtre au pied du mur.
+    Légende dans le jeu : « Un trou net dans un mur de 1926. À côté, au marqueur : un numéro. »
+    Quand elle apparaît : Lundi 3 novembre, quand la quête des trous numérotés commence.
+
+ch8-banc-bache.png — PHOTO · chapitre 8, lundi 3 novembre, vers 14 h 20
+    Ce qu'on voit : Le local sous l’escalier, éclairé par une ampoule nue : le banc en bois du hall, une bâche repliée dessus, une croix à la craie au-dessus sur le mur. Floue sur les bords, nette au milieu.
+    Légende dans le jeu : « Le banc de Firmin, sous une bâche, dans le local sous l’escalier. Pour lui. »
+    Quand elle apparaît : Lundi 3 novembre, si elle a trouvé le banc et l’a photographié pour Firmin.
+
+ch8-concours-victoire.png — PHOTO · chapitre 8, lundi 3 novembre, vers 16 h
+    Ce qu'on voit : Le gymnase pendant le concours régional de robotique : Napoléon, le robot de Milo (un petit robot de pièces de récupération, monté sur roues, avec un bras articulé à pince) au milieu du terrain, une médaille ou un ruban accroché au bras ; derrière, Milo en chemise et cravate (le nœud trop serré), les bras levés, et l’équipe qui crie.
+    Légende dans le jeu : « Concours régional. Clairval a gagné. Napoléon fait semblant de rien. »
+    Quand elle apparaît : Lundi 3 novembre, après le concours, si Clairval a gagné.
+
+ch8-concours-napoleon.png — PHOTO · chapitre 8, lundi 3 novembre, vers 16 h
+    Ce qu'on voit : Le gymnase pendant le concours régional de robotique : Napoléon, le robot de Milo (un petit robot de pièces de récupération, monté sur roues, avec un bras articulé à pince) sur la ligne de départ du parcours, des balles colorées sur le sol, et Milo en chemise et cravate, accroupi, concentré.
+    Légende dans le jeu : « Concours régional de robotique. Napoléon, sur la ligne de départ. »
+    Quand elle apparaît : Lundi 3 novembre, après le concours, si Clairval n’a pas gagné.
+
+ch8-soir-pont-canal.png — PHOTO · chapitre 8, lundi 3 novembre, vers 17 h 10
+    Ce qu'on voit : Le pont du canal au dernier soleil, l’eau dorée ; accoudé au parapet, Léon (sweat gris, capuche relevée), de profil, qui ferme les yeux face au soleil.
+    Légende dans le jeu : « Le pont du canal, le dernier soleil. »
+    Quand elle apparaît : Lundi 3 novembre, fin de journée avec Léon (pas de rivale).
+
+ch8-soir-bache-rouge.png — PHOTO · chapitre 8, lundi 3 novembre, vers 17 h 10
+    Ce qu'on voit : Le marché qui ferme : la bâche rouge du stand de Mme Lacombe, des cagettes vides empilées ; Dantès (blouson de cuir) de dos, qui plie la bâche.
+    Légende dans le jeu : « La bâche rouge du stand, le marché qui ferme. »
+    Quand elle apparaît : Lundi 3 novembre, fin de journée avec Dantès (pas de rivale).
+
+ch8-soir-gymnase-vide.png — PHOTO · chapitre 8, lundi 3 novembre, vers 17 h 10
+    Ce qu'on voit : Le gymnase vide après le concours, une seule rangée de lumières : Napoléon, le robot de Milo (un petit robot de pièces de récupération, monté sur roues, avec un bras articulé à pince) tout seul au milieu du parquet ; Milo assis par terre à côté, en chemise, la cravate défaite.
+    Légende dans le jeu : « Le gymnase vide, Napoléon au milieu. »
+    Quand elle apparaît : Lundi 3 novembre, fin de journée avec Milo (pas de rivale).
+
+ch8-soir-scene-vide.png — PHOTO · chapitre 8, lundi 3 novembre, vers 17 h 10
+    Ce qu'on voit : La scène vide du foyer, rideau rouge à moitié ouvert, une seule lumière ; au bord de la scène, Zéphyr en costume trois pièces, nœud papillon à moitié défait, de profil.
+    Légende dans le jeu : « La scène vide du foyer. »
+    Quand elle apparaît : Lundi 3 novembre, fin de journée avec Zéphyr (pas de rivale).
+
+ch8-soir-bandes-bleues.png — PHOTO · chapitre 8, lundi 3 novembre, vers 17 h 10
+    Ce qu'on voit : La salle de boxe municipale : des mains enroulées de bandes de boxe bleues posées sur un sac de frappe ; derrière, flou, Firmin (grand et rond, cheveux blond foncé en bataille, grand sweat vert olive, l’air endormi) en tenue de sport, les joues rouges.
+    Légende dans le jeu : « La salle de boxe. Les bandes bleues. »
+    Quand elle apparaît : Lundi 3 novembre, fin de journée avec Firmin (pas de rivale).
+
+ch8-blocus-draps.png — PHOTO · chapitre 8, mardi 4 novembre, vers 7 h 05
+    Ce qu'on voit : Mardi 7 h : le portail du lycée fermé, des draps blancs peints de slogans accrochés aux grilles, des lycéens en manteau assis devant, il fait encore presque nuit.
+    Légende dans le jeu : « Mardi, sept heures. Le portail, les draps peints. Premier blocus. »
+    Quand elle apparaît : Mardi 4 novembre, après le premier blocus du portail (fil Révolte).
+
+
+======================================================================
+CHAPITRE 9 · mercredi 12 novembre
+======================================================================
+
+ch9-pluie-barrieres.png — PHOTO · chapitre 9, mercredi 12 novembre, vers 7 h 55
+    Ce qu'on voit : La cour du lycée sous une grosse pluie, le matin : les barrières de chantier, les bâches qui claquent, des flaques ; un parapluie qui traverse.
+    Légende dans le jeu : « Mercredi 12. Il pleut sur la cour et sur les barrières du chantier. »
+    Quand elle apparaît : Mercredi 12 novembre, après la matinée.
+
+ch9-pinceaux-bocal.png — PHOTO · chapitre 9, mercredi 12 novembre, vers 12 h 40
+    Ce qu'on voit : Un bocal en verre neuf rempli de pinceaux propres, de toutes les tailles, posé sur une table ; un peu de poussière de plâtre sur le bord.
+    Légende dans le jeu : « Les pinceaux de Sacha, sauvés du chantier, dans un bocal neuf. »
+    Quand elle apparaît : Mercredi 12 novembre, après avoir rendu ses pinceaux à Sacha.
+
+ch9-chaton-trou.png — PHOTO · chapitre 9, mercredi 12 novembre, vers 15 h 30
+    Ce qu'on voit : Dans les mains de l’héroïne, un tout petit chaton gris couvert de poussière blanche de plâtre, un œil qui regarde un peu à côté, une oreille pliée ; derrière, flou, un trou dans un mur de chantier.
+    Légende dans le jeu : « Un chaton gris, couvert de poussière blanche, sorti d’un trou du chantier. »
+    Quand elle apparaît : Mercredi 12 novembre, après avoir sorti le chaton du trou du chantier.
+
+ch9-chaton-escalier.png — PHOTO RATÉE-DRÔLE · chapitre 9, mercredi 12 novembre, vers 21 h
+    Ce qu'on voit : Photo floue en contre-plongée : le chaton gris qui monte l’escalier de la maison, en plein saut d’une marche, la queue en l’air.
+    Légende dans le jeu : « <nom du chat> monte l’escalier. Il saute chaque marche comme un mur. (Flou.) »
+    Quand elle apparaît : Mercredi 12 novembre au soir, une fois le chaton à la maison et baptisé (la légende reprend son nom).
+
+ch9-chat-panier.png — PHOTO · chapitre 9, mercredi 12 novembre, vers 22 h
+    Ce qu'on voit : Le chaton gris endormi dans un panier en osier garni d’un vieux pull (le panier fait par Papa), roulé autour de son propre nez. Lumière douce du soir.
+    Légende dans le jeu : « <nom du chat> dort dans le panier de Papa, roulé autour de son nez. »
+    Quand elle apparaît : Mercredi 12 novembre au soir, après le premier moment avec le chat (la légende reprend son nom).
+
+
+======================================================================
+CHAPITRE 10 · lundi 17 et mercredi 19 novembre
+======================================================================
+
+ch10-chat-sweat.png — PHOTO · chapitre 10, lundi 17 novembre, vers 7 h
+    Ce qu'on voit : Le chat gris endormi en boule dans un sweat de l’héroïne laissé sur le lit, seul son nez dépasse. Lumière du matin.
+    Légende dans le jeu : « <nom du chat>, endormi dans mon sweat. »
+    Quand elle apparaît : Lundi 17 novembre, au réveil, si elle a le chat (la légende reprend son nom).
+
+ch10-chat-zoom.png — PHOTO RATÉE-DRÔLE · chapitre 10, lundi 17 novembre, vers 7 h 05
+    Ce qu'on voit : Gros plan absurde : le nez rose et les moustaches du chat gris, beaucoup trop près, le reste flou.
+    Légende dans le jeu : « <nom du chat>, de très, très près. C’est un nez. »
+    Quand elle apparaît : Lundi 17 novembre, au réveil, si elle a le chat.
+
+ch10-chat-loin.png — PHOTO RATÉE-DRÔLE · chapitre 10, lundi 17 novembre, vers 21 h
+    Ce qu'on voit : Une photo de la chambre en entier, le soir, presque vide : tout au fond, minuscule dans un coin, le chat gris qui attaque un lacet de basket.
+    Légende dans le jeu : « Tout au fond de la photo, <nom du chat> tue un lacet. »
+    Quand elle apparaît : Lundi 17 novembre, le soir, si elle a le chat.
+
+ch10-selfie-chat.png — SELFIE · chapitre 10, lundi 17 novembre, vers 21 h 30
+    Ce qu'on voit : Selfie dans sa chambre le soir : l’héroïne (son apparence de référence), en sweat d’intérieur, allongée sur son lit, le chat gris sur l’épaule qui regarde ailleurs ; elle sourit. Lampe de chevet, Monsieur Lapin flou au fond.
+    Légende dans le jeu : « <nom du chat> et moi. Il a tenu trois secondes. »
+    Quand elle apparaît : Lundi 17 novembre, le soir, si elle a le chat.
+
+ch10-loup.png — PHOTO · chapitre 10, mercredi 19 novembre, vers 14 h 30
+    Ce qu'on voit : La salle des loups du muséum, très sombre : une meute de cinq loups gris naturalisés dans un faux paysage de neige, et un sixième à l’écart, sur un rocher, plus maigre, la tête tournée vers les autres. Reflet de la vitre.
+    Légende dans le jeu : « Le loup du muséum, tout seul sur son rocher. »
+    Quand elle apparaît : Mercredi 19 novembre, au muséum, si elle s’est arrêtée devant le loup avec Dantès.
+
+ch10-baleine-museum.png — PHOTO · chapitre 10, mercredi 19 novembre, vers 15 h
+    Ce qu'on voit : La grande galerie du muséum : le squelette d’une baleine suspendu sous la verrière, la mâchoire immense ouverte vers le plafond ; des visiteurs tout petits en dessous.
+    Légende dans le jeu : « La grande galerie du muséum. La baleine, os par os. »
+    Quand elle apparaît : Mercredi 19 novembre, après la scène du muséum.
+
+ch10-pull-jaune-seule.png — PHOTO · chapitre 10, mercredi 19 novembre, vers 15 h 20
+    Ce qu'on voit : Au muséum, sous la mâchoire de la baleine : l’héroïne (son apparence de référence), dans un énorme pull jaune vif (le pull de Papa, de 1992) qui lui arrive à mi-cuisses, les manches qui pendent au bout des mains ; elle se tient très droite au premier rang d’une classe imaginaire. Photo prise par Inès.
+    Légende dans le jeu : « Sous la mâchoire, dans le pull jaune de Papa. Comme lui, en 1992. »
+    Quand elle apparaît : Mercredi 19 novembre, si elle a fait la photo du pull seule, comme son père.
+
+ch10-pull-jaune-ines.png — PHOTO · chapitre 10, mercredi 19 novembre, vers 15 h 20
+    Ce qu'on voit : Au muséum, sous la mâchoire de la baleine : l’héroïne (son apparence de référence) dans le grand pull jaune de Papa, et Inès (rousse, queue-de-cheval et frange, yeux verts, gilet rose sur chemise blanche, son béret noir) qui rit si fort qu’elle est floue. Photo prise à bout de bras par Kevin.
+    Légende dans le jeu : « Sous la mâchoire, dans le pull jaune de Papa, avec Inès. Kevin a crié « respawn ». »
+    Quand elle apparaît : Mercredi 19 novembre, si elle a tiré Inès dans la photo du pull.
+
+ch10-pull-jaune-plie.png — PHOTO · chapitre 10, mercredi 19 novembre, vers 15 h 20
+    Ce qu'on voit : Au muséum : le pull jaune de Papa plié en carré bien au milieu d’un banc, juste sous la mâchoire de la baleine. Au bord du cadre, un groupe de retraités qui le photographient aussi.
+    Légende dans le jeu : « Le pull jaune de Papa, plié sous la mâchoire. Des retraités l’ont photographié aussi. »
+    Quand elle apparaît : Mercredi 19 novembre, si elle a photographié le pull seul, plié sur le banc.
+
+ch10-pull-jaune-kevin.png — PHOTO · chapitre 10, mercredi 19 novembre, vers 15 h 20
+    Ce qu'on voit : Au muséum, sous la mâchoire de la baleine : Kevin (rouquin bouclé, taches de rousseur, sweat noir, casque de gamer autour du cou) dans le grand pull jaune de Papa, très fier, les manches retroussées.
+    Légende dans le jeu : « Kevin, dans le pull jaune de Papa, sous la mâchoire. La clause est respectée. »
+    Quand elle apparaît : Mercredi 19 novembre, si elle a prêté le pull à Kevin.
+
+ch10-lycee-vide.png — PHOTO · chapitre 10, mercredi 19 novembre, vers 15 h
+    Ce qu'on voit : Le lycée presque vide un mercredi après-midi : le hall désert, les barrières de chantier, une lumière blanche de novembre.
+    Légende dans le jeu : « Mercredi après-midi. Le lycée presque vide. »
+    Quand elle apparaît : Mercredi 19 novembre, si elle est restée au lycée au lieu d’aller au muséum.

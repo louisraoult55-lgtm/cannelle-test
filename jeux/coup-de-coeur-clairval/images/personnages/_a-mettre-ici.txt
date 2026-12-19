@@ -1,0 +1,122 @@
+
+— Firmin transformé (décidé le 12 octobre, chapitres 10 à 24) —
+  firmin-dos/neutre.png   Firmin de dos ou en silhouette, capuche relevée, sac sur l'épaule (ch. 10 à 13 après un « Non » : on ne voit pas son visage)
+  firmin-bal/<émotion>.png   Firmin au bal d'hiver (ch. 14), 8 émotions : coupe courte et nette, chemise ou pull ajusté, posture droite, visage un peu affiné ; toujours grand et costaud
+  firmin-gala/<émotion>.png   Firmin au gala de boxe (ch. 24), 8 émotions : silhouette de boxeur, épaules marquées
+
+— Tenues et variantes, chapitres 1 à 10 (version 40.8) —
+28 dossiers, 118 portraits. Chaque dossier est un personnage dans une autre tenue : même visage, même cadrage et même échelle que son dossier habituel (PNG fond transparent, en buste).
+Une émotion absente utilise neutre.png du même dossier ; un dossier vide garde le portrait habituel, donc tu peux avancer petit à petit.
+Sous la pluie, la tenue passe avant mouille.png. Chaque dossier contient aussi son propre _a-mettre-ici.txt.
+
+  dantes-trempe/<émotion>.png   Dantès trempé. Cheveux noirs plaqués et collés par l’eau, gouttes sur le visage et dans le cou ; son blouson de cuir marron trop grand, mouillé et assombri, sur le t-shirt noir ; chaîne au cou. Pour le ch. 9, la grosse montre d’acier de son père visible au poignet si la main entre dans le cadre.
+      6 émotions : neutre, rire, sourire-en-coin, colere, surpris, rougit
+      Quand : ch. 1, à la cantine, après le verre d’eau vidé sur sa tête, jusqu’à la fin de la scène ; ch. 2, en cours de M. Pichon, après la gourde, jusqu’à la fin de la scène ; ch. 9, le 12 novembre, de son arrivée trempée en maths (9 h 10) jusqu’à la fin de sa soirée (sauf au garage, où il est en t-shirt). Remplace mouille.png à la grille et sur le parking du marché.
+
+  dantes-tshirt/<émotion>.png   Dantès sans son blouson : t-shirt noir uni à manches courtes, bras nus, carrure de boxeur ; chaîne au cou, phalanges écorchées. Pas de blouson de cuir sur lui (c’est le blouson de son père : le voir sans, c’est le propos de ces scènes).
+      7 émotions : neutre, sourire, rire, sourire-en-coin, colere, surpris, rougit
+      Quand : ch. 2, fin « Leçon de garde » à la salle de boxe de M. Saïdi ; ch. 3, fin de soirée avec lui (terrasse ou trottoir), dès qu’il lui a donné son blouson ; ch. 6, après l’étang (il lui a prêté son blouson) jusqu’à ce qu’il le remette, sous l’arbre.
+
+  dantes-marche/<émotion>.png   Dantès au stand de sa mère : sweat gris, pas de blouson, cheveux noirs pas coiffés (pas plaqués), un crayon derrière l’oreille, les mains grises de poussière ; chaîne au cou.
+      6 émotions : neutre, sourire, sourire-en-coin, colere, surpris, rougit
+      Quand : ch. 3, samedi matin au marché ; ch. 5, sa soirée au marché couvert (jeudi 16) ; ch. 7, le samedi des vacances au marché couvert. Pas aux ch. 6 et 8 : il y vient du lycée, en blouson.
+
+  firmin-sport/<émotion>.png   Firmin en tenue de sport, à la place du grand sweat vert olive : t-shirt uni, bas de survêtement, joues rouges d’effort, cheveux blond foncé en bataille. Les bandes de boxe bleues autour des mains si les mains entrent dans le cadre (au ch. 3, son survêtement est neuf : on voit encore les plis du magasin).
+      5 émotions : neutre, sourire, rire, surpris, rougit
+      Quand : ch. 3, samedi matin à la salle de boxe ; ch. 8, sa première séance (salle municipale) ; ch. 9, quand il court jusque chez elle ; ch. 10, le sparring, et les marches du lycée vide.
+
+  gwendoline-soiree/<émotion>.png   Gwendoline en robe de soirée argentée, à la place de sa veste framboise ; longs cheveux blonds lâchés et lissés ; maquillage du soir ; un verre à pied plein à la main (elle ne le boit pas). Elle reçoit chez elle : port de reine.
+      5 émotions : neutre, sourire-en-coin, triste, colere, surpris
+      Quand : ch. 3, samedi 11 octobre, toute la soirée à la villa des Delaunay (20 h 35 → minuit).
+
+  ines-soiree/<émotion>.png   Inès en robe rouge de soirée, à la place du gilet rose et de la chemise ; queue-de-cheval rousse et frange comme d’habitude ; un grand sac à l’épaule. La même robe que dans l’illustration ch3-amis-villa.
+      4 émotions : neutre, sourire, sourire-en-coin, triste
+      Quand : ch. 3, samedi soir, à la villa des Delaunay (quand elle y va).
+
+  zephyr-soiree/<émotion>.png   Zéphyr dans sa veste « d’ambassadeur » : une vieille veste de soirée élégante et un peu démodée (achetée quatre euros à la friperie), sur une chemise blanche, à la place du blazer bordeaux et de la cravate dorée ; écharpe en soie bordeaux, bague dorée ; cheveux argentés en queue basse. La même veste que dans l’illustration ch3-zephyr.
+      5 émotions : neutre, sourire, rire, surpris, rougit
+      Quand : ch. 3, samedi soir à la villa, tant qu’il n’a pas sauté dans la piscine.
+
+  zephyr-trempe/<émotion>.png   Zéphyr trempé dans sa veste de soirée (la même que zephyr-soiree) : cheveux argentés mouillés et collés, mèches qui gouttent, veste et chemise assombries par l’eau, gouttes sur le visage. À dessiner pudique : cheveux et vêtements mouillés, rien qui colle à la peau.
+      5 émotions : neutre, sourire, rire, surpris, rougit
+      Quand : ch. 3, à la villa, dès qu’il saute dans la piscine pour la sortir de l’eau, et jusqu’à minuit (sa danse de fin comprise).
+
+  lina-pyjama/<émotion>.png   Lina (10 ans) en pyjama licorne rose (capuche à corne et petites oreilles, ou grand motif licorne), cheveux en queue de cheval un peu défaite : elle devrait déjà être couchée.
+      4 émotions : neutre, sourire, triste, surpris
+      Quand : ch. 3, samedi soir, chez les Roussel (la soirée chez Milo).
+
+  zephyr-saumon/<émotion>.png   Zéphyr enrhumé : son blazer passé du bordeaux au rose saumon au séchage, un peu trop court aux poignets ; écharpe en soie bordeaux enroulée haut autour du cou ; nez rougi, un mouchoir à la main ; cravate dorée, cheveux argentés en queue basse.
+      5 émotions : neutre, sourire, rire, surpris, rougit
+      Quand : ch. 4, toute la journée, seulement s’il a sauté dans la piscine au ch. 3.
+
+  maman-nuit/<émotion>.png   Maman en tenue de nuit : pyjama clair et robe de chambre nouée par-dessus, carré brun un peu défait.
+      5 émotions : neutre, sourire-en-coin, triste, colere, surpris
+      Quand : ch. 5, vers minuit et demi (au pied du tilleul, puis dans la cuisine) ; ch. 6, à 22 h 25 dans la cuisine.
+
+  zephyr-vampire/<émotion>.png   Zéphyr en comte vampire : cape noire doublée de satin rouge, col relevé, sur une chemise blanche ; cheveux argentés attachés bas. Sans les fausses canines dans la bouche (il les enlève pour parler).
+      3 émotions : neutre, sourire, rire
+      Quand : ch. 6, Halloween, de la récré du matin jusqu’au slow.
+
+  zephyr-chemise/<émotion>.png   Zéphyr en chemise blanche, col ouvert, sans la cape ni les canines, sans blazer ni écharpe ; cheveux argentés attachés bas. Il a l’air beaucoup plus jeune : « un garçon de seize ans ».
+      5 émotions : neutre, sourire, rire, surpris, rougit
+      Quand : ch. 6, à partir du slow (son moment dans les coulisses, ou la scène avec Capucine) et jusqu’à la fin de la soirée (la salle de robotique à 21 h).
+
+  firmin-pyjama/<émotion>.png   Firmin en « dormeur » : veste de pyjama rayée boutonnée par-dessus le sweat vert olive, dont la capuche dépasse au col ; le bonnet de nuit à la main (pas sur la tête).
+      4 émotions : neutre, sourire, surpris, rougit
+      Quand : ch. 6, toute la journée, jusqu’au gymnase (fin à 19 h, quand commence la soirée).
+
+  milo-savant/<émotion>.png   Milo en savant fou : blouse blanche de chimie ouverte par-dessus le sweat bleu, lunettes de piscine relevées sur le front.
+      5 émotions : neutre, sourire, rire, surpris, rougit
+      Quand : ch. 6, toute la journée et toute la soirée.
+
+  gwendoline-reine/<émotion>.png   Gwendoline en reine : couronne fine, presque vraie, cheveux blonds lâchés sous la couronne, long manteau blanc fermé, « trop beau pour une cantine ».
+      3 émotions : neutre, sourire-en-coin, surpris
+      Quand : ch. 6, toute la journée et toute la soirée.
+
+  ines-citrouille/<émotion>.png   Inès en citrouille : costume rond et orange, béret noir posé de travers ; un peu de maquillage orange sur les joues ; queue-de-cheval rousse.
+      4 émotions : neutre, sourire, triste, surpris
+      Quand : ch. 6, à partir des coulisses (17 h 45) jusqu’à la fin de la soirée.
+
+  ines-beret/<émotion>.png   Inès dans sa tenue de tous les jours (gilet rose sur chemise blanche, queue-de-cheval rousse et frange, yeux verts) avec un béret noir. C’est son nouveau portrait habituel à partir d’Halloween : les 8 émotions.
+      8 émotions : neutre, sourire, rire, sourire-en-coin, triste, colere, surpris, rougit
+      Quand : ch. 6 jusqu’aux coulisses (ensuite c’est la citrouille), puis tous les chapitres 7 à 10.
+
+  gabriel-bal/<émotion>.png   Gabriel en costume sombre bien coupé, chemise blanche, sans pull. neutre.png : un loup noir sur les yeux, raide ; triste.png : sans le loup, qu’il tient à la main, les yeux de quelqu’un qui n’a pas dormi.
+      2 émotions : neutre, triste
+      Quand : ch. 6, la soirée, à partir de son entrée au bras de Gwendoline.
+
+  clemence-epouvantail/<émotion>.png   Clémence en épouvantail : chapeau de paille, chemise à carreaux, de la paille qui dépasse des manches et du col.
+      2 émotions : neutre, sourire
+      Quand : ch. 6, Halloween.
+
+  kevin-pnj/<émotion>.png   Kevin dans sa tenue habituelle (sweat noir, casque de gamer autour du cou) avec, sur la poitrine, un carton suspendu à une ficelle où il a écrit « PNJ » au feutre.
+      3 émotions : neutre, sourire, rire
+      Quand : ch. 6, Halloween.
+
+  capucine-macbeth/<émotion>.png   Capucine en Lady Macbeth : longue robe noire à col montant, mains peintes en rouge levées à hauteur du buste (sinon on ne les voit pas) ; carré noir très droit.
+      2 émotions : neutre, sourire-en-coin
+      Quand : ch. 6, Halloween.
+
+  noam-soiree/<émotion>.png   Noam en chemise noire à la place du t-shirt blanc, un simple masque noir plié à la main (pas sur le visage) ; cheveux bruns plaqués, chaîne.
+      2 émotions : neutre, sourire
+      Quand : ch. 6, la soirée d’Halloween, s’il vient.
+
+  maman-infirmiere/<émotion>.png   Maman au travail : blouse bleue d’infirmière, badge épinglé sur la poitrine, un stylo derrière l’oreille.
+      4 émotions : neutre, sourire, rire, triste
+      Quand : ch. 7, au CHU (service d’ophtalmologie), quand l’héroïne lui apporte son déjeuner.
+
+  noam-gilet/<émotion>.png   Noam en gilet rouge d’employé du supermarché sur son t-shirt blanc, badge « NOAM — Équipe du matin ».
+      3 émotions : neutre, sourire, surpris
+      Quand : ch. 7, au supermarché du boulevard (son travail du samedi matin).
+
+  milo-concours/<émotion>.png   Milo habillé pour le concours : chemise et cravate à la place du sweat bleu, le nœud un peu trop serré.
+      5 émotions : neutre, sourire, rire, surpris, rougit
+      Quand : ch. 8, le concours de robotique au gymnase, et son moment dans le gymnase vide.
+
+  zephyr-ceremonie/<émotion>.png   Zéphyr maître de cérémonie : costume trois pièces (gilet de costume sur chemise blanche, veste assortie) et nœud papillon ; cheveux argentés en queue basse. Un nœud papillon à moitié défait qui pend au col irait aussi pour sa scène du soir.
+      4 émotions : neutre, sourire, rire, rougit
+      Quand : ch. 8, au micro du concours, puis jusqu’à sa scène du soir (la scène vide du foyer, ou la répétition avec Capucine).
+
+  zephyr-ouvrier/<émotion>.png   Zéphyr déguisé en ouvrier de chantier : casque de chantier jaune posé de travers, gilet orange fluo enfilé par-dessus son blazer bordeaux ; cheveux argentés en queue basse qui dépassent du casque.
+      2 émotions : neutre, rire
+      Quand : ch. 8, fil « Double jeu », à midi au foyer, quand il essaie son déguisement pour la nuit.

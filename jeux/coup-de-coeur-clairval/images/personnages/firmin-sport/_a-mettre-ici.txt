@@ -1,0 +1,13 @@
+Firmin Vasseur — tenue « firmin-sport » (ch. 3, 8, 9, 10)
+Firmin en tenue de sport, à la place du grand sweat vert olive : t-shirt uni, bas de survêtement, joues rouges d’effort, cheveux blond foncé en bataille. Les bandes de boxe bleues autour des mains si les mains entrent dans le cadre (au ch. 3, son survêtement est neuf : on voit encore les plis du magasin).
+Même visage, même cadrage et même échelle que les portraits du dossier « firmin ».
+
+Images à mettre dans ce dossier (5), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Le jeu l’affiche : ch. 3, samedi matin à la salle de boxe ; ch. 8, sa première séance (salle municipale) ; ch. 9, quand il court jusque chez elle ; ch. 10, le sparring, et les marches du lycée vide.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « firmin »).

@@ -1,0 +1,15 @@
+Dantès Lacombe — tenue « dantes-tshirt » (ch. 2, 3, 6)
+Dantès sans son blouson : t-shirt noir uni à manches courtes, bras nus, carrure de boxeur ; chaîne au cou, phalanges écorchées. Pas de blouson de cuir sur lui (c’est le blouson de son père : le voir sans, c’est le propos de ces scènes).
+Même visage, même cadrage et même échelle que les portraits du dossier « dantes ».
+
+Images à mettre dans ce dossier (7), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire.png   (sourire)
+  rire.png   (rire (grand sourire))
+  sourire-en-coin.png   (sourire en coin)
+  colere.png   (en colère)
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Le jeu l’affiche : ch. 2, fin « Leçon de garde » à la salle de boxe de M. Saïdi ; ch. 3, fin de soirée avec lui (terrasse ou trottoir), dès qu’il lui a donné son blouson ; ch. 6, après l’étang (il lui a prêté son blouson) jusqu’à ce qu’il le remette, sous l’arbre.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « dantes »).

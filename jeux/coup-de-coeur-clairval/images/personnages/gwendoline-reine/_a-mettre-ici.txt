@@ -1,0 +1,11 @@
+Gwendoline Delaunay — tenue « gwendoline-reine » (ch. 6)
+Gwendoline en reine : couronne fine, presque vraie, cheveux blonds lâchés sous la couronne, long manteau blanc fermé, « trop beau pour une cantine ».
+Même visage, même cadrage et même échelle que les portraits du dossier « gwendoline ».
+
+Images à mettre dans ce dossier (3), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire-en-coin.png   (sourire en coin)
+  surpris.png   (surpris)
+
+Le jeu l’affiche : ch. 6, toute la journée et toute la soirée.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « gwendoline »).

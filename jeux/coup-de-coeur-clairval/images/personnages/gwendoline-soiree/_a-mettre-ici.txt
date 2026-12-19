@@ -1,0 +1,13 @@
+Gwendoline Delaunay — tenue « gwendoline-soiree » (ch. 3)
+Gwendoline en robe de soirée argentée, à la place de sa veste framboise ; longs cheveux blonds lâchés et lissés ; maquillage du soir ; un verre à pied plein à la main (elle ne le boit pas). Elle reçoit chez elle : port de reine.
+Même visage, même cadrage et même échelle que les portraits du dossier « gwendoline ».
+
+Images à mettre dans ce dossier (5), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  sourire-en-coin.png   (sourire en coin)
+  triste.png   (triste)
+  colere.png   (en colère)
+  surpris.png   (surpris)
+
+Le jeu l’affiche : ch. 3, samedi 11 octobre, toute la soirée à la villa des Delaunay (20 h 35 → minuit).
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « gwendoline »).

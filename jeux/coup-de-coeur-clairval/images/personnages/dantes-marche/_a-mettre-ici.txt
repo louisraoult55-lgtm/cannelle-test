@@ -1,0 +1,14 @@
+Dantès Lacombe — tenue « dantes-marche » (ch. 3, 5, 7)
+Dantès au stand de sa mère : sweat gris, pas de blouson, cheveux noirs pas coiffés (pas plaqués), un crayon derrière l’oreille, les mains grises de poussière ; chaîne au cou.
+Même visage, même cadrage et même échelle que les portraits du dossier « dantes ».
+
+Images à mettre dans ce dossier (6), WebP sur fond transparent, en buste :
+  neutre.webp   (neutre)
+  sourire.webp   (sourire)
+  sourire-en-coin.webp   (sourire en coin)
+  colere.webp   (en colère)
+  surpris.webp   (surpris)
+  rougit.webp   (rougit)
+
+Le jeu l’affiche : ch. 3, samedi matin au marché ; ch. 5, sa soirée au marché couvert (jeudi 16) ; ch. 7, le samedi des vacances au marché couvert. Pas aux ch. 6 et 8 : il y vient du lycée, en blouson.
+Une émotion absente utilise neutre.webp de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « dantes »).

@@ -1,0 +1,13 @@
+Clémence Aubry
+carré châtain, petite fleur dans les cheveux, yeux verts, uniforme beige
+
+Images à mettre dans ce dossier (7), PNG sur fond transparent, en buste :
+  sourire.png   (sourire)
+  neutre.png   (neutre)
+  triste.png   (triste)
+  rougit.png   (rougit)
+  surpris.png   (surpris)
+  rire.png   (rire (grand sourire))
+  colere.png   (en colère)
+
+Une émotion absente utilise neutre.png ; si neutre.png manque aussi, le jeu garde son dessin.

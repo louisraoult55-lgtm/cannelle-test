@@ -1,0 +1,14 @@
+Dantès Lacombe — tenue « dantes-trempe » (ch. 1, 2, 9)
+Dantès trempé. Cheveux noirs plaqués et collés par l’eau, gouttes sur le visage et dans le cou ; son blouson de cuir marron trop grand, mouillé et assombri, sur le t-shirt noir ; chaîne au cou. Pour le ch. 9, la grosse montre d’acier de son père visible au poignet si la main entre dans le cadre.
+Même visage, même cadrage et même échelle que les portraits du dossier « dantes ».
+
+Images à mettre dans ce dossier (6), PNG sur fond transparent, en buste :
+  neutre.png   (neutre)
+  rire.png   (rire (grand sourire))
+  sourire-en-coin.png   (sourire en coin)
+  colere.png   (en colère)
+  surpris.png   (surpris)
+  rougit.png   (rougit)
+
+Le jeu l’affiche : ch. 1, à la cantine, après le verre d’eau vidé sur sa tête, jusqu’à la fin de la scène ; ch. 2, en cours de M. Pichon, après la gourde, jusqu’à la fin de la scène ; ch. 9, le 12 novembre, de son arrivée trempée en maths (9 h 10) jusqu’à la fin de sa soirée (sauf au garage, où il est en t-shirt). Remplace mouille.png à la grille et sur le parking du marché.
+Une émotion absente utilise neutre.png de ce dossier ; si ce dossier est vide, le jeu garde le portrait habituel (dossier « dantes »).
