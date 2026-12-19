@@ -78,6 +78,8 @@
   css.textContent = `
 .nl-btn{position:fixed;left:22px;bottom:22px;z-index:860;display:flex;align-items:center;gap:9px;border:1px solid #f1d38c;border-radius:999px;padding:10px 18px 10px 12px;background:linear-gradient(135deg,#b3262e,#7c1720);color:#fff7e6;font:800 15px Nunito,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 26px rgba(80,10,15,.45)}
 .nl-btn:hover{filter:brightness(1.08)}
+body:has(#mgz-daily-btn.on) .nl-btn{bottom:94px} /* le bouton « Quiz du jour » occupe déjà le coin : le calendrier passe au-dessus */
+.nl-btn{transition:bottom .35s ease}
 .nl-btn .nl-ic{font-size:22px;line-height:1}
 .nl-btn .nl-badge{min-width:22px;height:22px;border-radius:99px;background:#f7d57a;color:#5a1a14;font-size:13px;display:grid;place-items:center;padding:0 6px}
 .nl-btn.nl-glow{animation:nlGlow 1.8s ease-in-out infinite}

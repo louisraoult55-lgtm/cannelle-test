@@ -140,16 +140,70 @@ html.cw-tel input,html.cw-tel textarea,html.cw-tel select{font-size:max(16px,1em
   }
   setInterval(surveiller, 400);
 
-  /* ================= 2. Carte : zoom jusqu'à remplir l'écran ================= */
+  /* ================= 2. Carte : zoom au doigt, vue de départ plus proche ================= */
+  // Vue de départ : la carte remplit la largeur de l'écran (on glisse pour voir le haut et le bas).
+  // Deux doigts : zoom jusqu'à 4 fois la vue d'ensemble, centré entre les doigts, et on peut glisser en même temps.
+  const ZOOM_MAX = 4, ZOOM_DEPART_MAX = 1.45;
+  const cartesLiees = new WeakSet();
+  function lierCarte(R) {
+    if (cartesLiees.has(R)) return; cartesLiees.add(R);
+    const cv = R.canvas;
+    cv.style.touchAction = 'none';
+    R.zoomLimit = ZOOM_MAX;
+    const barre = () => { try { const n = document.getElementById('site-nav'); const b = n ? n.getBoundingClientRect().bottom - cv.getBoundingClientRect().top : 0; return b > 0 && b < R.h * .4 ? b : 0; } catch (_) { return 0; } };
+    const base = () => { const s = R.getScene(); return Math.min(R.w / s.width, (R.h - barre()) / s.height); };
+    const recadrer = () => { try { R.onFocusChange?.(); } catch (_) {} };
+    R.zoomAt = (f, x = R.w / 2, y = R.h / 2) => {
+      if (!R.w || !R.h || !Number.isFinite(f) || f <= 0) return;
+      const c = R.camera, old = c.zoom, z = base();
+      c.zoom = Math.max(z, Math.min(z * ZOOM_MAX, old * f));
+      c.x = x - (x - c.x) * c.zoom / old; c.y = y - (y - c.y) * c.zoom / old;
+      R.focusGoal = null; recadrer();
+    };
+    const depart = () => {
+      if (!tel() || !R.w || !R.h) return;
+      const s = R.getScene(), z = base(), b = barre();
+      const f = Math.min(ZOOM_DEPART_MAX, (R.w / s.width) / z);
+      if (f > 1.02) R.zoomAt(f, R.w / 2, b + (R.h - b) / 2);
+    };
+    const tailleOrig = R.resize.bind(R);
+    R.resize = () => { tailleOrig(); depart(); };
+    depart();
+    // Pincer avec deux doigts
+    const doigts = new Map(); let pince = null, bloque = false;
+    const mesure = () => { const [a, b] = [...doigts.values()]; return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, d: Math.hypot(a.x - b.x, a.y - b.y) }; };
+    cv.addEventListener('pointerdown', e => {
+      if (e.pointerType !== 'touch') return;
+      doigts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (doigts.size === 2) { pince = mesure(); bloque = true; e.stopImmediatePropagation(); }
+    }, true);
+    cv.addEventListener('pointermove', e => {
+      if (!doigts.has(e.pointerId)) return;
+      doigts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (!bloque) return;
+      e.stopImmediatePropagation();
+      if (pince && doigts.size === 2) {
+        const n = mesure(), box = cv.getBoundingClientRect();
+        R.zoomAt(n.d / Math.max(1, pince.d), n.x - box.left, n.y - box.top);
+        R.camera.x += n.x - pince.x; R.camera.y += n.y - pince.y; recadrer();
+        pince = n;
+      }
+    }, true);
+    const fin = e => {
+      if (!doigts.has(e.pointerId)) return;
+      doigts.delete(e.pointerId); if (doigts.size < 2) pince = null;
+      if (bloque) { e.stopImmediatePropagation(); if (!doigts.size) bloque = false; }
+    };
+    cv.addEventListener('pointerup', fin, true); cv.addEventListener('pointercancel', fin, true);
+  }
   setInterval(() => {
     try {
       if (!tel()) return;
       const R = window.CannelleLand?.getRenderer?.(); if (!R || !R.w || !R.h || !R.canvas?.classList.contains('ld-map')) return;
-      const s = R.getScene(); if (!s?.width) return;
-      const base = Math.min(R.w / s.width, R.h / s.height), plein = Math.max(R.w / s.width, (R.h * .8) / s.height);
-      R.zoomLimit = Math.max(2, Math.min(5, plein / base));
+      if (!R.getScene()?.width) return;
+      lierCarte(R);
     } catch (_) {}
-  }, 1500);
+  }, 700);
 
   /* ================= 3. Textes : la souris devient le doigt ================= */
   const MOTS = [
