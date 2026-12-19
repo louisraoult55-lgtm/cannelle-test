@@ -35,7 +35,8 @@
 html.mb-en-jeu,html.mb-en-jeu body{overflow:hidden!important;overscroll-behavior:none}
 /* Cadre fixe : pas de rebond en haut/bas de page, pas de glissement de côté, pas de zoom en tapotant deux fois */
 html.cw-tel,html.cw-tel body{touch-action:manipulation}
-html.cw-tel{overscroll-behavior-y:none}
+html.cw-tel{overscroll-behavior:none;background:#140f0b}
+html.cw-tel body{overflow-x:clip;max-width:100vw}
 html.mb-en-jeu #site-nav{visibility:hidden}
 /* ---------- Le site se joue couché : debout, on demande de tourner le téléphone ---------- */
 .mb-tourne{display:none}
@@ -443,21 +444,12 @@ html.mb-pl-triomino #panel-triomino>.tmo-actions{grid-column:2;grid-row:4;margin
   }
   setInterval(surveillerCadres, 800);
 
-  /* ---------- Le site ne se zoome pas avec deux doigts (l'iPhone l'autorise malgré la consigne de la page) ---------- */
-  function bloquerZoom(doc) {
-    const non = e => { if (tel()) e.preventDefault(); };
-    doc.addEventListener('gesturestart', non, { passive: false });
-    doc.addEventListener('gesturechange', non, { passive: false });
-    doc.addEventListener('gestureend', non, { passive: false });
-    doc.addEventListener('touchmove', e => { if (tel() && e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
-  }
-  bloquerZoom(document);
-  const cadresSansZoom = new WeakSet();
+  /* ---------- Le cadre ne glisse jamais sur le côté (le zoom à deux doigts reste permis) ---------- */
   setInterval(() => {
     if (!tel()) return;
     for (const f of document.querySelectorAll('iframe')) {
       let d; try { d = f.contentDocument; } catch (_) { continue; }
-      if (d && d.documentElement && !cadresSansZoom.has(d)) { cadresSansZoom.add(d); bloquerZoom(d); try { d.documentElement.style.overscrollBehavior = 'none'; d.documentElement.style.touchAction = 'manipulation'; } catch (_) {} }
+      if (d && d.documentElement && !d.documentElement.dataset.mbCadre) { d.documentElement.dataset.mbCadre = '1'; try { d.documentElement.style.overscrollBehavior = 'none'; } catch (_) {} }
     }
   }, 900);
 
