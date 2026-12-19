@@ -1336,7 +1336,7 @@ window.addEventListener('keydown', e => {
   $('b-son').onclick = () => { SND.init(); SND.toggle(); }; majBoutonSon();
   // menu : paramètres, pause, carte du monde (débloquée quand on a fini le tour du monde une première fois)
   const fini = () => !!(data && data.tourFini); // la carte du monde ne s'ouvre qu'une fois le GÉNÉRIQUE passé (data.tourFini posé dans finExit, après le tour du monde complet)
-  function majMenu() { $('b-niv-1').classList.toggle('lock', !fini()); $('b-niv-2').hidden = !fini(); }
+  function majMenu() { $('b-niv-1').classList.toggle('lock', !fini()); $('b-niv-1').hidden = !fini(); $('b-niv-2').hidden = !fini(); }
   let paramFrom = null;
   function openParam(from) {
     paramFrom = from; $('p-mus').value = Math.round(vM() * 100); $('p-sfx').value = Math.round(vS() * 100); $('b-reset').textContent = 'Tout effacer'; $('b-reset').dataset.ok = '';
@@ -14940,6 +14940,38 @@ const p75Skip=skipTrans;skipTrans=function(){const T=S.trans;if(T&&(T.phase==='p
     if(!ecran.hidden){ if(['Space','Enter','KeyE','NumpadEnter'].includes(e.code)){ e.preventDefault(); e.stopImmediatePropagation(); if(!e.repeat)partir(); } else if(['ArrowUp','ArrowDown','KeyW','KeyS','KeyA','Escape','KeyP'].includes(e.code)){ e.preventDefault(); e.stopImmediatePropagation(); } return; }
     if(!vu&&!titre.hidden&&['Space','ArrowUp','KeyW'].includes(e.code)&&!(e.target&&e.target.closest&&e.target.closest('button,input'))){ e.preventDefault(); e.stopImmediatePropagation(); if(!e.repeat)montrer(); }
   },true);
+})();
+</script>
+<style id="appli-menu-zones">
+/* Menu : plus de bouton Cinématiques ; la Carte n'apparaît qu'une fois le tour du monde fini */
+#s-title #b-cinema{display:none!important}
+#s-title .tiles #b-niv-1[hidden]{display:none!important}
+#s-title .tiles:has(#b-niv-1[hidden]) #b-param-1{grid-column:1/-1;justify-self:center;width:calc(50% - 7 * var(--r55-u,1px))!important}
+</style>
+<script id="appli-zones">
+/* Téléphone : toucher la moitié gauche de l'écran = se baisser (tant qu'on garde le doigt), la moitié droite = sauter.
+   Le toucher est transmis aux vrais boutons, donc chaque niveau garde ses règles. */
+(function(){
+  var actifs={};
+  function visible(el){ if(!el||el.hidden) return false; var r=el.getBoundingClientRect(); return r.width>0&&r.height>0&&getComputedStyle(el).visibility!=='hidden'; }
+  function envoyer(btn,type,e){
+    var ev; try{ ev=new PointerEvent(type,{bubbles:true,cancelable:true,pointerId:e.pointerId,pointerType:e.pointerType,isPrimary:e.isPrimary,clientX:e.clientX,clientY:e.clientY}); }catch(_){ ev=new Event(type,{bubbles:true,cancelable:true}); }
+    btn.dispatchEvent(ev);
+  }
+  window.addEventListener('pointerdown',function(e){
+    if(e.pointerType==='mouse') return;
+    var t=e.target, pad=document.getElementById('pad'), cv=document.getElementById('c');
+    if(!pad||!visible(pad)) return;
+    if(!(t===cv || t===pad || (pad.contains(t) && !t.closest('button')))) return;
+    var wrap=document.getElementById('wrap').getBoundingClientRect();
+    var gauche=e.clientX < wrap.left+wrap.width/2;
+    var btn=document.getElementById(gauche?'pad-duck':'pad-jump');
+    if(!visible(btn)) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    actifs[e.pointerId]=btn; envoyer(btn,'pointerdown',e);
+  },true);
+  function fin(e){ var btn=actifs[e.pointerId]; if(!btn) return; delete actifs[e.pointerId]; envoyer(btn,e.type==='pointercancel'?'pointercancel':'pointerup',e); }
+  window.addEventListener('pointerup',fin,true); window.addEventListener('pointercancel',fin,true);
 })();
 </script>
 </body>
