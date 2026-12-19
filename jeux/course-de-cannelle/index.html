@@ -38,8 +38,10 @@ html.appli-tel,html.appli-tel body{background:#1d3b1a!important}
     if(H>W) return; // debout : « Tourne ton téléphone »
     var w=Math.min(W,H*2.4), h=w/2.4, st=document.documentElement.style;
     st.setProperty('--aw',w+'px'); st.setProperty('--ah',h+'px');
+    var cle=[w,h,W,H].map(Math.round).join('x'); if(cle===cadrer.cle) return; cadrer.cle=cle;
     st.setProperty('--ax',((W-w)/2)+'px'); st.setProperty('--ay',((H-h)/2)+'px');
-    window.dispatchEvent(new Event('appli-cadre'));
+    // le jeu recalcule la netteté de son image à chaque « resize » : on le prévient du nouveau cadre
+    setTimeout(function(){ window.dispatchEvent(new Event('resize')); },0);
   }
   cadrer(); addEventListener('resize',function(){cadrer();setTimeout(cadrer,300);}); addEventListener('orientationchange',function(){setTimeout(cadrer,200);setTimeout(cadrer,700);});
   if(window.visualViewport) visualViewport.addEventListener('resize',cadrer);
@@ -3586,7 +3588,7 @@ function r90DrawLoad(e){
     if (V.dust && Math.random() < 0.3 * dt) puff(P.x + P.w * 0.1, GROUND - 4, 2, '#cfa978');
     if (V.dust && V.sh && V.sh.gap && Math.random() < 0.2 * dt) { const sx = P.x - V.sh.gap; puff(sx + 20, GROUND - 4, 1, '#cfa978'); }
     if (V.water) { waterFx(dt, P.x + P.w * 0.95, P.bottom, V.scroll); if (V.sh) waterFx(dt, P.x - V.sh.gap + 30, V.sh.y, V.scroll, true); }
-    if (T.t >= 190 && !T.gag && V.gag) { T.gag = true; const sx = V.sh && V.sh.gap ? P.x - V.sh.gap : P.x + P.w * (V.shx || 0.4); floatText('Shelby : ' + V.gag, Math.max(260, Math.min(W - 260, sx)), V.gy || 190, '#FFF1D6'); S.texts[S.texts.length - 1].life = 150; }
+    if (T.t >= 190 && !T.gag && V.gag) { T.gag = true; const sx = V.sh && V.sh.gap ? P.x - V.sh.gap : P.x + P.w * (V.shx || 0.4); floatText('Shelby : ' + V.gag, Math.max(260, Math.min(W - 260, sx)), V.gy || 190, '#FFF1D6'); {const tx=S.texts[S.texts.length - 1]; if(tx) tx.life = 150}; }
     if (FULL_BG.includes(V.bg)) { S.nextBird -= dt; if (S.nextBird <= 0) { S.amb.push({ bird: true, n: V.bg === 'mer' || V.bg === 'canal' ? 'mouette' : 'aigle', x: W + 40, y: 60 + Math.random() * 150, h: 34, k: 0 }); S.nextBird = 90 + Math.random() * 120; } for (const a of S.amb) { a.x -= (V.scroll * 0.6 + 2) * dt; a.k += dt / 7; } S.amb = S.amb.filter(a => a.x > -100); }
     if (T.t > VOY_LEN) goPhase('carte');
   }
@@ -3885,7 +3887,7 @@ function r90DrawLoad(e){
   }
   function stepEspace(T, dt) {
     S.bg += 10 * dt;
-    if (T.t >= 170 && !T.gag) { T.gag = true; floatText(T.phase === 'espace' ? 'Shelby : « Je lâcherai pas ! »' : 'Shelby : « Au retour, c’est moi qui conduis. »', 640, 130, '#FFF1D6'); S.texts[S.texts.length - 1].life = 150; }
+    if (T.t >= 170 && !T.gag) { T.gag = true; floatText(T.phase === 'espace' ? 'Shelby : « Je lâcherai pas ! »' : 'Shelby : « Au retour, c’est moi qui conduis. »', 640, 130, '#FFF1D6'); {const tx=S.texts[S.texts.length - 1]; if(tx) tx.life = 150}; }
     if (T.t > 340) goPhase('carte');
   }
   function drawEspace(T) {
@@ -3899,7 +3901,7 @@ function r90DrawLoad(e){
     const t = T.t;
     if (t >= 80 && !T.cplant) { T.cplant = true; SND.sfx('coup'); puff(800, GROUND - 4, 5, '#cfa978'); floatText('Un petit pas pour Cannelle…', 760, 230, '#FFF1D6'); }
     if (t >= 170 && T.sx == null) { T.sx = -220; banner('Mais… qui arrive là-bas ?', 150); }
-    if (T.sx != null && !T.splant) { T.sx += 3.6 * dt; if (Math.random() < 0.15 * dt) puff(T.sx - 60, GROUND - 4, 1, '#cfa978'); if (T.sx >= 575) { T.splant = t; S.shake = 9; SND.sfx('coup'); puff(640, GROUND - 4, 6, '#cfa978'); floatText('Shelby : « Le mien est plus grand. »', 560, 250, '#FFF1D6'); S.texts[S.texts.length - 1].life = 140; } }
+    if (T.sx != null && !T.splant) { T.sx += 3.6 * dt; if (Math.random() < 0.15 * dt) puff(T.sx - 60, GROUND - 4, 1, '#cfa978'); if (T.sx >= 575) { T.splant = t; S.shake = 9; SND.sfx('coup'); puff(640, GROUND - 4, 6, '#cfa978'); floatText('Shelby : « Le mien est plus grand. »', 560, 250, '#FFF1D6'); {const tx=S.texts[S.texts.length - 1]; if(tx) tx.life = 140}; } }
     if (T.splant && t > T.splant + 90 && !T.rep) { T.rep = true; floatText('Cannelle : « … »', 760, 250, '#FFF1D6'); }
     if (T.splant && t > T.splant + 200) goPhase('retour');
   }
