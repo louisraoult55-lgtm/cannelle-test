@@ -25,6 +25,12 @@
           if (c !== dernier) { m.setAttribute('content', c); dernier = c; }
         }
         regler();
+        // Au tout premier instant, l'iPhone donne la largeur de l'écran entier ; une fois la page posée, il donne la vraie
+        // largeur visible (sans les bandes de l'encoche). On recale alors la page dessus, tant qu'on n'a pas zoomé à la main.
+        function recaler() { var vv = window.visualViewport; if (!vv || (couche() && vv.scale > ECHELLE * 1.06)) return; regler(); }
+        document.addEventListener('DOMContentLoaded', function () { recaler(); setTimeout(recaler, 300); });
+        addEventListener('load', function () { recaler(); setTimeout(recaler, 600); setTimeout(recaler, 1500); });
+        if (window.visualViewport) { var tR = 0; visualViewport.addEventListener('resize', function () { clearTimeout(tR); tR = setTimeout(recaler, 250); }); }
         addEventListener('orientationchange', function () { dernier = ''; m.setAttribute('content', 'width=device-width, initial-scale=1'); setTimeout(regler, 120); setTimeout(regler, 500); });
         if (screen.orientation) screen.orientation.addEventListener('change', function () { setTimeout(regler, 60); });
       } catch (e) {}
