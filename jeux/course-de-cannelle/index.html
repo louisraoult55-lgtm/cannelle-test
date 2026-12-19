@@ -2,7 +2,7 @@
 <html lang="fr" class="r55-loading r55-preparing">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=auto">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Application à part sur l'écran d'accueil du téléphone (Safari : Partager → « Sur l'écran d'accueil ») -->
 <link rel="manifest" href="appli.webmanifest">
 <link rel="apple-touch-icon" href="images/appli-180.png">
@@ -16,6 +16,9 @@
 /* Ouvert seul sur un téléphone (pas dans Cannelle World) : écran figé, et « tourne ton téléphone » s'il est debout */
 html.appli-tel,html.appli-tel body{overscroll-behavior:none;touch-action:manipulation;-webkit-text-size-adjust:100%}
 #appli-tourne{display:none}
+/* Le jeu est posé pile au centre de tout l'écran (bords de l'encoche compris), le plus grand possible */
+html.appli-tel:not(.r40-cinema) #wrap{position:fixed!important;left:var(--ax,0px)!important;top:var(--ay,0px)!important;width:var(--aw,100vw)!important;height:var(--ah,41.6vw)!important;max-height:none!important;aspect-ratio:auto!important;margin:0!important;transform:none!important}
+html.appli-tel,html.appli-tel body{background:#1d3b1a!important}
 @media (orientation:portrait){html.appli-tel #appli-tourne{display:flex;position:fixed;inset:0;z-index:2147483647;background:#172c20;color:#fff2d2;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:32px;font:700 20px/1.4 system-ui,sans-serif}}
 #appli-tourne .ic{font-size:64px;animation:appliTourne 2.2s ease-in-out infinite}
 @keyframes appliTourne{0%,30%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}
@@ -30,6 +33,17 @@ html.appli-tel,html.appli-tel body{overscroll-behavior:none;touch-action:manipul
     d.innerHTML='<div class="ic">📱</div><div>Tourne ton téléphone<br>pour jouer à la Course de Cannelle</div><div style="font-weight:500;font-size:15px;opacity:.8">Si l’écran ne tourne pas, désactive le verrouillage de la rotation dans le centre de contrôle.</div>';
     document.body.appendChild(d);
   });
+  function cadrer(){
+    var vv=window.visualViewport, W=vv?vv.width:innerWidth, H=vv?vv.height:innerHeight;
+    if(H>W) return; // debout : « Tourne ton téléphone »
+    var w=Math.min(W,H*2.4), h=w/2.4, st=document.documentElement.style;
+    st.setProperty('--aw',w+'px'); st.setProperty('--ah',h+'px');
+    st.setProperty('--ax',((W-w)/2)+'px'); st.setProperty('--ay',((H-h)/2)+'px');
+    window.dispatchEvent(new Event('appli-cadre'));
+  }
+  cadrer(); addEventListener('resize',function(){cadrer();setTimeout(cadrer,300);}); addEventListener('orientationchange',function(){setTimeout(cadrer,200);setTimeout(cadrer,700);});
+  if(window.visualViewport) visualViewport.addEventListener('resize',cadrer);
+  addEventListener('load',function(){cadrer();setTimeout(cadrer,800);});
   ['gesturestart','gesturechange'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault()},{passive:false})});
 }catch(e){}})();
 </script>
