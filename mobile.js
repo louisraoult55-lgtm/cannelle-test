@@ -85,14 +85,6 @@ html.cw-tel .nl-cal .nl-sub{margin:4px 0 10px!important;font-size:14px!important
 html.cw-tel .nl-grid{grid-template-columns:repeat(8,1fr)!important;gap:8px!important}
 html.cw-tel .nl-day .nl-n{font-size:26px!important}
 html.cw-tel .nl-cal .nl-x{width:40px!important;height:40px!important;right:10px!important;top:10px!important}
-/* Grande roue : l'ouverture du booster et la révélation des cartes tiennent sur l'écran couché (boutons visibles sans défiler) */
-html.cw-tel .tg-ov{padding:10px 12px!important;justify-content:safe center!important}
-html.cw-tel .tg-ov-title{margin-bottom:8px!important;min-height:0!important}
-html.cw-tel .tg-ov-title h2{font-size:22px!important}
-html.cw-tel .tg-ov-title p{margin-top:2px!important;font-size:14px!important}
-html.cw-tel .tg-ov .tg-pack{width:190px!important;height:274px!important}
-html.cw-tel .tg-card{width:150px!important;height:215px!important}
-html.cw-tel .tg-ov-actions{margin-top:12px!important}
 /* Album : la fiche « fabriquer une carte » en deux colonnes (l'image à gauche), pour tenir sur l'écran couché */
 html.cw-tel .alx-craft{align-items:safe center!important;overflow-y:auto!important;padding:8px!important}
 html.cw-tel .alx-craft-box{display:grid!important;grid-template-columns:130px 1fr;column-gap:22px;align-content:start;width:min(640px,100%)!important;padding:18px 22px 16px!important;text-align:left}
@@ -108,8 +100,6 @@ html.cw-tel .shp-drawer-head{padding:12px 20px!important}
 html.cw-tel .shp-drawer-foot{position:sticky;bottom:0;margin-top:auto;padding:12px 20px 14px!important;z-index:2}
 /* Petit mot d'accueil sur la carte : une croix assez grande pour le doigt */
 html.cw-tel #cw-welcome button{min-width:40px!important;min-height:40px!important}
-/* Pendant « Interagir », le panneau ne garde que les actions (sinon il faudrait faire défiler un panneau trop haut pour l'écran couché) */
-html.cw-tel #accueil .ld-world-care:has(.ld-world-actions>div) :is(.cc-happy,.cc-needs){display:none!important}
 /* Jeux à plateau : le bouton retour ne garde que sa flèche, pour ne pas cacher le jeu */
 html.cw-tel body.jx-cadre #jeux .games-back-btn{left:8px!important;padding:4px!important}
 html.cw-tel body.jx-cadre #jeux .games-back-btn>span:last-child{display:none!important}
@@ -392,7 +382,9 @@ html.mb-pl-triomino #panel-triomino>.tmo-actions{grid-column:2;grid-row:4;margin
     [/\bClique sur /g, 'Touche '], [/\bclique sur /g, 'touche '],
     [/\bClique (là|l’endroit|l'endroit|pour|encore|ici)\b/g, 'Touche $1'], [/\bclique (là|l’endroit|l'endroit|pour|encore|ici)\b/g, 'touche $1'],
     [/ et clique\)/g, ' et touche)'],
-    [/\ben cliquant\b/g, 'en touchant']
+    [/\ben cliquant\b/g, 'en touchant'],
+    [/il suffit de cliquer dessus pour y entrer/g, 'il suffit de le toucher pour y entrer'],
+    [/\bcliquer dessus\b/g, 'appuyer dessus'], [/\bcliquer sur /g, 'toucher ']
   ];
   const cle = /souris|molette|Échap|Espace|Plein écran|[Cc]liqu|[Cc]lic|[Ss]urvol/;
   function reecrire(n) {

@@ -2,7 +2,28 @@
 <html lang="fr" class="cl-loading">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" id="cw-viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Téléphone couché : le site est affiché en plus petit (comme sur un petit écran d'ordinateur),
+    // sinon tout paraît énorme. Téléphone debout : taille normale (seul « Tourne ton téléphone » s'y affiche).
+    (function () {
+      try {
+        var doigt = matchMedia('(pointer: coarse)').matches, court = Math.min(screen.width, screen.height), long = Math.max(screen.width, screen.height);
+        if (!doigt || court > 600) return;
+        var m = document.getElementById('cw-viewport'), ECHELLE = 0.72, dernier = '';
+        function regler() {
+          var couche = Math.abs(window.orientation || 0) === 90 || (screen.orientation && /landscape/.test(screen.orientation.type)) || innerWidth > innerHeight;
+          var c = couche
+            ? 'width=' + Math.round(long / ECHELLE) + ', initial-scale=' + ECHELLE + ', minimum-scale=' + ECHELLE + ', maximum-scale=' + ECHELLE + ', user-scalable=no, viewport-fit=auto'
+            : 'width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no';
+          if (c !== dernier) { m.setAttribute('content', c); dernier = c; }
+        }
+        regler();
+        addEventListener('orientationchange', function () { setTimeout(regler, 60); setTimeout(regler, 400); });
+        if (screen.orientation) screen.orientation.addEventListener('change', function () { setTimeout(regler, 60); });
+      } catch (e) {}
+    })();
+  </script>
   <meta name="robots" content="noindex,nofollow">
   <title>Cannelle World</title>
   <link rel="icon" type="image/png" href="images/app/cannelle-land-icone-512.png">
@@ -355,7 +376,7 @@
   <script defer src="peche.js?v=calendrier-3"></script>
   <script defer src="pie-voleuse.js?v=trois-essais"></script>
   <script defer src="petites-histoires.js?v=histoires-1"></script>
-  <script defer src="mobile.js?v=tel-5"></script>
+  <script defer src="mobile.js?v=tel-6"></script>
   <script defer src="death-note.js?v=vrai-4a"></script>
   <!-- version finale : mode créateur retiré (createur-tests.js n'est plus chargé) -->
   <script defer src="tutoriel.js?v=centre-2"></script>
