@@ -4,7 +4,8 @@
   // One request per resolved URL, a bounded queue, and explicit failed/retry states.
   function createImageQueue(entries, options = {}) {
     const jobs = entries.map(entry => ({ ...entry, state: 'pending', image: null }));
-    const limit = options.concurrency || 12;
+    const tel = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);
+    const limit = tel ? Math.min(6, options.concurrency || 6) : (options.concurrency || 12);
     const ImageClass = options.ImageClass || Image;
     const timer = options.setTimeout || setTimeout, cancel = options.clearTimeout || clearTimeout;
     const criticalTotal = jobs.filter(j => j.critical).length;
@@ -34,12 +35,12 @@
         job.tries = (job.tries || 0) + 1;
         if (!success && job.tries <= 4) {
           active--; job.state = 'waiting'; im.removeAttribute?.('src');
-          timer(() => { job.state = 'pending'; pending.push(job); pump(); }, 1200 * job.tries);
+          timer(() => { job.state = 'pending'; pending.push(job); pump(); }, 1000 * job.tries);
           pump(); return;
         }
         job.state = success ? 'loaded' : 'failed'; active--;
         if (success) { loaded++; if (job.critical) criticalLoaded++; }
-        else failed.add(job);
+        else { failed.add(job); background(job); }
         if (!success) im.removeAttribute?.('src');
         if (success) options.onImage?.(job, im);
         notify(); pump();
@@ -54,6 +55,20 @@
       im.onerror = () => finish(false);
       timeout = timer(() => finish(false), options.timeout || 45000);
       im.src = job.url;
+    }
+    function background(job) {
+      timer(() => {
+        if (!failed.has(job)) return;
+        const im = new ImageClass(); im.decoding = 'async';
+        im.onload = () => {
+          if (!im.naturalWidth || !failed.has(job)) return background(job);
+          failed.delete(job); job.state = 'loaded'; job.image = im;
+          loaded++; if (job.critical) criticalLoaded++;
+          options.onImage?.(job, im); notify();
+        };
+        im.onerror = () => background(job);
+        im.src = job.url + (job.url.includes('?') ? '&' : '?') + 'r=' + Date.now();
+      }, 15000);
     }
     function pump() {
       if (!started || pumping) return;
@@ -98,19 +113,17 @@
     const total = waiting ? state.total : state.criticalTotal;
     const loaded = waiting ? state.loaded : state.criticalLoaded;
     const failed = waiting ? state.failed : state.criticalFailed;
-    const percent = Math.floor(100 * loaded / Math.max(1, total));
-    const label = failed.length ? 'Certaines images n’ont pas pu être chargées.' : waiting ? 'Préparation des décors et des personnages…' : 'Préparation du menu…';
+    const percent = Math.floor(100 * (loaded + failed.length) / Math.max(1, total));
+    const label = waiting ? 'Préparation des décors et des personnages…' : 'Préparation du menu…';
     if (percent !== lastPercent) {
       lastPercent = percent;
       el('r55-loading').style.setProperty('--load-progress', percent + '%');
       el('r55-progress').value = percent; el('r55-percent').textContent = percent + ' %';
     }
     if (label !== lastLabel) { lastLabel = label; el('r55-status').textContent = label; }
-    el('r55-detail').textContent = failed.length
-      ? failed.length + ' fichier(s) à réessayer. Vérifie que le dossier images accompagne le jeu.'
-      : loaded.toLocaleString('fr-FR') + ' / ' + total.toLocaleString('fr-FR') + ' images prêtes';
-    el('r55-loading').classList.toggle('r68-error', !!failed.length);
-    el('r55-retry').hidden = !failed.length;
+    el('r55-detail').textContent = (loaded + failed.length).toLocaleString('fr-FR') + ' / ' + total.toLocaleString('fr-FR') + ' images prêtes';
+    el('r55-loading').classList.remove('r68-error');
+    el('r55-retry').hidden = true;
   }
   function schedule() { if (visible && !frame) frame = requestAnimationFrame(render); }
   function update(next) {
@@ -120,7 +133,7 @@
     root.classList.toggle('r55-preparing', !complete);
     if (waiting && complete) {
       const action = waiting; waiting = null; reveal(); action();
-    } else if (!waiting && state.criticalLoaded === state.criticalTotal) reveal();
+    } else if (!waiting && state.criticalLoaded + state.criticalFailed.length === state.criticalTotal) reveal();
     else schedule();
   }
   el('r55-retry').onclick = event => {
@@ -148,7 +161,7 @@
   setInterval(() => {
     if (!initialized || fatal || !state || state.settled) return;
     const remaining = state.total - state.loaded - state.failed.length;
-    const sig = state.loaded + '/' + state.failed.length + '/' + !!waiting + '/' + visible;
+    const sig = (waiting || !visible ? state.loaded + '/' + state.failed.length : state.criticalLoaded + '/' + state.criticalFailed.length) + '/' + !!waiting + '/' + visible;
     if (sig !== lastSig) { lastSig = sig; lastChange = Date.now(); return; }
     if (Date.now() - lastChange < 8000) return;
     const critLeft = state.criticalTotal - state.criticalLoaded - state.criticalFailed.length;
