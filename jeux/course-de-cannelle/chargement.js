@@ -47,7 +47,8 @@
       im.onload = () => {
         if (!im.naturalWidth) return finish(false);
         // Decode the visible interface before revealing it; other scenes decode on demand.
-        if (job.critical && im.decode) im.decode().then(() => finish(true), () => finish(true));
+        // iPhone : decode() peut ne jamais répondre ; l'image est déjà chargée, on n'attend pas plus de 2,5 s.
+        if (job.critical && im.decode) Promise.race([im.decode(), new Promise(r => timer(r, 2500))]).then(() => finish(true), () => finish(true));
         else finish(true);
       };
       im.onerror = () => finish(false);
@@ -115,7 +116,7 @@
   function update(next) {
     state = next;
     if (fatal || !initialized) return;
-    const complete = state.settled; // une image manquante ne bloque plus le jeu
+    const complete = state.settled || almost(); // une image manquante ou bloquée ne bloque plus le jeu
     root.classList.toggle('r55-preparing', !complete);
     if (waiting && complete) {
       const action = waiting; waiting = null; reveal(); action();
@@ -141,13 +142,27 @@
     el('r55-detail').textContent = 'Vérifie que tous les fichiers du correctif ont été copiés, puis réessaie.';
     el('r55-retry').hidden = false;
   });
+  // Filet de sécurité : s'il ne reste que 1 à 3 images qui ne répondent plus depuis 8 s, le jeu continue sans elles
+  // (sur PC tout se charge ; sur iPhone une image peut rester bloquée et figer l'écran de chargement).
+  let stuck = 0, lastSig = '', lastChange = Date.now();
+  setInterval(() => {
+    if (!initialized || fatal || !state || state.settled) return;
+    const remaining = state.total - state.loaded - state.failed.length;
+    const sig = state.loaded + '/' + state.failed.length + '/' + !!waiting + '/' + visible;
+    if (sig !== lastSig) { lastSig = sig; lastChange = Date.now(); return; }
+    if (Date.now() - lastChange < 8000) return;
+    const critLeft = state.criticalTotal - state.criticalLoaded - state.criticalFailed.length;
+    if (remaining <= 3 && remaining > stuck) { stuck = remaining; lastChange = Date.now(); update(state); }
+    else if (visible && !waiting && critLeft > 0 && critLeft <= 3) { lastChange = Date.now(); reveal(); }
+  }, 1000);
+  const almost = () => !!state && state.total - state.loaded - state.failed.length <= stuck;
   window.CannelleBoot = {
     update,
     attach(value) { queue = value; initialized = true; queue.start(); },
     gate(action) {
-      if (state && state.settled) return true;
+      if (state && (state.settled || almost())) return true;
       waiting = action; lastPercent = -1; show(); return false;
     },
-    get ready() { return !!state && state.settled; }
+    get ready() { return !!state && (state.settled || almost()); }
   };
 })();

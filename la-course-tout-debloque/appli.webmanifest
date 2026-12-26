@@ -1,0 +1,22 @@
+{
+  "name": "La Course de Cannelle (tout débloqué)",
+  "short_name": "Course (tout)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#172c20",
+  "theme_color": "#172c20",
+  "icons": [
+    {
+      "src": "../jeux/course-de-cannelle/images/appli-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../jeux/course-de-cannelle/images/appli-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
